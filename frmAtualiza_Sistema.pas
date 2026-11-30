@@ -166,7 +166,8 @@ begin
      //ShellExecute(0, nil, 'cmd.exe', '/C AtualizarDLL.bat', nil, SW_HIDE);
      
      // Roda o atualizador.
-     ShellExecute(Handle, 'Open', PChar(ExtractFilePath(Application.ExeName)+'Cybersoft_Atualiza.EXE'), PChar(''), nil, SW_SHOWNORMAL);
+     ShellExecute(Handle, 'Open', PChar(ExtractFilePath(Application.ExeName)+'Cybersoft_Atualiza.EXE'), '', '', SW_ShowNormal);
+     
      Application.Terminate;
 end;
 

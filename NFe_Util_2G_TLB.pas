@@ -1,4 +1,5 @@
-﻿unit NFe_Util_2G_TLB;
+unit NFe_Util_2G_TLB;
+
 // ************************************************************************ //
 // WARNING                                                                    
 // -------                                                                    
@@ -11,10 +12,10 @@
 // ************************************************************************ //
 
 // $Rev: 52393 $
-// File generated on 30/10/2026 12:32:30 from Type Library described below.
+// File generated on 30/11/2026 11:17:24 from Type Library described below.
 
 // ************************************************************************  //
-// Type Lib: C:\Projetos\ERP-Importa\FlexDocs\NFe_Util\2Gv5.04a\NFe_Util_2G.tlb (1)
+// Type Lib: C:\Projetos\ERP-Importa\NFe_Util_2G.tlb (1)
 // LIBID: {F4F37392-74D6-442E-9F97-BACD76397C8C}
 // LCID: 0
 // Helpfile: 
@@ -33,6 +34,141 @@
 //   Hint: Parameter 'mod' of NFe_Util_2G_Interface.identificadorRTCVFP changed to 'mod_'
 //   Hint: Parameter 'mod' of NFe_Util_2G_Interface.identificadorRTCv130 changed to 'mod_'
 //   Hint: Parameter 'mod' of NFe_Util_2G_Interface.identificadorRTCv140 changed to 'mod_'
+//   Error creating palette bitmap of (TUtil) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TSCERecepcaoRFB) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TsceRecepcaoDPECCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TsceRecepcaoDPECCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TSCEConsultaRFB) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TsceConsultaDPECCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TsceConsultaDPECCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TRecepcaoEvento) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeAutorizacao) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeStatusServico) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeStatusServico2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeStatusServicoNF2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeStatusServicoNF2CompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeRetRecepcao) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRetRecepcaoCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRetRecepcaoCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeRetAutorizacao4) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeRetRecepcao2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRetRecepcao2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRetRecepcao2CompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeRetAutorizacao) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeRecepcao) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRecepcaoLoteCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRecepcaoLoteCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TRecepcaoEvento4) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeAutorizacao4) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeRecepcao2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRecepcaoLote2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeRecepcaoLote2CompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeInutilizacao) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeInutilizacao4) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeInutilizacao2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeInutilizacaoNF2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeInutilizacaoNF2CompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeConsulta) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeConsultaDest) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeConsultaNFDestCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeConsultaNFDestCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeConsulta2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_NfeConsulta2_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeConsultaNF2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeConsultaNF2CompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeCancelamento) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeCancelamentoNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeCancelamentoNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeCancelamento2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeCancelamentoNF2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeCancelamentoNF2CompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeDownloadNF) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfeDownload_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeDownloadNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeDownloadNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFeDistribuicaoDFe) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeDistDFeInteresseCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TnfeDistDFeInteresseCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeConsulta4) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNfeStatusServico4) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TRegistroSaida2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_MGregSai_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TregistrarSaidaCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TregistrarSaidaCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCteConsulta) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cteConsulta_cteCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcteConsultaCTCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcteConsultaCTCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCleCadastro) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcleCadastroLote) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcleCadastroLoteResponse) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcleCadastroLoteCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcleCadastroLoteCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCancRegSaida2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_MGcancRegSai_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcancRegSaida2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcancRegSaida2CompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCteRecepcaoEvento) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcteRecepcaoEventoCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TcteRecepcaoEventoCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TccgConsGTIN) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCallccgConsGTINCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCallccgConsGTINCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCadConsultaCadastro4) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TCadConsultaCadastro2) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TconsultaCadastro2CompletedEventHandler) : Server mscoree.dll contains no icons
+//   Error creating palette bitmap of (TconsultaCadastro2CompletedEventArgs) : Server mscoree.dll contains no icons
+// Cmdline:
+//   "C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\tlibimp.exe" -p C:\Projetos\ERP-Importa\NFe_Util_2G.tlb
 // ************************************************************************ //
 {$TYPEDADDRESS OFF} // Unit must be compiled without type-checked pointers. 
 {$WARN SYMBOL_PLATFORM OFF}
@@ -6346,6 +6482,1629 @@ type
     class function CreateRemote(const MachineName: string): NFe_Util_2G_Interface;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TUtil
+// Help String      : 
+// Default Interface: NFe_Util_2G_Interface
+// Def. Intf. DISP? : No
+// Event   Interface: NFe_Util_Events
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TUtil = class(TOleServer)
+  private
+    FIntf: NFe_Util_2G_Interface;
+    function GetDefaultInterface: NFe_Util_2G_Interface;
+  protected
+    procedure InitServerData; override;
+    procedure InvokeEvent(DispID: TDispID; var Params: TVariantArray); override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: NFe_Util_2G_Interface);
+    procedure Disconnect; override;
+    function Versao: WideString;
+    function Versao2G(out DLL_nome: WideString; out DLL_versao: WideString; 
+                      out DLL_data: WideString; out DLL_dataValidade: WideString; 
+                      out URL_versao: WideString; out URL_data: WideString): WideString;
+    function ConsultaStatus2G(const siglaWS: WideString; const siglaUF: WideString; 
+                              tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                              const Versao: WideString; out msgDados: WideString; 
+                              out msgRetWS: WideString; out msgResultado: WideString; 
+                              const proxy: WideString; const usuario: WideString; 
+                              const senha: WideString): Integer;
+    function EnviaLote2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         var msgDados: WideString; out msgRetWS: WideString; 
+                         out msgResultado: WideString; out nRec: WideString; 
+                         out dhRecbto: WideString; out tMed: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString; 
+                         const licenca: WideString): Integer;
+    function BuscaLote2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         out msgDados: WideString; out cStat: Integer; 
+                         out msgResultado: WideString; const nroRecibo: WideString; 
+                         out cMsg: WideString; out xMsg: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString): WideString;
+    function ConsultaNF2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; 
+                          out msgResultado: WideString; const chaveNFe: WideString; 
+                          const proxy: WideString; const usuario: WideString; 
+                          const senha: WideString): Integer;
+    function CancelaNF2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                         out msgResultado: WideString; const chaveNFe: WideString; 
+                         const nProtocolo: WideString; const justificativa: WideString; 
+                         out nProtocoloCanc: WideString; out dProtocoloCanc: WideString; 
+                         const proxy: WideString; const usuario: WideString; 
+                         const senha: WideString; const licenca: WideString): WideString;
+    function InutilizaNroNF2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                              const nomeCertificado: WideString; const Versao: WideString; 
+                              out msgDados: WideString; out msgRetWS: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              const cUF: WideString; const ano: WideString; const CNPJ: WideString; 
+                              const modelo: WideString; const serie: WideString; 
+                              const nroNFeInicial: WideString; const nroNFeFinal: WideString; 
+                              const justificativa: WideString; out nProtocoloInut: WideString; 
+                              out dProtocoloInut: WideString; const proxy: WideString; 
+                              const usuario: WideString; const senha: WideString; 
+                              const licenca: WideString): WideString;
+    function EnviaNFe2G(const siglaWS: WideString; var NFe: WideString; 
+                        const nomeCertificado: WideString; const Versao: WideString; 
+                        out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                        out msgResultado: WideString; out nroRecibo: WideString; 
+                        out dhRecbto: WideString; out tMed: WideString; const proxy: WideString; 
+                        const usuario: WideString; const senha: WideString; 
+                        const licenca: WideString): WideString;
+    function BuscaNFe2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                        var NFeAssinada: WideString; const nroRecibo: WideString; 
+                        const nomeCertificado: WideString; const Versao: WideString; 
+                        out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                        out msgResultado: WideString; out nroProtocolo: WideString; 
+                        out dhProtocolo: WideString; out cMsg: WideString; out xMsg: WideString; 
+                        const proxy: WideString; const usuario: WideString; 
+                        const senha: WideString; const licenca: WideString): WideString;
+    function ConsultaCad2G(const siglaUF: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           out msgDados: WideString; out msgRetWS: WideString; 
+                           out msgResultado: WideString; const tpArgumento: WideString; 
+                           const argumento: WideString; const proxy: WideString; 
+                           const usuario: WideString; const senha: WideString): Integer;
+    function EnviaDPEC(var DPEC: WideString; const nomeCertificado: WideString; 
+                       out DPECAssinado: WideString; out msgRetWS: WideString; 
+                       out msgResultado: WideString; out dhRegDPEC: WideString; 
+                       out nRegDPEC: WideString; const proxy: WideString; 
+                       const usuario: WideString; const senha: WideString; const licenca: WideString): Integer;
+    function ConsultaDPEC(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; 
+                          out msgResultado: WideString; const tpArgumento: WideString; 
+                          const argumento: WideString; out DPEC: WideString; 
+                          const proxy: WideString; const usuario: WideString; 
+                          const senha: WideString; const licenca: WideString): Integer;
+    function EnviaCCe2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                        const nomeCertificado: WideString; const Versao: WideString; 
+                        out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                        out msgResultado: WideString; const chaveNFe: WideString; 
+                        const textoCorrecao: WideString; textoAcentuado: Integer; nroCCe: Integer; 
+                        const dataCorrecao: WideString; out nroProtocolo: WideString; 
+                        out dhProtocolo: WideString; const proxy: WideString; 
+                        const usuario: WideString; const senha: WideString; 
+                        const licenca: WideString): WideString;
+    function UpLoadNFe(const padrao: WideString; const login: WideString; const NFe: WideString; 
+                       out msgDados: WideString; out msgRetWS: WideString; 
+                       out msgResultado: WideString; out listaMsg: WideString; 
+                       const proxy: WideString; const usuario: WideString; const senha: WideString): Integer;
+    function EnviaCLe(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                      out msgCabec: WideString; var msgDados: WideString; out msgRetWS: WideString; 
+                      out msgResultado: WideString; out chvCLe: WideString; 
+                      const proxy: WideString; const usuario: WideString; const senha: WideString): Integer;
+    function Assinar(const XMLString: WideString; const RefUri: WideString; 
+                     const NomeTitular: WideString; out resultado: Integer; 
+                     out msgResultado: WideString): WideString;
+    function ValidaAssinatura(const XML: WideString; out msgResultado: WideString; 
+                              out Titular: WideString; out CNPJ: WideString; 
+                              out NroSerie: WideString; out Emissor: WideString; 
+                              out InicioValidade: WideString; out FimValidade: WideString): Integer;
+    function PegaNomeCertificado(var nomeCertificado: WideString; out msgResultado: WideString): Integer;
+    function PegaDadosCertificado(var Nome: WideString; out msgResultado: WideString; 
+                                  out Titular: WideString; out CNPJ: WideString; 
+                                  out NroSerie: WideString; out Emissor: WideString; 
+                                  out InicioValidade: WideString; out FimValidade: WideString): Integer;
+    function ValidaXML(const XML: WideString; tipoXML: Integer; out msgResultado: WideString; 
+                       out qtdeErros: Integer; out erroXML: WideString): Integer;
+    function CriaChaveNFe(const cUF: WideString; const ano: WideString; const Mes: WideString; 
+                          const CNPJ: WideString; const modelo: WideString; 
+                          const serie: WideString; const numero: WideString; 
+                          const codigoSeguranca: WideString; out msgResultado: WideString; 
+                          out cNF: WideString; out cDV: WideString; out chaveNFe: WideString): Integer;
+    function CriaChaveNFe2G(const cUF: WideString; const ano: WideString; const Mes: WideString; 
+                            const CNPJ: WideString; const modelo: WideString; 
+                            const serie: WideString; const numero: WideString; 
+                            const tpEmis: WideString; const codigoSeguranca: WideString; 
+                            out msgResultado: WideString; out cNF: WideString; out cDV: WideString; 
+                            out chaveNFe: WideString): Integer;
+    function CriaProcNFe(var NFeAssinada: WideString; out protocolo: WideString; 
+                         out resultado: Integer; const nomeCertificado: WideString; 
+                         out msgResultado: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString): WideString;
+    function CriaProcNFe2G(const siglaWS: WideString; var NFeAssinada: WideString; 
+                           out protocolo: WideString; out retCancNFe: WideString; 
+                           out resultado: Integer; const nomeCertificado: WideString; 
+                           out msgResultado: WideString; const proxy: WideString; 
+                           const usuario: WideString; const senha: WideString): WideString;
+    function CriaProcCancNFe2G(const siglaWS: WideString; var cancNFe: WideString; 
+                               out protocolo: WideString; out retCancNFe: WideString; 
+                               out resultado: Integer; const nomeCertificado: WideString; 
+                               out msgResultado: WideString; const proxy: WideString; 
+                               const usuario: WideString; const senha: WideString): WideString;
+    function criaDPEC(const _NFeLote: WideString; out _resultado: Integer; 
+                      out _msgResultado: WideString; out _erroXML: WideString): WideString;
+    function CriaCodigoBarrasContingencia(const cUF: WideString; tipoEmissao: Integer; 
+                                          const CNPJ: WideString; valorTotalNFe: Double; 
+                                          destaqueICMSproprio: Integer; destaqueICMSST: Integer; 
+                                          dataEmissaoNFe: TDateTime; out codigoBarras: WideString; 
+                                          out msgResultado: WideString): Integer;
+    function GeraStringCode128C(const codigo: WideString; out code128c: WideString; 
+                                out msgErro: WideString): Integer;
+    function EnvEmail(const emailRemetente: WideString; const nomeRemetente: WideString; 
+                      const emailDestinatario: WideString; const emailBcc: WideString; 
+                      const assunto: WideString; const mensagem: WideString; 
+                      const arquivos: WideString; const smtpCliente: WideString; 
+                      const smtpPorta: WideString; const smtpSSL: WideString; 
+                      const smtpUsuario: WideString; const smtpSenha: WideString; 
+                      const HTML: WideString; const confirmacao: WideString; 
+                      out msgResultado: WideString): Integer;
+    function IdentaXML(const txtXML: WideString; out cResultado: Integer; 
+                       out msgResultado: WideString): WideString;
+    function EliminaIdentacaoXML(const txtXML: WideString; out cResultado: Integer; 
+                                 out msgResultado: WideString): WideString;
+    function LeArquivoANSI(const nomeArquivo: WideString; out cResultado: Integer; 
+                           out msgResultado: WideString): WideString;
+    function encodeBase64(const nomeArquivo: WideString; out cResultado: Integer; 
+                          out msgResultado: WideString): WideString;
+    function decodeBase64(const txtBase64: WideString; out cResultado: Integer; 
+                          out msgResultado: WideString): WideString;
+    function ConverteArquivoBase64(const nomeArquivo: WideString; out cResultado: Integer; 
+                                   out msgResultado: WideString): WideString;
+    function MontaLoteNFe(const Versao: WideString; const idLote: WideString; 
+                          const NFe: WideString; out quantidadeNFe: Integer; 
+                          out cResultado: Integer; out msgResultado: WideString): WideString;
+    function PegaProtNFe(const retConsReciNFe: WideString; out Versao: WideString; 
+                         out tpAmb: Integer; out verAplic: WideString; out nRec: WideString; 
+                         out cStat: Integer; out xMotivo: WideString; out cUF: Integer; 
+                         out cMsg: Integer; out xMsg: WideString; out qtdeProtNFe: Integer; 
+                         out cResultado: Integer; out msgResultado: WideString): WideString;
+    function MontaProcNFe(const Versao: WideString; const enviNFe: WideString; 
+                          const retConsReciNFe: WideString; out qtdeNFe: Integer; 
+                          out qtdeProcNFe: Integer; out cResultado: Integer; 
+                          out msgResultado: WideString): WideString;
+    function geraPdfDANFE(const _NFe: WideString; const _origemDadosEmissor: WideString; 
+                          const _quadroRecibo: WideString; const _quadroFatura: WideString; 
+                          const _quadroISSQN: WideString; const _nroDPEC: WideString; 
+                          const _separadorItem: WideString; const _nomePDF: WideString; 
+                          out msgResultado: WideString): Integer;
+    function emitente(const _CNPJ: WideString; const _CPF: WideString; const _xNome: WideString; 
+                      const _xFant: WideString; const _xLgr: WideString; const _nro: WideString; 
+                      const _xCpl: WideString; const _xBairro: WideString; const _cMun: WideString; 
+                      const _xMun: WideString; const _UF: WideString; const _CEP: WideString; 
+                      const _cPais: WideString; const _xPais: WideString; const _fone: WideString; 
+                      const _IE: WideString; const _IEST: WideString; const _IM: WideString; 
+                      const _CNAE: WideString): WideString;
+    function localRetirada(const _CNPJ: WideString; const _xLgr: WideString; 
+                           const _nro: WideString; const _xCpl: WideString; 
+                           const _xBairro: WideString; const _cMun: WideString; 
+                           const _xMun: WideString; const _UF: WideString): WideString;
+    function destinatario(const _CNPJ: WideString; const _CPF: WideString; 
+                          const _xNome: WideString; const _xLgr: WideString; 
+                          const _nro: WideString; const _xCpl: WideString; 
+                          const _xBairro: WideString; const _cMun: WideString; 
+                          const _xMun: WideString; const _UF: WideString; const _CEP: WideString; 
+                          const _cPais: WideString; const _xPais: WideString; 
+                          const _fone: WideString; const _IE: WideString; const _IESUF: WideString): WideString;
+    function localEntrega(const _CNPJ: WideString; const _xLgr: WideString; const _nro: WideString; 
+                          const _xCpl: WideString; const _xBairro: WideString; 
+                          const _cMun: WideString; const _xMun: WideString; const _UF: WideString): WideString;
+    function identificador(_cUF: Integer; _cNF: Integer; const _natOp: WideString; 
+                           _indPag: Integer; _mod: Integer; _serie: Integer; _nNF: Integer; 
+                           _dEmi: TDateTime; _dSaiEnt: TDateTime; _tpNF: Integer; 
+                           const _cMunFG: WideString; const _NFref: WideString; _tpImp: Integer; 
+                           _tpEmis: Integer; _cDV: Integer; _tpAmb: Integer; _finNFe: Integer; 
+                           _procEmi: Integer; const _verProc: WideString): WideString;
+    function NFeRef(const _NFe: WideString): WideString;
+    function NFRef(_cUF: Integer; const _AAMM: WideString; const _CNPJ: WideString; _mod: Integer; 
+                   _serie: Integer; _nNF: Integer): WideString;
+    function transportador(const _modFrete: WideString; const _transporta: WideString; 
+                           const _retTransp: WideString; const _veicTransp: WideString; 
+                           const _reboque: WideString; const _vol: WideString): WideString;
+    function transporta(const _CNPJ: WideString; const _CPF: WideString; const _xNome: WideString; 
+                        const _IE: WideString; const _xEnder: WideString; const _xMun: WideString; 
+                        const _UF: WideString): WideString;
+    function retTransp(_vServ: Double; _vBCRet: Double; _pICMSRet: Double; _vICMSRet: Double; 
+                       _CFOP: Integer; const _cMunFG: WideString): WideString;
+    function veicTransp(const _placa: WideString; const _UF: WideString; const _RNTC: WideString): WideString;
+    function reboque(const _placa: WideString; const _UF: WideString; const _RNTC: WideString): WideString;
+    function vol(_qVol: Double; const _esp: WideString; const _marca: WideString; 
+                 const _nVol: WideString; _pesoL: Double; _pesoB: Double; const _lacres: WideString): WideString;
+    function arma(_tpArma: Integer; const _nSerie: WideString; const _nCano: WideString; 
+                  const _descr: WideString): WideString;
+    function icms(const _orig: WideString; const _CST: WideString; _modBC: Integer; 
+                  _pRedBC: Double; _vBC: Double; _pICMS: Double; _vICMS: Double; _modBCST: Integer; 
+                  _pMVAST: Double; _pRedBCST: Double; _vBCST: Double; _pICMSST: Double; 
+                  _vICMSST: Double): WideString;
+    function COFINS(const _CST: WideString; _vBC: Double; _pCOFINS: Double; _vCOFINS: Double; 
+                    _qBCProd: Double; _vAliqProd: Double): WideString;
+    function COFINSST(_vBC: Double; _pCOFINS: Double; _vCOFINS: Double; _qBCProd: Double; 
+                      _vAliqProd: Double): WideString;
+    function PISST(_vBC: Double; _pPIS: Double; _vPIS: Double; _qBCProd: Double; _vAliqProd: Double): WideString;
+    function PIS(const _CST: WideString; _vBC: Double; _pPIS: Double; _vPIS: Double; 
+                 _qBCProd: Double; _vAliqProd: Double): WideString;
+    function II(_vBC: Double; _vDespAdu: Double; _vII: Double; _vIOF: Double): WideString;
+    function IPI(const _clEnq: WideString; const _CNPJProd: WideString; const _cSelo: WideString; 
+                 _qSelo: Double; const _cEnq: WideString; const _CST: WideString; _vBC: Double; 
+                 _pIPI: Double; _vIPI: Double; _qUnid: Double; _vUnid: Double): WideString;
+    function ISSQN(_vBC: Double; _vAliq: Double; _vISSQN: Double; const _cMunFG: WideString; 
+                   _cListServ: Integer): WideString;
+    function infAdProd(const _infAdProd: WideString): WideString;
+    function infAdic(const _infAdFisco: WideString; const _infCpl: WideString; 
+                     const _obsCont: WideString; const _obsFisco: WideString; 
+                     const _procRef: WideString): WideString;
+    function produto(const _cProd: WideString; const _cEAN: WideString; const _xProd: WideString; 
+                     const _NCM: WideString; const _EXTIPI: WideString; _genero: Integer; 
+                     _CFOP: Integer; const _uCom: WideString; _qCom: Double; _vUnCom: Double; 
+                     _vProd: Double; const _cEANTrib: WideString; const _uTrib: WideString; 
+                     _qTrib: Double; _vUnTrib: Double; _vFrete: Double; _vSeg: Double; 
+                     _vDesc: Double; const _DI: WideString; const _DetEspecifico: WideString): WideString;
+    function totalICMS(_vBC: Double; _vICMS: Double; _vBCST: Double; _vST: Double; _vProd: Double; 
+                       _vFrete: Double; _vSeg: Double; _vDesc: Double; _vII: Double; _vIPI: Double; 
+                       _vPIS: Double; _vCOFINS: Double; _vOutro: Double; _vNF: Double): WideString;
+    function totalISS(_vServ: Double; _vBC: Double; _vISS: Double; _vPIS: Double; _vCOFINS: Double): WideString;
+    function tributoRetido(_vRetPIS: Double; _vRetCOFINS: Double; _vRetCSLL: Double; 
+                           _vBCIRRF: Double; _vIRRF: Double; _vBCRetPrev: Double; _vRetPrev: Double): WideString;
+    function total(const _ICMSTot: WideString; const _ISSQNtot: WideString; 
+                   const _retTrib: WideString): WideString;
+    function detalhe(_nItem: Integer; const _produto: WideString; const _imposto: WideString; 
+                     const _infAdProd: WideString): WideString;
+    function imposto(const _icms: WideString; const _ipi: WideString; const _ii: WideString; 
+                     const _pis: WideString; const _pisst: WideString; const _cofins: WideString; 
+                     const _cofinsst: WideString; const _issqn: WideString): WideString;
+    function med(const _nLote: WideString; _qLote: Double; _dFab: TDateTime; _dVal: TDateTime; 
+                 _vPMC: Double): WideString;
+    function NFe(const _versao: WideString; const _Id: WideString; const _ide: WideString; 
+                 const _emit: WideString; const _avulsa: WideString; const _dest: WideString; 
+                 const _retirada: WideString; const _entrega: WideString; 
+                 const _detalhes: WideString; const _total: WideString; const _transp: WideString; 
+                 const _cobr: WideString; const _infAdic: WideString; const _exporta: WideString; 
+                 const _compra: WideString): WideString;
+    function compra(const _xNEmp: WideString; const _xPed: WideString; const _xCont: WideString): WideString;
+    function exporta(const _UFEmbarq: WideString; const _xLocEmbarq: WideString): WideString;
+    function procRef(const _nProc: WideString; _indProc: Integer): WideString;
+    function obsFisco(const _xCampo: WideString; const _xTexto: WideString): WideString;
+    function obsCont(const _xCampo: WideString; const _xTexto: WideString): WideString;
+    function cobr(const _nfat: WideString; _vOrig: Double; _vDesc: Double; _vLiq: Double; 
+                  const _dup: WideString): WideString;
+    function dup(const _nDup: WideString; _dVenc: TDateTime; _vDup: Double): WideString;
+    function veicProd(_tpOp: Integer; const _chassi: WideString; const _cCor: WideString; 
+                      const _xCor: WideString; const _pot: WideString; const _CM3: WideString; 
+                      const _peloL: WideString; const _pesoB: WideString; 
+                      const _nSerie: WideString; const _tpComb: WideString; 
+                      const _nMotor: WideString; const _CMKG: WideString; const _dist: WideString; 
+                      const _RENAVAM: WideString; const _anoMod: WideString; 
+                      const _anoFab: WideString; const _tpPint: WideString; 
+                      const _tpVeic: WideString; const _espVeic: WideString; 
+                      const _VIN: WideString; const _condVeic: WideString; const _cMod: WideString): WideString;
+    function adi(_nAdicao: Integer; _nSeqAdic: Integer; const _cFabricante: WideString; 
+                 _vDescDI: Double): WideString;
+    function DI(const _nDI: WideString; _dDi: TDateTime; const _xLocDesemb: WideString; 
+                const _UFDesemb: WideString; _dDesemb: TDateTime; const _cExportador: WideString; 
+                const _adi: WideString): WideString;
+    function comb(const _cProdANP: WideString; const _CODIF: WideString; _qTemp: Double; 
+                  _qBCProd: Double; _vAliqProd: Double; _vCIDE: Double; _vBCICMS: Double; 
+                  _vICMS: Double; _vBCICMSST: Double; _vICMSST: Double; _vBCICMSSTDest: Double; 
+                  _vICMSSTDest: Double; _vBCICMSSTCons: Double; _vICMSSTCons: Double; 
+                  const _UFCons: WideString): WideString;
+    function avulsa(const _CNPJ: WideString; const _xOrgao: WideString; const _matr: WideString; 
+                    const _xAgente: WideString; const _fone: WideString; const _UF: WideString; 
+                    const _nDAR: WideString; _dEmi: TDateTime; _vDAR: Double; 
+                    const _repEmi: WideString; _dPag: TDateTime): WideString;
+    function lacres(const _lacre: WideString): WideString;
+    function emitente2G(const _CNPJ: WideString; const _CPF: WideString; const _xNome: WideString; 
+                        const _xFant: WideString; const _xLgr: WideString; const _nro: WideString; 
+                        const _xCpl: WideString; const _xBairro: WideString; 
+                        const _cMun: WideString; const _xMun: WideString; const _UF: WideString; 
+                        const _CEP: WideString; const _cPais: WideString; const _xPais: WideString; 
+                        const _fone: WideString; const _IE: WideString; const _IEST: WideString; 
+                        const _IM: WideString; const _CNAE: WideString; const _CRT: WideString): WideString;
+    function localRetirada2G(const _CNPJ: WideString; const _CPF: WideString; 
+                             const _xLgr: WideString; const _nro: WideString; 
+                             const _xCpl: WideString; const _xBairro: WideString; 
+                             const _cMun: WideString; const _xMun: WideString; const _UF: WideString): WideString;
+    function destinatario2G(const _CNPJ: WideString; const _CPF: WideString; 
+                            const _xNome: WideString; const _xLgr: WideString; 
+                            const _nro: WideString; const _xCpl: WideString; 
+                            const _xBairro: WideString; const _cMun: WideString; 
+                            const _xMun: WideString; const _UF: WideString; const _CEP: WideString; 
+                            const _cPais: WideString; const _xPais: WideString; 
+                            const _fone: WideString; const _IE: WideString; 
+                            const _IESUF: WideString; const _email: WideString): WideString;
+    function localEntrega2G(const _CNPJ: WideString; const _CPF: WideString; 
+                            const _xLgr: WideString; const _nro: WideString; 
+                            const _xCpl: WideString; const _xBairro: WideString; 
+                            const _cMun: WideString; const _xMun: WideString; const _UF: WideString): WideString;
+    function identificador2G(_cUF: Integer; _cNF: Integer; const _natOp: WideString; 
+                             _indPag: Integer; _mod: Integer; _serie: Integer; _nNF: Integer; 
+                             _dEmi: TDateTime; _dSaiEnt: TDateTime; const _hSaiEnt: WideString; 
+                             _tpNF: Integer; const _cMunFG: WideString; const _NFref: WideString; 
+                             _tpImp: Integer; _tpEmis: Integer; _cDV: Integer; _tpAmb: Integer; 
+                             _finNFe: Integer; _procEmi: Integer; const _verProc: WideString; 
+                             _dhCont: TDateTime; const _xJust: WideString): WideString;
+    function transportador2G(const _modFrete: WideString; const _transporta: WideString; 
+                             const _retTransp: WideString; const _veicTransp: WideString; 
+                             const _reboque: WideString; const _vagao: WideString; 
+                             const _balsa: WideString; const _vol: WideString): WideString;
+    function icms2G(const _orig: WideString; const _CST: WideString; _modBC: Integer; 
+                    _pRedBC: Double; _vBC: Double; _pICMS: Double; _vICMS: Double; 
+                    _modBCST: Integer; _pMVAST: Double; _pRedBCST: Double; _vBCST: Double; 
+                    _pICMSST: Double; _vICMSST: Double; _vBCSTRet: Double; _vICMSSRet: Double; 
+                    _vBCSTDest: Double; _vICMSSTDest: Double; _motDesICMS: Integer; _pBCOp: Double; 
+                    const _UFST: WideString; _pCredSN: Double; _vCredICMSSN: Double): WideString;
+    function ISSQN2G(_vBC: Double; _vAliq: Double; _vISSQN: Double; const _cMunFG: WideString; 
+                     _cListServ: Integer; const _cSitTrib: WideString): WideString;
+    function infAdic2G(const _infAdFisco: WideString; const _infCpl: WideString; 
+                       const _obsCont: WideString; const _obsFisco: WideString; 
+                       const _procRef: WideString): WideString;
+    function produto2G(const _cProd: WideString; const _cEAN: WideString; const _xProd: WideString; 
+                       const _NCM: WideString; const _EXTIPI: WideString; _CFOP: Integer; 
+                       const _uCom: WideString; const _qCom: WideString; const _vUnCom: WideString; 
+                       _vProd: Double; const _cEANTrib: WideString; const _uTrib: WideString; 
+                       const _qTrib: WideString; const _vUnTrib: WideString; _vFrete: Double; 
+                       _vSeg: Double; _vDesc: Double; _vOutro: Double; _indTot: Integer; 
+                       const _DI: WideString; const _DetEspecifico: WideString; 
+                       const _xPed: WideString; _nItemPed: Integer): WideString;
+    function veicProd2G(_tpOp: Integer; const _chassi: WideString; const _cCor: WideString; 
+                        const _xCor: WideString; const _pot: WideString; const _cilin: WideString; 
+                        const _peloL: WideString; const _pesoB: WideString; 
+                        const _nSerie: WideString; const _tpComb: WideString; 
+                        const _nMotor: WideString; const _CMT: WideString; const _dist: WideString; 
+                        const _anoMod: WideString; const _anoFab: WideString; 
+                        const _tpPint: WideString; const _tpVeic: WideString; 
+                        const _espVeic: WideString; const _VIN: WideString; 
+                        const _condVeic: WideString; const _cMod: WideString; 
+                        const _cCorDENATRAN: WideString; const _lota: WideString; 
+                        const _tpRest: WideString): WideString;
+    function comb2G(const _cProdANP: WideString; const _CODIF: WideString; _qTemp: Double; 
+                    const _UFCons: WideString; _qBCProd: Double; _vAliqProd: Double; _vCIDE: Double): WideString;
+    function NFRefP(_cUF: Integer; const _AAMM: WideString; const _CNPJ: WideString; 
+                    const _CPF: WideString; const _IE: WideString; _mod: Integer; _serie: Integer; 
+                    _nNF: Integer): WideString;
+    function CTeRef(const _CTe: WideString): WideString;
+    function ECFRef(const _mod: WideString; _nECF: Integer; _nCOO: Integer): WideString;
+    function forDia(_dia: Integer; const _qtde: WideString): WideString;
+    function deduc(const _xDed: WideString; _vDed: Double): WideString;
+    function cana(const _safra: WideString; const _ref: WideString; const _forDias: WideString; 
+                  const _qTotMes: WideString; const _qTotAnt: WideString; 
+                  const _qTotGer: WideString; const _deducs: WideString; _vFor: Double; 
+                  _vTotDed: Double; _vLiqFor: Double): WideString;
+    function NFe2G(const _versao: WideString; const _Id: WideString; const _ide: WideString; 
+                   const _emit: WideString; const _avulsa: WideString; const _dest: WideString; 
+                   const _retirada: WideString; const _entrega: WideString; 
+                   const _detalhes: WideString; const _total: WideString; 
+                   const _transp: WideString; const _cobr: WideString; const _infAdic: WideString; 
+                   const _exporta: WideString; const _compra: WideString; const _cana: WideString): WideString;
+    function imposto2G(const _icms: WideString; const _ipi: WideString; const _ii: WideString; 
+                       const _pis: WideString; const _pisst: WideString; const _cofins: WideString; 
+                       const _cofinsst: WideString; const _issqn: WideString): WideString;
+    function Txt2XML(const txt: WideString; geraChaveNFe: Integer; 
+                     const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                     out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                     out msgResultado: WideString): WideString;
+    function Txt2XML2G(const txt: WideString; geraChaveNFe: Integer; 
+                       const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                       out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                       out msgResultado: WideString): WideString;
+    function XML2Txt(const XML: WideString; out erros: WideString; out qtErros: Integer; 
+                     out resultado: Integer; out msgResultado: WideString): WideString;
+    function versaoLicenca(const CNPJ: WideString; const licenca: WideString): WideString;
+    function ftpUpload(const servidorFTP: WideString; const nomeArquivoRemoto: WideString; 
+                       const nomeArquivoLocal: WideString; const usuario: WideString; 
+                       const senha: WideString; out msgResultado: WideString): Integer;
+    function ftpDownload(const servidorFTP: WideString; const nomeArquivoRemoto: WideString; 
+                         const nomeArquivoLocal: WideString; const usuario: WideString; 
+                         const senha: WideString; out msgResultado: WideString): Integer;
+    function EnviaManDest(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; const chaveNFe: WideString; 
+                          const CNPJAutor: WideString; const dhEvento: WideString; 
+                          tpEvento: Integer; const xJust: WideString; out nroProtocolo: WideString; 
+                          out dhProtocolo: WideString; const proxy: WideString; 
+                          const usuario: WideString; const senha: WideString; 
+                          const licenca: WideString): WideString;
+    function ConsultaNFDest(const siglaWS: WideString; const siglaUF: WideString; 
+                            tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                            const Versao: WideString; out msgDados: WideString; 
+                            out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const CNPJ: WideString; indNFe: Integer; 
+                            indEmi: Integer; const ultNSU: WideString; out dhResp: WideString; 
+                            out indCont: Integer; out ultNSUConsultado: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString; const licenca: WideString): WideString;
+    function DownloadNFWS(const siglaWS: WideString; const siglaUF: WideString; 
+                          tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                          const Versao: WideString; out msgDados: WideString; 
+                          out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; const CNPJDest: WideString; 
+                          const chaveNFe: WideString; const proxy: WideString; 
+                          const usuario: WideString; const senha: WideString; 
+                          const licenca: WideString): WideString;
+    function DownloadNFWeb(const nomeCertificado: WideString; const chaveNFe: WideString; 
+                           const CNPJ: WideString; out resultado: Integer; 
+                           out msgResultado: WideString; const licenca: WideString): WideString;
+    function InutilizaNroNF2G_xBase(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                    const nomeCertificado: WideString; const Versao: WideString; 
+                                    out msgDados: WideString; out msgRetWS: WideString; 
+                                    out cStat: Integer; out msgResultado: WideString; 
+                                    const cUF: WideString; const ano: WideString; 
+                                    const CNPJ: WideString; const modelo: WideString; 
+                                    const serie: WideString; const nroNFeInicial: WideString; 
+                                    const nroNFeFinal: WideString; const justificativa: WideString; 
+                                    out nProtocoloInut: WideString; out dProtocoloInut: WideString; 
+                                    const proxy: WideString; const licenca: WideString): WideString;
+    function EnviaGNRE(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                       const Versao: WideString; var msgDados: WideString; 
+                       out msgRetWS: WideString; out msgResultado: WideString; 
+                       out nroRecibo: WideString; out dhRecibo: WideString; 
+                       out tEstProc: WideString; const proxy: WideString; 
+                       const usuario: WideString; const senha: WideString): Integer;
+    function BuscaGNRE(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                       const Versao: WideString; out msgDados: WideString; 
+                       out msgRetWS: WideString; const nroRecibo: WideString; out cStat: Integer; 
+                       out msgResultado: WideString; const proxy: WideString; 
+                       const usuario: WideString; const senha: WideString): WideString;
+    function ConsultaConfigGNRE(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                                const Versao: WideString; out msgDados: WideString; 
+                                const UF: WideString; const receita: WideString; 
+                                out cStat: Integer; out msgResultado: WideString; 
+                                const proxy: WideString; const usuario: WideString; 
+                                const senha: WideString): WideString;
+    function CancelaNFEvento(const siglaWS: WideString; tipoAmbiente: Integer; 
+                             const nomeCertificado: WideString; const Versao: WideString; 
+                             out msgDados: WideString; out msgRetWS: WideString; 
+                             out cStat: Integer; out msgResultado: WideString; 
+                             const chaveNFe: WideString; const nProtocolo: WideString; 
+                             const justificativa: WideString; const dhEvento: WideString; 
+                             out nProtocoloCanc: WideString; out dProtocoloCanc: WideString; 
+                             const proxy: WideString; const usuario: WideString; 
+                             const senha: WideString; const licenca: WideString): WideString;
+    function ConsultaNFEvento(const siglaWS: WideString; tipoAmbiente: Integer; 
+                              const nomeCertificado: WideString; const Versao: WideString; 
+                              out msgDados: WideString; out msgRetWS: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              const chaveNFe: WideString; out protNFe: WideString; 
+                              out eventoCanc: WideString; out eventoCCe: WideString; 
+                              const proxy: WideString; const usuario: WideString; 
+                              const senha: WideString): WideString;
+    function produto2GItem(const _cProd: WideString; const _cEAN: WideString; 
+                           const _xProd: WideString; const _NCM: WideString; 
+                           const _EXTIPI: WideString; _CFOP: Integer; const _uCom: WideString; 
+                           const _qCom: WideString; const _vUnCom: WideString; _vProd: Double; 
+                           const _cEANTrib: WideString; const _uTrib: WideString; 
+                           const _qTrib: WideString; const _vUnTrib: WideString; _vFrete: Double; 
+                           _vSeg: Double; _vDesc: Double; _vOutro: Double; _indTot: Integer; 
+                           const _DI: WideString; const _DetEspecifico: WideString; 
+                           const _xPed: WideString; const _nItemPed: WideString): WideString;
+    function imposto2GNovo(_vTotTrib: Double; const _icms: WideString; const _ipi: WideString; 
+                           const _ii: WideString; const _pis: WideString; const _pisst: WideString; 
+                           const _cofins: WideString; const _cofinsst: WideString; 
+                           const _issqn: WideString): WideString;
+    function totalICMSNovo(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; vProd: Double; 
+                           vFrete: Double; vSeg: Double; vDesc: Double; vII: Double; vIPI: Double; 
+                           vPIS: Double; vCOFINS: Double; vOutro: Double; vNF: Double; 
+                           vTotTrib: Double): WideString;
+    function produto2GFCI(const _cProd: WideString; const _cEAN: WideString; 
+                          const _xProd: WideString; const _NCM: WideString; 
+                          const _EXTIPI: WideString; _CFOP: Integer; const _uCom: WideString; 
+                          const _qCom: WideString; const _vUnCom: WideString; _vProd: Double; 
+                          const _cEANTrib: WideString; const _uTrib: WideString; 
+                          const _qTrib: WideString; const _vUnTrib: WideString; _vFrete: Double; 
+                          _vSeg: Double; _vDesc: Double; _vOutro: Double; _indTot: Integer; 
+                          const _DI: WideString; const _DetEspecifico: WideString; 
+                          const _xPed: WideString; const _nItemPed: WideString; 
+                          const _nFCI: WideString): WideString;
+    function EnvEmail2(const emailRemetente: WideString; const nomeRemetente: WideString; 
+                       const emailDestinatario: WideString; const emailBcc: WideString; 
+                       const assunto: WideString; const mensagem: WideString; 
+                       const arquivos: WideString; const smtpCliente: WideString; 
+                       const smtpPorta: WideString; const smtpSSL: WideString; 
+                       const smtpUsuario: WideString; const smtpSenha: WideString; 
+                       const HTML: WideString; const confirmacao: WideString; 
+                       out msgResultado: WideString; const timeout: WideString): Integer;
+    function EnviaNFSincrono(const siglaWS: WideString; const NFe: WideString; 
+                             const nomeCertificado: WideString; const Versao: WideString; 
+                             out msgDados: WideString; out msgRetWS: WideString; 
+                             out cStat: Integer; out msgResultado: WideString; 
+                             out nroProtocolo: WideString; out dhProtocolo: WideString; 
+                             out NFAssinada: WideString; const proxy: WideString; 
+                             const usuario: WideString; const senha: WideString; 
+                             const licenca: WideString): WideString;
+    function EnviaLoteV3(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         const msgDados: WideString; GZip: Integer; out msgRetWS: WideString; 
+                         out msgResultado: WideString; out nRec: WideString; 
+                         out dhRecbto: WideString; out tMed: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString; 
+                         const licenca: WideString): Integer;
+    function BuscaLoteV3(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         out msgDados: WideString; out cStat: Integer; 
+                         out msgResultado: WideString; const nroRecibo: WideString; 
+                         out cMsg: WideString; out xMsg: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString): WideString;
+    function identificador300(cUF: Integer; cNF: Integer; const natOp: WideString; indPag: Integer; 
+                              mod_: Integer; serie: Integer; nNF: Integer; const dhEmi: WideString; 
+                              const dhSaiEnt: WideString; tpNF: Integer; idDest: Integer; 
+                              const cMunFG: WideString; const NFref_Opc: WideString; 
+                              tpImp: Integer; tpEmis: Integer; cDV: Integer; tpAmb: Integer; 
+                              finNFe: Integer; indFinal: Integer; indPres: Integer; 
+                              procEmi: Integer; const verProc: WideString; 
+                              const dhCont_Opc: WideString; const xJust_Opc: WideString): WideString;
+    function destinatario300(const CNPJ: WideString; const CPF: WideString; 
+                             const idEstrangeiro: WideString; const xNome: WideString; 
+                             const xLgr: WideString; const nro: WideString; const xCpl: WideString; 
+                             const xBairro: WideString; const cMun: WideString; 
+                             const xMun: WideString; const UF: WideString; const CEP: WideString; 
+                             const cPais: WideString; const xPais: WideString; 
+                             const fone: WideString; const IE: WideString; const IESUF: WideString; 
+                             const eMail: WideString): WideString;
+    function pagamento(const tPag: WideString; vPag: Double; const CNPJ_Opc: WideString; 
+                       const tBand_Opc: WideString; const cAut_Opc: WideString): WideString;
+    function NFe300(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                    const emit: WideString; const avulsa_Opc: WideString; const dest: WideString; 
+                    const retirada_Opc: WideString; const entrega_Opc: WideString; 
+                    const detalhes: WideString; const total: WideString; const transp: WideString; 
+                    const cobr_Opc: WideString; const pag_Opc: WideString; 
+                    const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                    const compra_Opc: WideString; const cana_Opc: WideString): WideString;
+    function geraUrlNFCe(const idToken: WideString; const Token: WideString; 
+                         const versaoQRCode: WideString; const NFCe: WideString; 
+                         var url: WideString; out msgResultado: WideString): Integer;
+    function destinatario310(const CNPJ: WideString; const CPF: WideString; 
+                             const idEstrangeiro: WideString; const xNome: WideString; 
+                             const xLgr: WideString; const nro: WideString; 
+                             const xCpl_Opc: WideString; const xBairro: WideString; 
+                             const cMun: WideString; const xMun: WideString; const UF: WideString; 
+                             const CEP_Opc: WideString; const cPais_Opc: WideString; 
+                             const xPais_Opc: WideString; const fone_Opc: WideString; 
+                             const indIEDest: WideString; const IE_Opc: WideString; 
+                             const IESUF_Opc: WideString; const IM_Opc: WideString; 
+                             const eMail_Opc: WideString): WideString;
+    function NFe310(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                    const emit: WideString; const avulsa_Opc: WideString; 
+                    const dest_Opc: WideString; const retirada_Opc: WideString; 
+                    const entrega_Opc: WideString; const detalhes: WideString; 
+                    const total: WideString; const transp: WideString; const cobr_Opc: WideString; 
+                    const pag_Opc: WideString; const infAdic_Opc: WideString; 
+                    const exporta_Opc: WideString; const compra_Opc: WideString; 
+                    const cana_Opc: WideString; const autXML_Opc: WideString): WideString;
+    function produto310(const cProd: WideString; const cEAN: WideString; const xProd: WideString; 
+                        const NCM: WideString; const NVE_Opc: WideString; 
+                        const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                        const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                        const cEANTrib: WideString; const uTrib: WideString; 
+                        const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                        vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                        const DI_Opc: WideString; const detExport_Opc: WideString; 
+                        const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                        const nItemPed_Opc: WideString; const nFCI_Opc: WideString): WideString;
+    function adi310(nAdicao: Integer; nSeqAdic: Integer; const cFabricante: WideString; 
+                    vDescDI_Opc: Double; const nDraw_Opc: WideString): WideString;
+    function DI310(const nDI: WideString; const dDi: WideString; const xLocDesemb: WideString; 
+                   const UFDesemb: WideString; const dDesemb: WideString; tpViaTransp: Integer; 
+                   vAFRMM_Opc: Double; tpIntermedio: Integer; const CNPJ_Opc: WideString; 
+                   const UFTerceiro_Opc: WideString; const cExportador: WideString; 
+                   const adi: WideString): WideString;
+    function detExport(const nDraw_Opc: WideString; const nRE: WideString; const chNFe: WideString; 
+                       const qExport: WideString): WideString;
+    function nRECOPI(const nRECOPI: WideString): WideString;
+    function icms310(const orig: WideString; const CST: WideString; modBC: Integer; pRedBC: Double; 
+                     vBC: Double; pICMS: Double; vICMS: Double; modBCST: Integer; pMVAST: Double; 
+                     pRedBCST: Double; vBCST: Double; pICMSST: Double; vICMSST: Double; 
+                     vBCSTRet: Double; vICMSSTRet: Double; vBCICMSSTDest: Double; 
+                     vICMSSTDest: Double; motDesICMS: Integer; pBCOp: Double; 
+                     const UFST: WideString; pCredSN: Double; vCredICMSSN: Double; 
+                     vICMSDeson: Double; vICMSOp: Double; pDif: Double; vICMSDif: Double): WideString;
+    function totalICMS310(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; vProd: Double; 
+                          vFrete: Double; vSeg: Double; vDesc: Double; vII: Double; vIPI: Double; 
+                          vPIS: Double; vCOFINS: Double; vOutro: Double; vNF: Double; 
+                          vTotTrib: Double; vICMSDeson: Double): WideString;
+    function detalhe310(nItem: Integer; const produto: WideString; const imposto: WideString; 
+                        const infAdProd_Opc: WideString; pDevol_Opc: Double; vIPIDevol_Opc: Double): WideString;
+    function ISSQN310(vBC: Double; vAliq: Double; vISSQN: Double; const cMunFG: WideString; 
+                      const cListServ: WideString; vDeducao_Opc: Double; vOutro_Opc: Double; 
+                      vDescIncond_Opc: Double; vDescCond_Opc: Double; vISSRet_Opc: Double; 
+                      const indISS: WideString; const cServico_Opc: WideString; 
+                      const cMun_Opc: WideString; const cPais_Opc: WideString; 
+                      const nProcesso_Opc: WideString; const indIncentivo: WideString): WideString;
+    function totalISS310(vServ_Opc: Double; vBC_Opc: Double; vISS_Opc: Double; vPIS_Opc: Double; 
+                         vCOFINS_Opc: Double; const dCompet: WideString; vDeducao_Opc: Double; 
+                         vOutro_Opc: Double; vDescIncond_Opc: Double; vDescCond_Opc: Double; 
+                         vISSRet_Opc: Double; const cRegTrib_Opc: WideString): WideString;
+    function exporta310(const UFSaidaPais: WideString; const xLocEmbarq: WideString; 
+                        const xLocDespacho_Opc: WideString): WideString;
+    function comb310(const cProdANP: WideString; pMixGN_Opc: Double; const CODIF_Opc: WideString; 
+                     qTemp_Opc: Double; const UFCons: WideString; qBCProd_Opc: Double; 
+                     vAliqProd_Opc: Double; vCIDE_Opc: Double): WideString;
+    function imposto310(vTotTrib: Double; const Grupo_Icms: WideString; 
+                        const Grupo_Ipi: WideString; const Grupo_Ii: WideString; 
+                        const Grupo_Pis: WideString; const Grupo_Pisst: WideString; 
+                        const Grupo_Cofins: WideString; const Grupo_Cofinsst: WideString; 
+                        const Grupo_Issqn: WideString): WideString;
+    function autXML(const CNPJ: WideString; const CPF: WideString): WideString;
+    function ValidaProcNFe(const nomeArquivo: WideString; out resultado: Integer; 
+                           const nomeCertificado: WideString; out msgResultado: WideString; 
+                           const proxy_Opc: WideString; const usuario_Opc: WideString; 
+                           const senha_Opc: WideString): WideString;
+    function XML2Txt310(const XML: WideString; out erros: WideString; out qtErros: Integer; 
+                        out resultado: Integer; out msgResultado: WideString): WideString;
+    function ValidaSchemaXML(const XML: WideString; const NomeArquivoSchemaXML: WideString; 
+                             out msgResultado: WideString; out qtdeErros: Integer; 
+                             out erroXML: WideString): Integer;
+    function geraQRCode(const url: WideString; escala: Integer; const nomeArquivo: WideString; 
+                        out msgResultado: WideString): Integer;
+    function NVE(const NVE: WideString): WideString;
+    function ConsultaCT(const siglaWS: WideString; const siglaUF: WideString; 
+                        tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                        const Versao: WideString; out msgDados: WideString; 
+                        out msgRetWS: WideString; out msgResultado: WideString; 
+                        const chaveCTe: WideString; const proxy: WideString; 
+                        const usuario: WideString; const senha: WideString): Integer;
+    function EnviaEPEC(const siglaWS: WideString; tipoAmbiente: Integer; 
+                       const nomeCertificado: WideString; const Versao: WideString; 
+                       out msgDados: WideString; out msgRetWS: WideString; out resultado: Integer; 
+                       out msgResultado: WideString; const XMLNFe: WideString; 
+                       const dhEvento: WideString; out nProtocoloEPEC: WideString; 
+                       out dProtocoloEPEC: WideString; out listaChNFe: WideString; 
+                       const proxy: WideString; const usuario: WideString; const senha: WideString; 
+                       const licenca: WideString): WideString;
+    function geraPdfDACTE(const XML: WideString; const logo: WideString; 
+                          const quadroRecibo: WideString; const visualizar: WideString; 
+                          const parametros: WideString; out msgResultado: WideString): Integer;
+    function Txt2XML310(const txt: WideString; geraChaveNFe: Integer; 
+                        const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                        out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                        out msgResultado: WideString): WideString;
+    function consNSU(const siglaWS: WideString; tipoAmbiente: Integer; 
+                     const nomeCertificado: WideString; const Versao: WideString; 
+                     out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                     out msgResultado: WideString; const CNPJ: WideString; const cUF: WideString; 
+                     const NSU: WideString; out verAplic: WideString; out dhResp: WideString; 
+                     out ultNSU: WideString; out maxNSU: WideString; out NSUXML: WideString; 
+                     out schemaXML: WideString; const proxy: WideString; const usuario: WideString; 
+                     const senha: WideString; const licenca: WideString): WideString;
+    function distNSU(const siglaWS: WideString; tipoAmbiente: Integer; 
+                     const nomeCertificado: WideString; const Versao: WideString; 
+                     out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                     out msgResultado: WideString; const CNPJ: WideString; const cUF: WideString; 
+                     const ultNSURecebido: WideString; out verAplic: WideString; 
+                     out dhResp: WideString; out ultNSU: WideString; out maxNSU: WideString; 
+                     out qtdeDocto: Integer; const proxy: WideString; const usuario: WideString; 
+                     const senha: WideString; const licenca: WideString): WideString;
+    function EnviaPedProrrog(const siglaWS: WideString; tipoAmbiente: Integer; 
+                             const nomeCertificado: WideString; const Versao: WideString; 
+                             out msgDados: WideString; out msgRetWS: WideString; 
+                             out cStat: Integer; out msgResultado: WideString; 
+                             const chaveNFe: WideString; const nProt: WideString; 
+                             const itensPedido: WideString; const tpEvento: WideString; 
+                             textoAcentuado: Integer; nroSeq: Integer; 
+                             const dataEvento: WideString; out nroProtocolo: WideString; 
+                             out dhProtocolo: WideString; const proxy: WideString; 
+                             const usuario: WideString; const senha: WideString; 
+                             const licenca: WideString): WideString;
+    function itemPedido(const numItem: WideString; const qtdeItem: WideString): WideString;
+    function EnviaCancPedProrrog(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                 const nomeCertificado: WideString; const Versao: WideString; 
+                                 out msgDados: WideString; out msgRetWS: WideString; 
+                                 out cStat: Integer; out msgResultado: WideString; 
+                                 const chaveNFe: WideString; const tpEvento: WideString; 
+                                 const idPedidoCancelado: WideString; const nProt: WideString; 
+                                 textoAcentuado: Integer; nroSeq: Integer; 
+                                 const dataEvento: WideString; out nroProtocolo: WideString; 
+                                 out dhProtocolo: WideString; const proxy: WideString; 
+                                 const usuario: WideString; const senha: WideString; 
+                                 const licenca: WideString): WideString;
+    function encerrante(const nBico: WideString; const nBomba_Opc: WideString; 
+                        const nTanque: WideString; const vEncIni: WideString; 
+                        const vEncFin: WideString): WideString;
+    function combNT2015002(const cProdANP: WideString; pMixGN_Opc: Double; 
+                           const CODIF_Opc: WideString; qTemp_Opc: Double; 
+                           const UFCons: WideString; qBCProd_Opc: Double; vAliqProd_Opc: Double; 
+                           vCIDE_Opc: Double; const encerrante_Opc: WideString): WideString;
+    function pagamentoNT2015002(const tPag: WideString; vPag: Double; const CNPJ_Opc: WideString; 
+                                const tBand_Opc: WideString; const cAut_Opc: WideString; 
+                                const tpIntegra_Opc: WideString): WideString;
+    function AssinarNFCe(const NFe: WideString; const nomeCertificado: WideString; 
+                         const idToken: WideString; const Token: WideString; 
+                         const versaoQRCode: WideString; const URLConsulta: WideString; 
+                         const indSinc: WideString; out cStat: Integer; 
+                         out msgResultado: WideString; out lote: WideString; out urlNFCe: WideString): WideString;
+    function produtoNT2015003(const cProd: WideString; const cEAN: WideString; 
+                              const xProd: WideString; const NCM: WideString; 
+                              const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                              const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                              const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                              const cEANTrib: WideString; const uTrib: WideString; 
+                              const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                              vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                              const DI_Opc: WideString; const detExport_Opc: WideString; 
+                              const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                              const nItemPed_Opc: WideString; const nFCI_Opc: WideString): WideString;
+    function ICMSUFDest(vBCUFDest: Double; pFCPUFDest: Double; pICMSUFDest: Double; 
+                        pICMSInter: Double; pICMSInterPart: Double; vFCPUFDest: Double; 
+                        vICMSUFDest: Double; vICMSUFRemet: Double): WideString;
+    function totalICMSNT2015003(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; 
+                                vProd: Double; vFrete: Double; vSeg: Double; vDesc: Double; 
+                                vII: Double; vIPI: Double; vPIS: Double; vCOFINS: Double; 
+                                vOutro: Double; vNF: Double; vTotTrib: Double; vICMSDeson: Double; 
+                                vICMSUFDest_Opc: Double; vICMSUFRemet_Opc: Double; 
+                                vFCPUFDest_Opc: Double): WideString;
+    function impostoNT2015003(vTotTrib: Double; const Grupo_Icms: WideString; 
+                              const Grupo_Ipi: WideString; const Grupo_Ii: WideString; 
+                              const Grupo_Pis: WideString; const Grupo_Pisst: WideString; 
+                              const Grupo_Cofins: WideString; const Grupo_Cofinsst: WideString; 
+                              const Grupo_Issqn: WideString; const Grupo_ICMSUFDest: WideString): WideString;
+    function calcICMSUFDest(formaCalculo: Integer; valorBase: Double; aliqDestino: Double; 
+                            aliqInterestadual: Double; aliqFCP: Double; anoOperacao: Integer; 
+                            out vBCUFDest: Double; out pFCPUFDest: Double; out pICMSUFDest: Double; 
+                            out pICMSInter: Double; out pICMSInterPart: Double; 
+                            out vFCPUFDest: Double; out vICMSUFDest: Double; 
+                            out vICMSUFRemet: Double; out vBCOpeInter: Double; 
+                            out vICMSOpeInter: Double; out cResultado: Integer; 
+                            out msgResultado: WideString): WideString;
+    function Txt2XML2015003(const txt: WideString; geraChaveNFe: Integer; 
+                            const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                            out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                            out msgResultado: WideString): WideString;
+    function consChNFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                       const nomeCertificado: WideString; const Versao: WideString; 
+                       out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                       out msgResultado: WideString; const CNPJ: WideString; 
+                       const chaveNFe: WideString; out verAplic: WideString; 
+                       out NSUXML: WideString; out schemaXML: WideString; const proxy: WideString; 
+                       const usuario: WideString; const senha: WideString; const licenca: WideString): WideString;
+    function identificador400(cUF: Integer; cNF: Integer; const natOp: WideString; mod_: Integer; 
+                              serie: Integer; nNF: Integer; const dhEmi: WideString; 
+                              const dhSaiEnt: WideString; tpNF: Integer; idDest: Integer; 
+                              const cMunFG: WideString; const NFref_Opc: WideString; 
+                              tpImp: Integer; tpEmis: Integer; cDV: Integer; tpAmb: Integer; 
+                              finNFe: Integer; indFinal: Integer; indPres: Integer; 
+                              procEmi: Integer; const verProc: WideString; 
+                              const dhCont_Opc: WideString; const xJust_Opc: WideString): WideString;
+    function produto400(const cProd: WideString; const cEAN: WideString; const xProd: WideString; 
+                        const NCM: WideString; const NVE_Opc: WideString; 
+                        const CEST_Opc: WideString; const indEscala_Opc: WideString; 
+                        const CNPJFab_Opc: WideString; const cBenef_Opc: WideString; 
+                        const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                        const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                        const cEANTrib: WideString; const uTrib: WideString; 
+                        const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                        vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                        const DI_Opc: WideString; const detExport_Opc: WideString; 
+                        const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                        const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                        const rastro_Opc: WideString): WideString;
+    function rastro(const nLote: WideString; qLote: Double; dFab: TDateTime; dVal: TDateTime; 
+                    const cAgreg_Opc: WideString): WideString;
+    function med400(const cProdANVISA: WideString; vPMC: Double): WideString;
+    function comb400(const cProdANP: WideString; const descANP: WideString; pGLP_Opc: Double; 
+                     pGNn_Opc: Double; pGNi_Opc: Double; vPart_Opc: Double; 
+                     const CODIF_Opc: WideString; qTemp_Opc: Double; const UFCons: WideString; 
+                     qBCProd_Opc: Double; vAliqProd_Opc: Double; vCIDE_Opc: Double; 
+                     const encerrante_Opc: WideString): WideString;
+    function icms400(const orig: WideString; const CST: WideString; modBC: Integer; pRedBC: Double; 
+                     vBC: Double; pICMS: Double; vICMS: Double; modBCST: Integer; pMVAST: Double; 
+                     pRedBCST: Double; vBCST: Double; pICMSST: Double; vICMSST: Double; 
+                     vBCSTRet: Double; vICMSSRet: Double; vBCSTDest: Double; vICMSSTDest: Double; 
+                     motDesICMS: Integer; pBCOp: Double; const UFST: WideString; pCredSN: Double; 
+                     vCredICMSSN: Double; vICMSDeson: Double; vICMSOp: Double; pDif: Double; 
+                     vICMSDif: Double; vBCFCP: Double; pFCP: Double; vFCP: Double; 
+                     vBCFCPST: Double; pFCPST: Double; vFCPST: Double; vBCFCPSTRet: Double; 
+                     pFCPSTRet: Double; vFCPSTRet: Double; pST: Double): WideString;
+    function ICMSUFDest400(vBCUFDest: Double; vBCFCPUFDest_Opc: Double; pFCPUFDest_Opc: Double; 
+                           pICMSUFDest: Double; pICMSInter: Double; pICMSInterPart: Double; 
+                           vFCPUFDest_Opc: Double; vICMSUFDest: Double; vICMSUFRemet: Double): WideString;
+    function totalICMS400(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; vProd: Double; 
+                          vFrete: Double; vSeg: Double; vDesc: Double; vII: Double; vIPI: Double; 
+                          vPIS: Double; vCOFINS: Double; vOutro: Double; vNF: Double; 
+                          vTotTrib: Double; vICMSDeson: Double; vICMSUFDest_Opc: Double; 
+                          vICMSUFRemet_Opc: Double; vFCPUFDest_Opc: Double; vFCP: Double; 
+                          vFCPST: Double; vFCPSTRet: Double; vIPIDevol: Double): WideString;
+    function AssinarNFCe400(const NFe: WideString; const nomeCertificado: WideString; 
+                            const idToken: WideString; const Token: WideString; 
+                            const versaoQRCode: WideString; const URLConsulta: WideString; 
+                            const urlChave: WideString; const indSinc: WideString; 
+                            out cStat: Integer; out msgResultado: WideString; out lote: WideString; 
+                            out urlNFCe: WideString): WideString;
+    function pagamento400(const detPag: WideString; vTroco_Opc: Double): WideString;
+    function detPag(const indPag_Opc: WideString; const tPag: WideString; vPag: Double; 
+                    const tpIntegra_Opc: WideString; const CNPJ_Opc: WideString; 
+                    const tBand_Opc: WideString; const cAut_Opc: WideString): WideString;
+    function IPI400(const CNPJProd: WideString; const cSelo: WideString; qSelo: Double; 
+                    const cEnq: WideString; const CST: WideString; vBC: Double; pIPI: Double; 
+                    vIPI: Double; qUnid: Double; vUnid: Double): WideString;
+    function produto400VFP(const cProd: WideString; const cEAN: WideString; 
+                           const xProd: WideString; const NCM: WideString; 
+                           const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                           const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                           const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                           const cEANTrib: WideString; const uTrib: WideString; 
+                           const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                           vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                           const DI_Opc: WideString; const detExport_Opc: WideString; 
+                           const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                           const nItemPed_Opc: WideString; const camposV400: WideString): WideString;
+    function icms400VFP(const orig: WideString; const CST: WideString; modBC: Integer; 
+                        pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; 
+                        modBCST: Integer; pMVAST: Double; pRedBCST: Double; vBCST: Double; 
+                        pICMSST: Double; vICMSST: Double; vBCSTRet: Double; vICMSSTRet: Double; 
+                        vBCICMSSTDest: Double; vICMSSTDest: Double; motDesICMS: Integer; 
+                        pBCOp: Double; const UFST: WideString; pCredSN: Double; 
+                        vCredICMSSN: Double; vICMSDeson: Double; vICMSOp: Double; pDif: Double; 
+                        vICMSDif: Double; const camposV400: WideString): WideString;
+    function calcICMSUFDest400(formaCalculo: Integer; valorBase: Double; aliqDestino: Double; 
+                               aliqInterestadual: Double; valorBaseFCP: Double; aliqFCP: Double; 
+                               anoOperacao: Integer; out vBCUFDest: Double; out pFCPUFDest: Double; 
+                               out pICMSUFDest: Double; out pICMSInter: Double; 
+                               out pICMSInterPart: Double; out vFCPUFDest: Double; 
+                               out vICMSUFDest: Double; out vICMSUFRemet: Double; 
+                               out vBCOpeInter: Double; out vICMSOpeInter: Double; 
+                               out cResultado: Integer; out msgResultado: WideString; 
+                               out vBCFCPUFDest: Double): WideString;
+    function envRegSaida(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         out msgDados: WideString; out msgRetWS: WideString; 
+                         out msgResultado: WideString; const chaveNFe: WideString; 
+                         const nSeqRegSaida: WideString; const dtHrRegSaida: WideString; 
+                         const placaVeiculo_Opc: WideString; const UFVeiculo_Opc: WideString; 
+                         const placaCarreta_Opc: WideString; const UFCarreta_Opc: WideString; 
+                         const placaCarreta2_Opc: WideString; const UFCarreta2_Opc: WideString; 
+                         const qtdVias_Opc: WideString; const formSeg_Opc: WideString; 
+                         out dhRecbto: WideString; out nProt: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString; 
+                         const licenca: WideString): Integer;
+    function cancRegSaida(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; 
+                          out msgResultado: WideString; const chaveNFe: WideString; 
+                          const nProt: WideString; const xJust: WideString; 
+                          out dhRecbto: WideString; out nProtocolo: WideString; 
+                          const proxy: WideString; const usuario: WideString; 
+                          const senha: WideString; const licenca: WideString): Integer;
+    function icmsEfet(const orig: WideString; const CST: WideString; vBCSTRet_Opc: Double; 
+                      pST_Opc: Double; vICMSSTRet_Opc: Double; vBCFCPSTRet_Opc: Double; 
+                      pFCPSTRet_Opc: Double; vFCPSTRet_Opc: Double; pRedBCEfet_Opc: Double; 
+                      vBCEfet_Opc: Double; pICMSEfet_Opc: Double; vICMSEfet_Opc: Double): WideString;
+    function EnviaPrestDesacordo(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                 const nomeCertificado: WideString; const Versao: WideString; 
+                                 out msgDados: WideString; out msgRetWS: WideString; 
+                                 out cStat: Integer; out msgResultado: WideString; 
+                                 const chaveCTe: WideString; const CNPJTomador: WideString; 
+                                 const xObs: WideString; const dhEvento: WideString; 
+                                 out nProtocolo: WideString; out dProtocolo: WideString; 
+                                 const proxy: WideString; const usuario: WideString; 
+                                 const senha: WideString; const licenca: WideString): WideString;
+    function CancelaNFSubst(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const chaveNFe: WideString; 
+                            const nProtocolo: WideString; const justificativa: WideString; 
+                            const dhEvento: WideString; const verAplic: WideString; 
+                            const chaveNFeSubst: WideString; out nProtocoloCanc: WideString; 
+                            out dProtocoloCanc: WideString; const proxy: WideString; 
+                            const usuario: WideString; const senha: WideString; 
+                            const licenca: WideString): WideString;
+    function infRespTec(const CNPJ: WideString; const xContato: WideString; 
+                        const eMail: WideString; const fone: WideString; const idCSRT: WideString; 
+                        const CSRT_Opc: WideString; const chaveNFe_Opc: WideString): WideString;
+    function localEntregaNT201805(const CNPJ: WideString; const CPF: WideString; 
+                                  const xNome_Opc: WideString; const xLgr: WideString; 
+                                  const nro: WideString; const xCpl_Opc: WideString; 
+                                  const xBairro: WideString; const cMun: WideString; 
+                                  const xMun: WideString; const UF: WideString; 
+                                  const CEP_Opc: WideString; const cPais_Opc: WideString; 
+                                  const xPais_Opc: WideString; const fone_Opc: WideString; 
+                                  const eMail_Opc: WideString; const IE_Opc: WideString): WideString;
+    function localRetiradaNT201805(const CNPJ: WideString; const CPF: WideString; 
+                                   const xNome_Opc: WideString; const xLgr: WideString; 
+                                   const nro: WideString; const xCpl_Opc: WideString; 
+                                   const xBairro: WideString; const cMun: WideString; 
+                                   const xMun: WideString; const UF: WideString; 
+                                   const CEP_Opc: WideString; const cPais_Opc: WideString; 
+                                   const xPais_Opc: WideString; const fone_Opc: WideString; 
+                                   const eMail_Opc: WideString; const IE_Opc: WideString): WideString;
+    function medNT201805(const cProdANVISA: WideString; const xMotivoIsencao_Opc: WideString; 
+                         vPMC: Double): WideString;
+    function icmsEfetNT201805(const orig: WideString; const CST: WideString; vBCSTRet: Double; 
+                              pST: Double; vICMSSubstituto: Double; vICMSSTRet: Double; 
+                              vBCFCPSTRet: Double; pFCPSTRet: Double; vFCPSTRet: Double; 
+                              pRedBCEfet: Double; vBCEfet: Double; pICMSEfet: Double; 
+                              vICMSEfet: Double; vBCSTDest: Double; vICMSSTDest: Double): WideString;
+    function NFe201805(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                       const emit: WideString; const avulsa_Opc: WideString; 
+                       const dest_Opc: WideString; const retirada_Opc: WideString; 
+                       const entrega_Opc: WideString; const detalhes: WideString; 
+                       const total: WideString; const transp: WideString; 
+                       const cobr_Opc: WideString; const pag_Opc: WideString; 
+                       const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                       const compra_Opc: WideString; const cana_Opc: WideString; 
+                       const autXML_Opc: WideString; const infRespTec_Opc: WideString): WideString;
+    function identificador202006(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                 mod_: Integer; serie: Integer; nNF: Integer; 
+                                 const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                 tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                 const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                 cDV: Integer; tpAmb: Integer; finNFe: Integer; indFinal: Integer; 
+                                 indPres: Integer; procEmi: Integer; const verProc: WideString; 
+                                 const dhCont_Opc: WideString; const xJust_Opc: WideString; 
+                                 indIntermed_Opc: Integer): WideString;
+    function infIntermed(const CNPJ: WideString; const idCadIntTran: WideString): WideString;
+    function NFe202006(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                       const emit: WideString; const avulsa_Opc: WideString; 
+                       const dest_Opc: WideString; const retirada_Opc: WideString; 
+                       const entrega_Opc: WideString; const detalhes: WideString; 
+                       const total: WideString; const transp: WideString; 
+                       const cobr_Opc: WideString; const pag_Opc: WideString; 
+                       const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                       const compra_Opc: WideString; const cana_Opc: WideString; 
+                       const autXML_Opc: WideString; const infRespTec_Opc: WideString; 
+                       const infIntermed_Opc: WideString): WideString;
+    function EnviaAtorInter(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const chaveNFe: WideString; 
+                            const CNPJAutor: WideString; const dhEvento: WideString; 
+                            const cOrgaoAutor: WideString; tpAutor: Integer; 
+                            const verAplic: WideString; const CNPJCPFAutorizado: WideString; 
+                            tpAutorizacao: Integer; nroSeqEvento: Integer; 
+                            out nroProtocolo: WideString; out dhProtocolo: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString; const licenca: WideString): WideString;
+    function detPag202006(const indPag_Opc: WideString; const tPag: WideString; 
+                          const xPag_Opc: WideString; vPag: Double; 
+                          const tpIntegra_Opc: WideString; const CNPJ_Opc: WideString; 
+                          const tBand_Opc: WideString; const cAut_Opc: WideString): WideString;
+    function EnviaCENFE(const siglaWS: WideString; tipoAmbiente: Integer; 
+                        const nomeCertificado: WideString; const Versao: WideString; 
+                        out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                        out msgResultado: WideString; const chaveNFe: WideString; 
+                        const dhEvento: WideString; nroCENFe: Integer; const verAplic: WideString; 
+                        const dhEntrega: WideString; const nDoc: WideString; 
+                        const xNome: WideString; latGPS: Double; longGPS: Double; 
+                        const hashComprovante: WideString; const dhHashComprovante: WideString; 
+                        out nProtocolo: WideString; out dProtocolo: WideString; 
+                        const proxy: WideString; const usuario: WideString; 
+                        const senha: WideString; const licenca: WideString): WideString;
+    function calcSha1(const texto: WideString): WideString;
+    function EnviaCancCENFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const chaveNFe: WideString; 
+                            const dhEvento: WideString; nroCancCE: Integer; 
+                            const verAplic: WideString; const nProtEvento: WideString; 
+                            out nProtocolo: WideString; out dProtocolo: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString; const licenca: WideString): WideString;
+    function icmsNT2020005(const orig: WideString; const CST: WideString; modBC: Integer; 
+                           pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; 
+                           modBCST: Integer; pMVAST: Double; pRedBCST: Double; vBCST: Double; 
+                           pICMSST: Double; vICMSST: Double; vBCSTRet: Double; vICMSSRet: Double; 
+                           vBCSTDest: Double; vICMSSTDest: Double; motDesICMS: Integer; 
+                           pBCOp: Double; const UFST: WideString; pCredSN: Double; 
+                           vCredICMSSN: Double; vICMSDeson: Double; vICMSOp: Double; pDif: Double; 
+                           vICMSDif: Double; vBCFCP: Double; pFCP: Double; vFCP: Double; 
+                           vBCFCPST: Double; pFCPST: Double; vFCPST: Double; vBCFCPSTRet: Double; 
+                           pFCPSTRet: Double; vFCPSTRet: Double; pST: Double; pFCPDif: Double; 
+                           vFCPDif: Double; vFCPEfet: Double; vICMSSTDeson: Double; 
+                           motDesICMSST: Integer): WideString;
+    function PISSTNT2020005(vBC: Double; pPIS: Double; vPIS: Double; qBCProd: Double; 
+                            vAliqProd: Double; indSomaPISST: Integer): WideString;
+    function COFINSSTNT2020005(vBC: Double; pCOFINS: Double; vCOFINS: Double; qBCProd: Double; 
+                               vAliqProd: Double; indSomaCOFINSST: Integer): WideString;
+    function detalheNT2021004(nItem: Integer; const produto: WideString; const imposto: WideString; 
+                              const infAdProd_Opc: WideString; pDevol_Opc: Double; 
+                              vIPIDevol_Opc: Double; const obsContItem_Opc: WideString; 
+                              const obsFiscoItem_Opc: WideString): WideString;
+    function procRefNT2021004(const nProc: WideString; indProc: Integer; const tpAto_Opc: WideString): WideString;
+    function ConsGTIN(const nomeCertificado: WideString; const Versao: WideString; 
+                      out msgDados: WideString; out msgRetWS: WideString; 
+                      out msgResultado: WideString; const GTIN: WideString; out dhResp: WideString; 
+                      out tpGTIN: WideString; out xProd: WideString; out NCM: WideString; 
+                      out CEST1: WideString; out CEST2: WideString; out CEST3: WideString; 
+                      const proxy: WideString; const usuario: WideString; const senha: WideString): Integer;
+    function NFeSigRef(const NFe: WideString): WideString;
+    function combNT2023001(const cProdANP: WideString; const descANP: WideString; pGLP_Opc: Double; 
+                           pGNn_Opc: Double; pGNi_Opc: Double; vPart_Opc: Double; 
+                           const CODIF_Opc: WideString; qTemp_Opc: Double; 
+                           const UFCons: WideString; qBCProd_Opc: Double; vAliqProd_Opc: Double; 
+                           vCIDE_Opc: Double; const encerrante_Opc: WideString; pBio_Opc: Double; 
+                           const origComb_Opc: WideString): WideString;
+    function origComb(indImport: Integer; cUFOrig: Integer; pOrig: Double): WideString;
+    function icms02(const orig: WideString; qBCMono_Opc: Double; adRemICMS: Double; 
+                    vICMSMono: Double): WideString;
+    function icms15(const orig: WideString; qBCMono_Opc: Double; adRemICMS: Double; 
+                    vICMSMono: Double; qBCMonoReten_Opc: Double; adRemICMSReten: Double; 
+                    vICMSMonoReten: Double; pRedAdRem_Opc: Double; motRedAdRem_Opc: Integer): WideString;
+    function icms53(const orig: WideString; qBCMono_Opc: Double; adRemICMS_Opc: Double; 
+                    vICMSMonoOp_Opc: Double; pDif_Opc: Double; vICMSMonoDif_Opc: Double; 
+                    vICMSMono_Opc: Double): WideString;
+    function icms61(const orig: WideString; qBCMonoRet_Opc: Double; adRemICMSRet: Double; 
+                    vICMSMonoRet: Double): WideString;
+    function totalICMSNT2023001(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; 
+                                vProd: Double; vFrete: Double; vSeg: Double; vDesc: Double; 
+                                vII: Double; vIPI: Double; vPIS: Double; vCOFINS: Double; 
+                                vOutro: Double; vNF: Double; vTotTrib: Double; vICMSDeson: Double; 
+                                vICMSUFDest_Opc: Double; vICMSUFRemet_Opc: Double; 
+                                vFCPUFDest_Opc: Double; vFCP: Double; vFCPST: Double; 
+                                vFCPSTRet: Double; vIPIDevol: Double; qBCMono_Opc: Double; 
+                                vICMSMono_Opc: Double; qBCMonoReten_Opc: Double; 
+                                vICMSMonoReten_Opc: Double; qBCMonoRet_Opc: Double; 
+                                vICMSMonoRet_Opc: Double): WideString;
+    function totalICMSNT2023001VFP(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; 
+                                   vProd: Double; vFrete: Double; vSeg: Double; vDesc: Double; 
+                                   vII: Double; vIPI: Double; vPIS: Double; vCOFINS: Double; 
+                                   vOutro: Double; vNF: Double; vTotTrib: Double; 
+                                   vICMSDeson: Double; vICMSUFDest_Opc: Double; 
+                                   vICMSUFRemet_Opc: Double; vFCPUFDest_Opc: Double; vFCP: Double; 
+                                   vFCPST: Double; vFCPSTRet: Double; vIPIDevol: Double; 
+                                   const camposNT2023001: WideString): WideString;
+    function detPag2023004(const indPag_Opc: WideString; const tPag: WideString; 
+                           const xPag_Opc: WideString; vPag: Double; 
+                           const tpIntegra_Opc: WideString; const CNPJ_Opc: WideString; 
+                           const tBand_Opc: WideString; const cAut_Opc: WideString; 
+                           const dPag_Opc: WideString; const CNPJPag_Opc: WideString; 
+                           const UFPag_Opc: WideString; const CNPJReceb_Opc: WideString; 
+                           const idTermPag_Opc: WideString): WideString;
+    function icmsNT2023004(const orig: WideString; const CST: WideString; modBC: Integer; 
+                           pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; 
+                           modBCST: Integer; pMVAST: Double; pRedBCST: Double; vBCST: Double; 
+                           pICMSST: Double; vICMSST: Double; vBCSTRet: Double; vICMSSRet: Double; 
+                           vBCSTDest: Double; vICMSSTDest: Double; motDesICMS: Integer; 
+                           pBCOp: Double; const UFST: WideString; pCredSN: Double; 
+                           vCredICMSSN: Double; vICMSDeson: Double; vICMSOp: Double; pDif: Double; 
+                           vICMSDif: Double; vBCFCP: Double; pFCP: Double; vFCP: Double; 
+                           vBCFCPST: Double; pFCPST: Double; vFCPST: Double; vBCFCPSTRet: Double; 
+                           pFCPSTRet: Double; vFCPSTRet: Double; pST: Double; pFCPDif: Double; 
+                           vFCPDif: Double; vFCPEfet: Double; vICMSSTDeson: Double; 
+                           motDesICMSST: Integer; indDeduzDeson: Integer; 
+                           const cBenefRBC: WideString): WideString;
+    function CredPresumido(const cCredPresumido: WideString; pCredPresumido: Double; 
+                           vCredPresumido: Double): WideString;
+    function produtoNT2019001(const cProd: WideString; const cEAN: WideString; 
+                              const xProd: WideString; const NCM: WideString; 
+                              const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                              const indEscala_Opc: WideString; const CNPJFab_Opc: WideString; 
+                              const cBenef_Opc: WideString; const EXTIPI_Opc: WideString; 
+                              CFOP: Integer; const uCom: WideString; const qCom: WideString; 
+                              const vUnCom: WideString; vProd: Double; const cEANTrib: WideString; 
+                              const uTrib: WideString; const qTrib: WideString; 
+                              const vUnTrib: WideString; vFrete: Double; vSeg: Double; 
+                              vDesc: Double; vOutro: Double; indTot: Integer; 
+                              const DI_Opc: WideString; const detExport_Opc: WideString; 
+                              const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                              const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                              const rastro_Opc: WideString; const credPresumido_Opc: WideString): WideString;
+    function EnviaIENFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                        const nomeCertificado: WideString; const Versao: WideString; 
+                        out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                        out msgResultado: WideString; const CNPJAutor: WideString; 
+                        const chaveNFe: WideString; const dhEvento: WideString; nSeqIENFe: Integer; 
+                        const verAplic: WideString; const dhTentativaEntrega: WideString; 
+                        nTentativa: Integer; tpMotivo: Integer; const xJustMotivo: WideString; 
+                        latGPS: Double; longGPS: Double; const hashTentativaEntrega: WideString; 
+                        const dhHashTentativaEntrega: WideString; out nProtocolo: WideString; 
+                        out dProtocolo: WideString; const proxy: WideString; 
+                        const usuario: WideString; const senha: WideString; 
+                        const licenca: WideString): WideString;
+    function EnviaCancIENFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const CNPJAutor: WideString; 
+                            const chaveNFe: WideString; const dhEvento: WideString; 
+                            nSeqCancIENFe: Integer; const verAplic: WideString; 
+                            const nProtEvento: WideString; out nProtocolo: WideString; 
+                            out dProtocolo: WideString; const proxy: WideString; 
+                            const usuario: WideString; const senha: WideString; 
+                            const licenca: WideString): WideString;
+    function EnviaManDest2(const siglaWS: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                           out msgResultado: WideString; const chaveNFe: WideString; 
+                           const CNPJAutor: WideString; const dhEvento: WideString; 
+                           tpEvento: Integer; nSeqEvento: Integer; const xJust: WideString; 
+                           out nroProtocolo: WideString; out dhProtocolo: WideString; 
+                           const proxy: WideString; const usuario: WideString; 
+                           const senha: WideString; const licenca: WideString): WideString;
+    function EnviaECONF(const siglaWS: WideString; tipoAmbiente: Integer; 
+                        const nomeCertificado: WideString; const Versao: WideString; 
+                        out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                        out msgResultado: WideString; const chaveNFe: WideString; 
+                        const detPag: WideString; const dhEvento: WideString; nSeqEvento: Integer; 
+                        const verAplic: WideString; out nProtocolo: WideString; 
+                        out dProtocolo: WideString; const proxy: WideString; 
+                        const usuario: WideString; const senha: WideString; 
+                        const licenca: WideString): WideString;
+    function EnviaCancECONF(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const chaveNFe: WideString; 
+                            const nProtEvento: WideString; const dhEvento: WideString; 
+                            nSeqEvento: Integer; const verAplic: WideString; 
+                            out nProtocolo: WideString; out dProtocolo: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString; const licenca: WideString): WideString;
+    function detPagECONF(const indPag_Opc: WideString; const tPag: WideString; 
+                         const xPag_Opc: WideString; vPag: Double; const dPag: WideString; 
+                         const CNPJPag_Opc: WideString; const UFPag_Opc: WideString; 
+                         const CNPJIF_Opc: WideString; const tBand_Opc: WideString; 
+                         const cAut_Opc: WideString; const CNPJReceb_Opc: WideString; 
+                         const UFReceb_Opc: WideString): WideString;
+    function defensivo(const nReceituario: WideString; const CPFRespTec: WideString): WideString;
+    function guiaTransito(tpGuia: Integer; const UFGuia_Opc: WideString; 
+                          const serieGuia_Opc: WideString; const nGuia: WideString): WideString;
+    function NFe2024003(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                        const emit: WideString; const avulsa_Opc: WideString; 
+                        const dest_Opc: WideString; const retirada_Opc: WideString; 
+                        const entrega_Opc: WideString; const detalhes: WideString; 
+                        const total: WideString; const transp: WideString; 
+                        const cobr_Opc: WideString; const pag_Opc: WideString; 
+                        const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                        const compra_Opc: WideString; const cana_Opc: WideString; 
+                        const autXML_Opc: WideString; const infRespTec_Opc: WideString; 
+                        const infIntermed_Opc: WideString; const agropecuario_Opc: WideString): WideString;
+    function identificadorRTC(cUF: Integer; cNF: Integer; const natOp: WideString; mod_: Integer; 
+                              serie: Integer; nNF: Integer; const dhEmi: WideString; 
+                              const dhSaiEnt: WideString; tpNF: Integer; idDest: Integer; 
+                              const cMunFG: WideString; const NFref_Opc: WideString; 
+                              tpImp: Integer; tpEmis: Integer; cDV: Integer; tpAmb: Integer; 
+                              finNFe: Integer; indFinal: Integer; indPres: Integer; 
+                              procEmi: Integer; const verProc: WideString; 
+                              const dhCont: WideString; const xJust: WideString; 
+                              indIntermed_Opc: Integer; const cMunFGIBS_Opc: WideString; 
+                              const tpNFDebito_Opc: WideString; const tpNFCredito_Opc: WideString; 
+                              const gCompraGov_Opc: WideString; 
+                              const NFePagAntecipado_Opc: WideString): WideString;
+    function gCompraGov(tpEnteGov: Integer; pRedutor: Double; tpOperGov: Integer): WideString;
+    function IS_(const CSTIS: WideString; const cClassTribIS: WideString; vBCIS: Double; 
+                 PIS: Double; adRemIS_Opc: Double; const uTrib_Opc: WideString; qTrib_Opc: Double; 
+                 vIS: Double): WideString;
+    function IBSCBS(const CST: WideString; const cClassTrib: WideString; 
+                    const gTributo: WideString; const gCredPresIBSZFM_Opc: WideString): WideString;
+    function gIBSUF(pIBSUF: Double; pDif_Opc: Double; vDif_Opc: Double; vDevTrib_Opc: Double; 
+                    pRedAliq_Opc: Double; pAliqEfet_Opc: Double; vIBSUF: Double): WideString;
+    function gIBSMun(pIBSMun: Double; pDif_Opc: Double; vDif_Opc: Double; vDevTrib_Opc: Double; 
+                     pRedAliq_Opc: Double; pAliqEfet_Opc: Double; vIBSMun: Double): WideString;
+    function gCBS(pCBS: Double; pDif_Opc: Double; vDif_Opc: Double; vDevTrib_Opc: Double; 
+                  pRedAliq_Opc: Double; pAliqEfet_Opc: Double; vCBS: Double): WideString;
+    function gTribRegular(const CSTReg: WideString; const cClassTribReg: WideString; 
+                          pAliqEfetRegIBSUF: Double; vTribRegIBSUF: Double; 
+                          pAliqEfetRegIBSMun: Double; vTribRegIBSMun: Double; 
+                          pAliqEfetRegCBS: Double; vTribRegCBS: Double): WideString;
+    function gIBSCredPres(const cCredPres: WideString; pCredPres: Double; vCredPres_Alt: Double; 
+                          vCredPresCondSus_Alt: Double): WideString;
+    function gCBSCredPres(const cCredPres: WideString; pCredPres: Double; vCredPres_Alt: Double; 
+                          vCredPresCondSus_Alt: Double): WideString;
+    function gIBSCBSMono(qBCMono: Double; adRemIBS: Double; adRemCBS: Double; vIBSMono: Double; 
+                         vCBSMono: Double; qBCMonoReten_Opc: Double; adRemIBSReten_Opc: Double; 
+                         vIBSMonoReten_Opc: Double; adRemCBSReten_Opc: Double; 
+                         vCBSMonoReten_Opc: Double; qBCMonoRet_Opc: Double; 
+                         adRemIBSRet_Opc: Double; vIBSMonoRet_Opc: Double; adRemCBSRet_Opc: Double; 
+                         vCBSMonoRet_Opc: Double; pDifIBS_Opc: Double; vIBSMonoDif_Opc: Double; 
+                         pDifCBS_Opc: Double; vCBSMonoDif_Opc: Double; vTotIBSMonoItem: Double; 
+                         vTotCBSMonoItem: Double): WideString;
+    function DFeReferenciado(const chaveAcesso: WideString; nItem: Integer): WideString;
+    function gIBSCBS(vBC: Double; const gIBSUF: WideString; const gIBSMun: WideString; 
+                     vIBS: Double; const gCBS: WideString; const gTribRegular_Opc: WideString; 
+                     const gIBSCredPres_Opc: WideString; const gCBSCredPres_Opc: WideString; 
+                     const gTribCompraGov_Opc: WideString): WideString;
+    function impostoRTC(vTotTrib: Double; const Grupo_Icms: WideString; 
+                        const Grupo_Ipi: WideString; const Grupo_Ii: WideString; 
+                        const Grupo_Pis: WideString; const Grupo_Pisst: WideString; 
+                        const Grupo_Cofins: WideString; const Grupo_Cofinsst: WideString; 
+                        const Grupo_Issqn: WideString; const Grupo_ICMSUFDest: WideString; 
+                        const Grupo_IS: WideString; const Grupo_IBSCBS: WideString): WideString;
+    function gIBSTot(vDif_UF: Double; vDevTrib_UF: Double; vIBSUF: Double; vDif_Mun: Double; 
+                     vDevTrib_Mun: Double; vIBSMun: Double; vIBS: Double; vCredPres: Double; 
+                     vCredPresCondSus: Double): WideString;
+    function gCBSTot(vDif: Double; vDevTrib: Double; vCBS: Double; vCredPres: Double; 
+                     vCredPresCondSus: Double): WideString;
+    function gMonoTot(vIBSMono: Double; vCBSMono: Double; vIBSMonoReten: Double; 
+                      vCBSMonoReten: Double; vIBSMonoRet: Double; vCBSMonoRet: Double): WideString;
+    function IBSCBSTot(vBCIBSCBS: Double; const gIBS_Opc: WideString; const gCBS_Opc: WideString; 
+                       const gMono_Opc: WideString): WideString;
+    function totalRTC(const ICMSTot: WideString; const ISSQNtot: WideString; 
+                      const retTrib: WideString; vIS: Double; const IBSCBSTot: WideString; 
+                      vNFTot: Double): WideString;
+    function detalheRTC(nItem: Integer; const produto: WideString; const imposto: WideString; 
+                        const infAdProd_Opc: WideString; pDevol_Opc: Double; vIPIDevol_Opc: Double; 
+                        const obsContItem_Opc: WideString; const obsFiscoItem_Opc: WideString; 
+                        vItem_Opc: Double; const DFeReferenciado_Opc: WideString): WideString;
+    function ev112110_informaPagto(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   tpAutor: Integer; const CNPJAutor: WideString; 
+                                   const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                   const dhEvento: WideString; nSeqEvento: Integer; 
+                                   const verAplic: WideString; out nProtocolo: WideString; 
+                                   out dProtocolo: WideString; out msgDados: WideString; 
+                                   out msgRetWS: WideString; out cStat: Integer; 
+                                   out msgResultado: WideString; const proxy: WideString; 
+                                   const usuario: WideString; const senha: WideString; 
+                                   const licenca: WideString): WideString;
+    function ev211110_credPresumido(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                    const nomeCertificado: WideString; const Versao: WideString; 
+                                    tpAutor: Integer; const CNPJAutor: WideString; 
+                                    const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                    const dhEvento: WideString; nSeqEvento: Integer; 
+                                    const verAplic: WideString; const gCredPres: WideString; 
+                                    out nProtocolo: WideString; out dProtocolo: WideString; 
+                                    out msgDados: WideString; out msgRetWS: WideString; 
+                                    out cStat: Integer; out msgResultado: WideString; 
+                                    const proxy: WideString; const usuario: WideString; 
+                                    const senha: WideString; const licenca: WideString): WideString;
+    function gCredPres(nItem: Integer; vBC: Double; const cCredPresIBS_Opc: WideString; 
+                       pCredPresIBS_Opc: Double; vCredPresIBS_Opc: Double; 
+                       const cCredPresCBS_Opc: WideString; pCredPresCBS_Opc: Double; 
+                       vCredPresCBS_Opc: Double): WideString;
+    function ev211120_destConsumo(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                  const nomeCertificado: WideString; const Versao: WideString; 
+                                  tpAutor: Integer; const CNPJAutor: WideString; 
+                                  const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                  const dhEvento: WideString; nSeqEvento: Integer; 
+                                  const verAplic: WideString; const gConsumo: WideString; 
+                                  out nProtocolo: WideString; out dProtocolo: WideString; 
+                                  out msgDados: WideString; out msgRetWS: WideString; 
+                                  out cStat: Integer; out msgResultado: WideString; 
+                                  const proxy: WideString; const usuario: WideString; 
+                                  const senha: WideString; const licenca: WideString): WideString;
+    function gConsumo(nItem: Integer; vIBS: Double; vCBS: Double; qConsumo: Double; 
+                      const uConsumo: WideString; const DFeRef: WideString; nItemDFeRef: Integer): WideString;
+    function ev211124_perdaFOB(const siglaWS: WideString; tipoAmbiente: Integer; 
+                               const nomeCertificado: WideString; const Versao: WideString; 
+                               tpAutor: Integer; const CNPJAutor: WideString; 
+                               const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                               const dhEvento: WideString; nSeqEvento: Integer; 
+                               const verAplic: WideString; const gPerecimento: WideString; 
+                               out nProtocolo: WideString; out dProtocolo: WideString; 
+                               out msgDados: WideString; out msgRetWS: WideString; 
+                               out cStat: Integer; out msgResultado: WideString; 
+                               const proxy: WideString; const usuario: WideString; 
+                               const senha: WideString; const licenca: WideString): WideString;
+    function gPerecimento(nItem: Integer; vIBS: Double; vCBS: Double; qPerecimento: Double; 
+                          const uPerecimento: WideString): WideString;
+    function ev211128_aceiteDebito(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   tpAutor: Integer; const CNPJAutor: WideString; 
+                                   const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                   const dhEvento: WideString; nSeqEvento: Integer; 
+                                   const verAplic: WideString; const indAceitacao: WideString; 
+                                   out nProtocolo: WideString; out dProtocolo: WideString; 
+                                   out msgDados: WideString; out msgRetWS: WideString; 
+                                   out cStat: Integer; out msgResultado: WideString; 
+                                   const proxy: WideString; const usuario: WideString; 
+                                   const senha: WideString; const licenca: WideString): WideString;
+    function ev211130_imobilizaItem(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                    const nomeCertificado: WideString; const Versao: WideString; 
+                                    tpAutor: Integer; const CNPJAutor: WideString; 
+                                    const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                    const dhEvento: WideString; nSeqEvento: Integer; 
+                                    const verAplic: WideString; const gImobilizacao: WideString; 
+                                    out nProtocolo: WideString; out dProtocolo: WideString; 
+                                    out msgDados: WideString; out msgRetWS: WideString; 
+                                    out cStat: Integer; out msgResultado: WideString; 
+                                    const proxy: WideString; const usuario: WideString; 
+                                    const senha: WideString; const licenca: WideString): WideString;
+    function gImobilizacao(nItem: Integer; vIBS: Double; vCBS: Double; qImobilizado: Double; 
+                           const uImobilizado: WideString): WideString;
+    function ev211140_credCombustivel(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                      const nomeCertificado: WideString; const Versao: WideString; 
+                                      tpAutor: Integer; const CNPJAutor: WideString; 
+                                      const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                      const dhEvento: WideString; nSeqEvento: Integer; 
+                                      const verAplic: WideString; const gConsumoComb: WideString; 
+                                      out nProtocolo: WideString; out dProtocolo: WideString; 
+                                      out msgDados: WideString; out msgRetWS: WideString; 
+                                      out cStat: Integer; out msgResultado: WideString; 
+                                      const proxy: WideString; const usuario: WideString; 
+                                      const senha: WideString; const licenca: WideString): WideString;
+    function gConsumoComb(nItem: Integer; vIBS: Double; vCBS: Double; qComb: Double; 
+                          const uComb: WideString): WideString;
+    function ev211150_credBensServicos(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                       const nomeCertificado: WideString; const Versao: WideString; 
+                                       tpAutor: Integer; const CNPJAutor: WideString; 
+                                       const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                       const dhEvento: WideString; nSeqEvento: Integer; 
+                                       const verAplic: WideString; const gCredito: WideString; 
+                                       out nProtocolo: WideString; out dProtocolo: WideString; 
+                                       out msgDados: WideString; out msgRetWS: WideString; 
+                                       out cStat: Integer; out msgResultado: WideString; 
+                                       const proxy: WideString; const usuario: WideString; 
+                                       const senha: WideString; const licenca: WideString): WideString;
+    function gCredito(nItem: Integer; vCredIBS: Double; vCredCBS: Double): WideString;
+    function ev212110_transCredIBS(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   tpAutor: Integer; const CNPJAutor: WideString; 
+                                   const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                   const dhEvento: WideString; nSeqEvento: Integer; 
+                                   const verAplic: WideString; const indAceitacao: WideString; 
+                                   out nProtocolo: WideString; out dProtocolo: WideString; 
+                                   out msgDados: WideString; out msgRetWS: WideString; 
+                                   out cStat: Integer; out msgResultado: WideString; 
+                                   const proxy: WideString; const usuario: WideString; 
+                                   const senha: WideString; const licenca: WideString): WideString;
+    function ev212120_transCredCBS(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   tpAutor: Integer; const CNPJAutor: WideString; 
+                                   const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                   const dhEvento: WideString; nSeqEvento: Integer; 
+                                   const verAplic: WideString; const indAceitacao: WideString; 
+                                   out nProtocolo: WideString; out dProtocolo: WideString; 
+                                   out msgDados: WideString; out msgRetWS: WideString; 
+                                   out cStat: Integer; out msgResultado: WideString; 
+                                   const proxy: WideString; const usuario: WideString; 
+                                   const senha: WideString; const licenca: WideString): WideString;
+    function ev110001_cancEvento(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                 const nomeCertificado: WideString; const Versao: WideString; 
+                                 tpAutor: Integer; const CNPJAutor: WideString; 
+                                 const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                 const dhEvento: WideString; nSeqEvento: Integer; 
+                                 const verAplic: WideString; const tpEventoAut: WideString; 
+                                 const nProtEvento: WideString; out nProtocolo: WideString; 
+                                 out dProtocolo: WideString; out msgDados: WideString; 
+                                 out msgRetWS: WideString; out cStat: Integer; 
+                                 out msgResultado: WideString; const proxy: WideString; 
+                                 const usuario: WideString; const senha: WideString; 
+                                 const licenca: WideString): WideString;
+    function refNFe(const chaveNFe: WideString): WideString;
+    function gTransfCred(vIBS: Double; vCBS: Double): WideString;
+    function gTribCompraGov(pAliqIBSUF: Double; vTribIBSUF: Double; pAliqIBSMun: Double; 
+                            vTribIBSMun: Double; pAliqCBS: Double; vTribCBS: Double): WideString;
+    function gCredPresIBSZFM(tpCredPresIBSZFM: Integer; vCredPresIBSZFM: Double): WideString;
+    function ev112130_perdaCIF(const siglaWS: WideString; tipoAmbiente: Integer; 
+                               const nomeCertificado: WideString; const Versao: WideString; 
+                               tpAutor: Integer; const CNPJAutor: WideString; 
+                               const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                               const dhEvento: WideString; nSeqEvento: Integer; 
+                               const verAplic: WideString; const gPerecimento: WideString; 
+                               out nProtocolo: WideString; out dProtocolo: WideString; 
+                               out msgDados: WideString; out msgRetWS: WideString; 
+                               out cStat: Integer; out msgResultado: WideString; 
+                               const proxy: WideString; const usuario: WideString; 
+                               const senha: WideString; const licenca: WideString): WideString;
+    function ev112120_ImpALCZFM(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                const nomeCertificado: WideString; const Versao: WideString; 
+                                tpAutor: Integer; const CNPJAutor: WideString; 
+                                const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                const dhEvento: WideString; nSeqEvento: Integer; 
+                                const verAplic: WideString; const gPerecimento: WideString; 
+                                out nProtocolo: WideString; out dProtocolo: WideString; 
+                                out msgDados: WideString; out msgRetWS: WideString; 
+                                out cStat: Integer; out msgResultado: WideString; 
+                                const proxy: WideString; const usuario: WideString; 
+                                const senha: WideString; const licenca: WideString): WideString;
+    function ev112140_naoOcFornPagAnt(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                      const nomeCertificado: WideString; const Versao: WideString; 
+                                      tpAutor: Integer; const CNPJAutor: WideString; 
+                                      const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                      const dhEvento: WideString; nSeqEvento: Integer; 
+                                      const verAplic: WideString; const gPerecimento: WideString; 
+                                      out nProtocolo: WideString; out dProtocolo: WideString; 
+                                      out msgDados: WideString; out msgRetWS: WideString; 
+                                      out cStat: Integer; out msgResultado: WideString; 
+                                      const proxy: WideString; const usuario: WideString; 
+                                      const senha: WideString; const licenca: WideString): WideString;
+    function gItemNaoFornecido(nItem: Integer; vIBS: Double; vCBS: Double; qNaoFornecida: Double; 
+                               const uNaoFornecida: WideString): WideString;
+    function gConsumoZFM(nItem: Integer; vIBS: Double; vCBS: Double; qtde: Double; 
+                         const unidade: WideString): WideString;
+    function produtoRTC(const cProd: WideString; const cEAN: WideString; const xProd: WideString; 
+                        const NCM: WideString; const NVE_Opc: WideString; 
+                        const CEST_Opc: WideString; const indEscala_Opc: WideString; 
+                        const CNPJFab_Opc: WideString; const cBenef_Opc: WideString; 
+                        const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                        const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                        const cEANTrib: WideString; const uTrib: WideString; 
+                        const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                        vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                        const DI_Opc: WideString; const detExport_Opc: WideString; 
+                        const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                        const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                        const rastro_Opc: WideString; const credPresumido_Opc: WideString; 
+                        indBemMovelUsado_Opc: Integer): WideString;
+    function identificadorRTCVFP(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                 mod_: Integer; serie: Integer; nNF: Integer; 
+                                 const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                 tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                 const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                 cDV: Integer; tpAmb: Integer; finNFe: Integer; indFinal: Integer; 
+                                 indPres: Integer; procEmi: Integer; const verProc: WideString; 
+                                 const dhCont_Opc: WideString; const xJust_Opc: WideString; 
+                                 indIntermed_Opc: Integer; const camposRTC_Opc: WideString): WideString;
+    function gPerecimentoCIF(nItem: Integer; vIBS: Double; vCBS: Double; qPerecimento: Double; 
+                             const uPerecimento: WideString; vEstornoIBS: Double; 
+                             vEstornoCBS: Double): WideString;
+    function identificadorRTCv130(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                  mod_: Integer; serie: Integer; nNF: Integer; 
+                                  const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                  tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                  const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                  cDV: Integer; tpAmb: Integer; finNFe: Integer; indFinal: Integer; 
+                                  indPres: Integer; procEmi: Integer; const verProc: WideString; 
+                                  const dhCont: WideString; const xJust: WideString; 
+                                  indIntermed_Opc: Integer; const cMunFGIBS_Opc: WideString; 
+                                  const tpNFDebito_Opc: WideString; 
+                                  const tpNFCredito_Opc: WideString; 
+                                  const gCompraGov_Opc: WideString; 
+                                  const NFePagAntecipado_Opc: WideString; 
+                                  const dPrevEntrega_Opc: WideString): WideString;
+    function produtoRTCv130(const cProd: WideString; const cEAN: WideString; 
+                            const xProd: WideString; const NCM: WideString; 
+                            const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                            const indEscala_Opc: WideString; const CNPJFab_Opc: WideString; 
+                            const cBenef_Opc: WideString; const EXTIPI_Opc: WideString; 
+                            CFOP: Integer; const uCom: WideString; const qCom: WideString; 
+                            const vUnCom: WideString; vProd: Double; const cEANTrib: WideString; 
+                            const uTrib: WideString; const qTrib: WideString; 
+                            const vUnTrib: WideString; vFrete: Double; vSeg: Double; vDesc: Double; 
+                            vOutro: Double; indTot: Integer; const DI_Opc: WideString; 
+                            const detExport_Opc: WideString; const DetEspecifico_Opc: WideString; 
+                            const xPed_Opc: WideString; const nItemPed_Opc: WideString; 
+                            const nFCI_Opc: WideString; const rastro_Opc: WideString; 
+                            const credPresumido_Opc: WideString; indBemMovelUsado_Opc: Integer; 
+                            const tpCredPresIBSZFM_Opc: WideString): WideString;
+    function IBSCBSv130(const CST: WideString; const cClassTrib: WideString; 
+                        const indDoacao_Opc: WideString; const gTributo: WideString; 
+                        const gEstornoCred_Opc: WideString; const gCredPresumido_Opc: WideString): WideString;
+    function gAjusteCompet(const competApur: WideString; vIBS: Double; vCBS: Double): WideString;
+    function gEstornoCred(vIBSEstCred: Double; vCBSEstCred: Double): WideString;
+    function gCredPresOper(vBCCredPres: Double; const cCredPres: WideString; 
+                           pIBSCredPres_Opc: Double; vIBSCredPres_Opc: Double; 
+                           vIBSCredPresCondSus_Opc: Double; pCBSCredPres_Opc: Double; 
+                           vCBSCredPres_Opc: Double; vCBSCredPresCondSus_Opc: Double): WideString;
+    function gCredPresIBSZFMv130(const competApur: WideString; tpCredPresIBSZFM: Integer; 
+                                 vCredPresIBSZFM: Double): WideString;
+    function IBSCBSTotv130(vBCIBSCBS: Double; const gIBS_Opc: WideString; 
+                           const gCBS_Opc: WideString; const gMono_Opc: WideString; 
+                           const gEstornoCred_Opc: WideString): WideString;
+    function ev112150_atualizaDataPrevEntrega(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                              const nomeCertificado: WideString; 
+                                              const Versao: WideString; tpAutor: Integer; 
+                                              const CNPJAutor: WideString; 
+                                              const cOrgaoAutor: WideString; 
+                                              const chaveNFe: WideString; 
+                                              const dhEvento: WideString; nSeqEvento: Integer; 
+                                              const verAplic: WideString; 
+                                              const dPrevEntrega: WideString; 
+                                              out nProtocolo: WideString; 
+                                              out dProtocolo: WideString; out msgDados: WideString; 
+                                              out msgRetWS: WideString; out cStat: Integer; 
+                                              out msgResultado: WideString; 
+                                              const proxy: WideString; const usuario: WideString; 
+                                              const senha: WideString; const licenca: WideString): WideString;
+    function gIBSCBSv130(vBC: Double; const gIBSUF: WideString; const gIBSMun: WideString; 
+                         vIBS: Double; const gCBS: WideString; const gTribRegular_Opc: WideString; 
+                         const gTribCompraGov_Opc: WideString): WideString;
+    function identificadorRTCv140(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                  mod_: Integer; serie: Integer; nNF: Integer; 
+                                  const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                  tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                  const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                  cDV: Integer; tpAmb: Integer; finNFe: Integer; indFinal: Integer; 
+                                  indPres: Integer; procEmi: Integer; const verProc: WideString; 
+                                  const dhCont: WideString; const xJust: WideString; 
+                                  indIntermed_Opc: Integer; const cMunFGIBS_Opc: WideString; 
+                                  const tpNFDebito_Opc: WideString; 
+                                  const tpNFCredito_Opc: WideString; 
+                                  const gCompraGov_Opc: WideString; 
+                                  const NFePagAntecipado_Opc: WideString; 
+                                  const dPrevEntrega_Opc: WideString; const cIndOp_Opc: WideString): WideString;
+    function gCompraGovv140(tpEnteGov: Integer; pRedutor: Double; tpOperGov: Integer; 
+                            const refDFeAnt_Opc: WideString): WideString;
+    function refDFeAnt(const chaveDFe: WideString): WideString;
+    function emitenteRTC(const CNPJ: WideString; const CPF: WideString; const xNome: WideString; 
+                         const xFant: WideString; const xLgr: WideString; const nro: WideString; 
+                         const xCpl: WideString; const xBairro: WideString; const cMun: WideString; 
+                         const xMun: WideString; const UF: WideString; const CEP: WideString; 
+                         const cPais: WideString; const xPais: WideString; const fone: WideString; 
+                         const IE: WideString; const IEST: WideString; const IM: WideString; 
+                         const CNAE: WideString; const CRT: WideString; const ISUFEmit: WideString): WideString;
+    function gIBSUFv140(pIBSUF: Double; pDif_Opc: Double; vDif_Opc: Double; pDevTrib_Opc: Double; 
+                        vDevTrib_Opc: Double; pRedAliq_Opc: Double; pAliqEfet_Opc: Double; 
+                        vIBSUF: Double): WideString;
+    function gIBSMunv140(pIBSMun: Double; pDif_Opc: Double; vDif_Opc: Double; pDevTrib_Opc: Double; 
+                         vDevTrib_Opc: Double; pRedAliq_Opc: Double; pAliqEfet_Opc: Double; 
+                         vIBSMun: Double): WideString;
+    function gCBSv140(pCBS: Double; pDif_Opc: Double; vDif_Opc: Double; pDevTrib_Opc: Double; 
+                      vDevTrib_Opc: Double; pRedAliq_Opc: Double; pAliqEfet_Opc: Double; 
+                      const gALCZFMCBS_Opc: WideString; vCBS: Double): WideString;
+    function gALCZFMCBS(tpALCZFMCBS: Integer; const nProcSuframa_Opc: WideString; 
+                        pAliqEfetRegCBS: Double; vTribRegCBS: Double): WideString;
+    function gCredPresOperv140(nItem: Integer; vBCCredPres: Double; const cCredPres: WideString; 
+                               pIBSCredPres_Opc: Double; vIBSCredPres_Opc: Double; 
+                               pCBSCredPres_Opc: Double; vCBSCredPres_Opc: Double): WideString;
+    function gIBSCBSMonov150(const gIBSMonoAdRem_Opc: WideString; 
+                             const gIBSMonoAdValorem_Opc: WideString; 
+                             const gCBSMonoAdRem_Opc: WideString; 
+                             const gCBSMonoAdValorem_Opc: WideString; vTotIBSMonoItem: Double; 
+                             vTotCBSMonoItem: Double): WideString;
+    function gIBSMonoAdRem(qBCMono_Opc: Double; adRemIBS_Opc: Double; vIBSMono_Opc: Double; 
+                           qBCMonoReten_Opc: Double; adRemIBSReten_Opc: Double; 
+                           vIBSMonoReten_Opc: Double; vIBSMonoRet_Opc: Double; 
+                           qBCBioComb_Opc: Double; vIBSDiferenca_Opc: Double): WideString;
+    function gIBSMonoAdValorem(vBCMono_Opc: Double; pAliqMonoUF_Opc: Double; 
+                               vIBSMonoUF_Opc: Double; pAliqMonoMun_Opc: Double; 
+                               vIBSMonoMun_Opc: Double; vIBSMono_Opc: Double; 
+                               vBCMonoReten_Opc: Double; pAliqMonoReten_Opc: Double; 
+                               vIBSMonoReten_Opc: Double; vIBSMonoRet_Opc: Double; 
+                               qBCBioComb_Opc: Double; vIBSDiferenca_Opc: Double): WideString;
+    function gCBSMonoAdRem(qBCMono_Opc: Double; adRemCBS_Opc: Double; vCBSMono_Opc: Double; 
+                           qBCMonoReten_Opc: Double; adRemCBSReten_Opc: Double; 
+                           vCBSMonoReten_Opc: Double; vCBSMonoRet_Opc: Double; 
+                           qBCBioComb_Opc: Double; vCBSDiferenca_Opc: Double): WideString;
+    function gCBSMonoAdValorem(vBCMono_Opc: Double; pAliqMonoCBS_Opc: Double; vCBSMono_Opc: Double; 
+                               vBCMonoReten_Opc: Double; pAliqMonoReten_Opc: Double; 
+                               vCBSMonoReten_Opc: Double; vCBSMonoRet_Opc: Double; 
+                               qBCBioComb_Opc: Double; vCBSDiferenca_Opc: Double): WideString;
+    function produtoRTCvProdLiq(const cProd: WideString; const cEAN: WideString; 
+                                const xProd: WideString; const NCM: WideString; 
+                                const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                                const indEscala_Opc: WideString; const CNPJFab_Opc: WideString; 
+                                const cBenef_Opc: WideString; const EXTIPI_Opc: WideString; 
+                                CFOP: Integer; const uCom: WideString; const qCom: WideString; 
+                                const vUnCom: WideString; vProd: Double; 
+                                const cEANTrib: WideString; const uTrib: WideString; 
+                                const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                                vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                                const DI_Opc: WideString; const detExport_Opc: WideString; 
+                                const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                                const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                                const rastro_Opc: WideString; const credPresumido_Opc: WideString; 
+                                indBemMovelUsado_Opc: Integer; 
+                                const tpCredPresIBSZFM_Opc: WideString; 
+                                const vUnComLiq: WideString; vProdLiq: Double): WideString;
+    function ICMSPrevistoPagAnt(vICMSPrevisto: Double): WideString;
+    function totalRTCvProdLiqTot(const ICMSTot: WideString; const ISSQNtot: WideString; 
+                                 const retTrib: WideString; vIS: Double; 
+                                 const IBSCBSTot: WideString; vNFTot: Double; vProdLiqTot: Double): WideString;
+    function gPgto(nPag: Integer; const idTransacao: WideString; const tpMeioPgto: WideString; 
+                   const CNPJReceb: WideString; const CNPJBasePSP: WideString): WideString;
+    function NFeRTC(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                    const emit: WideString; const avulsa_Opc: WideString; 
+                    const dest_Opc: WideString; const retirada_Opc: WideString; 
+                    const entrega_Opc: WideString; const detalhes: WideString; 
+                    const total: WideString; const transp: WideString; const cobr_Opc: WideString; 
+                    const pag_Opc: WideString; const infAdic_Opc: WideString; 
+                    const exporta_Opc: WideString; const compra_Opc: WideString; 
+                    const cana_Opc: WideString; const autXML_Opc: WideString; 
+                    const infRespTec_Opc: WideString; const infIntermed_Opc: WideString; 
+                    const agropecuario_Opc: WideString; const gPgtoVinc_Opc: WideString): WideString;
+    function ev110300_vinculaPagto(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   tpAutor: Integer; const CNPJAutor: WideString; 
+                                   const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                   const dhEvento: WideString; nSeqEvento: Integer; 
+                                   const verAplic: WideString; const nProt: WideString; 
+                                   const idTransacao: WideString; const tpMeioPgto: WideString; 
+                                   const CNPJReceb: WideString; const CNPJBasePSP: WideString; 
+                                   out nProtocolo: WideString; out dProtocolo: WideString; 
+                                   out msgDados: WideString; out msgRetWS: WideString; 
+                                   out cStat: Integer; out msgResultado: WideString; 
+                                   const proxy: WideString; const usuario: WideString; 
+                                   const senha: WideString; const licenca: WideString): WideString;
+    property DefaultInterface: NFe_Util_2G_Interface read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoSCERecepcaoRFB provides a Create and CreateRemote method to          
 // create instances of the default interface _SCERecepcaoRFB exposed by              
@@ -6356,6 +8115,32 @@ type
   CoSCERecepcaoRFB = class
     class function Create: _SCERecepcaoRFB;
     class function CreateRemote(const MachineName: string): _SCERecepcaoRFB;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TSCERecepcaoRFB
+// Help String      : 
+// Default Interface: _SCERecepcaoRFB
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TSCERecepcaoRFB = class(TOleServer)
+  private
+    FIntf: _SCERecepcaoRFB;
+    function GetDefaultInterface: _SCERecepcaoRFB;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _SCERecepcaoRFB);
+    procedure Disconnect; override;
+    property DefaultInterface: _SCERecepcaoRFB read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6370,6 +8155,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CosceRecepcaoDPECCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _sceRecepcaoDPECCompletedEventHandler exposed by              
@@ -6380,6 +8191,32 @@ type
   CosceRecepcaoDPECCompletedEventHandler = class
     class function Create: _sceRecepcaoDPECCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _sceRecepcaoDPECCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TsceRecepcaoDPECCompletedEventHandler
+// Help String      : 
+// Default Interface: _sceRecepcaoDPECCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TsceRecepcaoDPECCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _sceRecepcaoDPECCompletedEventHandler;
+    function GetDefaultInterface: _sceRecepcaoDPECCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _sceRecepcaoDPECCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _sceRecepcaoDPECCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6394,6 +8231,32 @@ type
     class function CreateRemote(const MachineName: string): _sceRecepcaoDPECCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TsceRecepcaoDPECCompletedEventArgs
+// Help String      : 
+// Default Interface: _sceRecepcaoDPECCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TsceRecepcaoDPECCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _sceRecepcaoDPECCompletedEventArgs;
+    function GetDefaultInterface: _sceRecepcaoDPECCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _sceRecepcaoDPECCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _sceRecepcaoDPECCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoSCEConsultaRFB provides a Create and CreateRemote method to          
 // create instances of the default interface _SCEConsultaRFB exposed by              
@@ -6404,6 +8267,32 @@ type
   CoSCEConsultaRFB = class
     class function Create: _SCEConsultaRFB;
     class function CreateRemote(const MachineName: string): _SCEConsultaRFB;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TSCEConsultaRFB
+// Help String      : 
+// Default Interface: _SCEConsultaRFB
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TSCEConsultaRFB = class(TOleServer)
+  private
+    FIntf: _SCEConsultaRFB;
+    function GetDefaultInterface: _SCEConsultaRFB;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _SCEConsultaRFB);
+    procedure Disconnect; override;
+    property DefaultInterface: _SCEConsultaRFB read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6418,6 +8307,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CosceConsultaDPECCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _sceConsultaDPECCompletedEventHandler exposed by              
@@ -6428,6 +8343,32 @@ type
   CosceConsultaDPECCompletedEventHandler = class
     class function Create: _sceConsultaDPECCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _sceConsultaDPECCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TsceConsultaDPECCompletedEventHandler
+// Help String      : 
+// Default Interface: _sceConsultaDPECCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TsceConsultaDPECCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _sceConsultaDPECCompletedEventHandler;
+    function GetDefaultInterface: _sceConsultaDPECCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _sceConsultaDPECCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _sceConsultaDPECCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6442,6 +8383,32 @@ type
     class function CreateRemote(const MachineName: string): _sceConsultaDPECCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TsceConsultaDPECCompletedEventArgs
+// Help String      : 
+// Default Interface: _sceConsultaDPECCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TsceConsultaDPECCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _sceConsultaDPECCompletedEventArgs;
+    function GetDefaultInterface: _sceConsultaDPECCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _sceConsultaDPECCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _sceConsultaDPECCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoRecepcaoEvento provides a Create and CreateRemote method to          
 // create instances of the default interface _RecepcaoEvento exposed by              
@@ -6452,6 +8419,32 @@ type
   CoRecepcaoEvento = class
     class function Create: _RecepcaoEvento;
     class function CreateRemote(const MachineName: string): _RecepcaoEvento;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TRecepcaoEvento
+// Help String      : 
+// Default Interface: _RecepcaoEvento
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TRecepcaoEvento = class(TOleServer)
+  private
+    FIntf: _RecepcaoEvento;
+    function GetDefaultInterface: _RecepcaoEvento;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _RecepcaoEvento);
+    procedure Disconnect; override;
+    property DefaultInterface: _RecepcaoEvento read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6466,6 +8459,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler exposed by              
@@ -6476,6 +8495,32 @@ type
   CoNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler = class
     class function Create: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6490,6 +8535,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeAutorizacao provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeAutorizacao exposed by              
@@ -6500,6 +8571,32 @@ type
   CoNfeAutorizacao = class
     class function Create: _NfeAutorizacao;
     class function CreateRemote(const MachineName: string): _NfeAutorizacao;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeAutorizacao
+// Help String      : 
+// Default Interface: _NfeAutorizacao
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeAutorizacao = class(TOleServer)
+  private
+    FIntf: _NfeAutorizacao;
+    function GetDefaultInterface: _NfeAutorizacao;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeAutorizacao);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeAutorizacao read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6514,6 +8611,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler exposed by              
@@ -6524,6 +8647,32 @@ type
   CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler = class
     class function Create: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6538,6 +8687,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler exposed by              
@@ -6548,6 +8723,32 @@ type
   CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler = class
     class function Create: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6562,6 +8763,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeStatusServico provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeStatusServico exposed by              
@@ -6572,6 +8799,32 @@ type
   CoNfeStatusServico = class
     class function Create: _NfeStatusServico;
     class function CreateRemote(const MachineName: string): _NfeStatusServico;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeStatusServico
+// Help String      : 
+// Default Interface: _NfeStatusServico
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeStatusServico = class(TOleServer)
+  private
+    FIntf: _NfeStatusServico;
+    function GetDefaultInterface: _NfeStatusServico;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeStatusServico);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeStatusServico read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6586,6 +8839,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs exposed by              
@@ -6596,6 +8875,32 @@ type
   CoNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs = class
     class function Create: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6610,6 +8915,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeStatusServico2;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeStatusServico2
+// Help String      : 
+// Default Interface: _NfeStatusServico2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeStatusServico2 = class(TOleServer)
+  private
+    FIntf: _NfeStatusServico2;
+    function GetDefaultInterface: _NfeStatusServico2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeStatusServico2);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeStatusServico2 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_NfeStatusServico2_nfeCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg exposed by              
@@ -6620,6 +8951,32 @@ type
   CoNFe_Util_2G_NfeStatusServico2_nfeCabecMsg = class
     class function Create: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6634,6 +8991,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeStatusServicoNF2CompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeStatusServicoNF2CompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeStatusServicoNF2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeStatusServicoNF2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeStatusServicoNF2CompletedEventHandler;
+    function GetDefaultInterface: _nfeStatusServicoNF2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeStatusServicoNF2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeStatusServicoNF2CompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeStatusServicoNF2CompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeStatusServicoNF2CompletedEventArgs exposed by              
@@ -6644,6 +9027,32 @@ type
   ConfeStatusServicoNF2CompletedEventArgs = class
     class function Create: _nfeStatusServicoNF2CompletedEventArgs;
     class function CreateRemote(const MachineName: string): _nfeStatusServicoNF2CompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeStatusServicoNF2CompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeStatusServicoNF2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeStatusServicoNF2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeStatusServicoNF2CompletedEventArgs;
+    function GetDefaultInterface: _nfeStatusServicoNF2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeStatusServicoNF2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeStatusServicoNF2CompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6658,6 +9067,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeRetRecepcao;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeRetRecepcao
+// Help String      : 
+// Default Interface: _NfeRetRecepcao
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeRetRecepcao = class(TOleServer)
+  private
+    FIntf: _NfeRetRecepcao;
+    function GetDefaultInterface: _NfeRetRecepcao;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeRetRecepcao);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeRetRecepcao read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeRetRecepcaoCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeRetRecepcaoCompletedEventHandler exposed by              
@@ -6668,6 +9103,32 @@ type
   ConfeRetRecepcaoCompletedEventHandler = class
     class function Create: _nfeRetRecepcaoCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _nfeRetRecepcaoCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRetRecepcaoCompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeRetRecepcaoCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRetRecepcaoCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeRetRecepcaoCompletedEventHandler;
+    function GetDefaultInterface: _nfeRetRecepcaoCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRetRecepcaoCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRetRecepcaoCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6682,6 +9143,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeRetRecepcaoCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRetRecepcaoCompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeRetRecepcaoCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRetRecepcaoCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeRetRecepcaoCompletedEventArgs;
+    function GetDefaultInterface: _nfeRetRecepcaoCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRetRecepcaoCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRetRecepcaoCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeRetAutorizacao4 provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeRetAutorizacao4 exposed by              
@@ -6692,6 +9179,32 @@ type
   CoNfeRetAutorizacao4 = class
     class function Create: _NfeRetAutorizacao4;
     class function CreateRemote(const MachineName: string): _NfeRetAutorizacao4;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeRetAutorizacao4
+// Help String      : 
+// Default Interface: _NfeRetAutorizacao4
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeRetAutorizacao4 = class(TOleServer)
+  private
+    FIntf: _NfeRetAutorizacao4;
+    function GetDefaultInterface: _NfeRetAutorizacao4;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeRetAutorizacao4);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeRetAutorizacao4 read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6706,6 +9219,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs exposed by              
@@ -6716,6 +9255,32 @@ type
   CoNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs = class
     class function Create: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6730,6 +9295,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeRetRecepcao2;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeRetRecepcao2
+// Help String      : 
+// Default Interface: _NfeRetRecepcao2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeRetRecepcao2 = class(TOleServer)
+  private
+    FIntf: _NfeRetRecepcao2;
+    function GetDefaultInterface: _NfeRetRecepcao2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeRetRecepcao2);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeRetRecepcao2 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg exposed by              
@@ -6740,6 +9331,32 @@ type
   CoNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg = class
     class function Create: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6754,6 +9371,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeRetRecepcao2CompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRetRecepcao2CompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeRetRecepcao2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRetRecepcao2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeRetRecepcao2CompletedEventHandler;
+    function GetDefaultInterface: _nfeRetRecepcao2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRetRecepcao2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRetRecepcao2CompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeRetRecepcao2CompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeRetRecepcao2CompletedEventArgs exposed by              
@@ -6764,6 +9407,32 @@ type
   ConfeRetRecepcao2CompletedEventArgs = class
     class function Create: _nfeRetRecepcao2CompletedEventArgs;
     class function CreateRemote(const MachineName: string): _nfeRetRecepcao2CompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRetRecepcao2CompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeRetRecepcao2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRetRecepcao2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeRetRecepcao2CompletedEventArgs;
+    function GetDefaultInterface: _nfeRetRecepcao2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRetRecepcao2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRetRecepcao2CompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6778,6 +9447,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeRetAutorizacao;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeRetAutorizacao
+// Help String      : 
+// Default Interface: _NfeRetAutorizacao
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeRetAutorizacao = class(TOleServer)
+  private
+    FIntf: _NfeRetAutorizacao;
+    function GetDefaultInterface: _NfeRetAutorizacao;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeRetAutorizacao);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeRetAutorizacao read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg exposed by              
@@ -6788,6 +9483,32 @@ type
   CoNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg = class
     class function Create: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6802,6 +9523,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs exposed by              
@@ -6812,6 +9559,32 @@ type
   CoNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs = class
     class function Create: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6826,6 +9599,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeRecepcao;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeRecepcao
+// Help String      : 
+// Default Interface: _NfeRecepcao
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeRecepcao = class(TOleServer)
+  private
+    FIntf: _NfeRecepcao;
+    function GetDefaultInterface: _NfeRecepcao;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeRecepcao);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeRecepcao read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeRecepcaoLoteCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeRecepcaoLoteCompletedEventHandler exposed by              
@@ -6836,6 +9635,32 @@ type
   ConfeRecepcaoLoteCompletedEventHandler = class
     class function Create: _nfeRecepcaoLoteCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _nfeRecepcaoLoteCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRecepcaoLoteCompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeRecepcaoLoteCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRecepcaoLoteCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeRecepcaoLoteCompletedEventHandler;
+    function GetDefaultInterface: _nfeRecepcaoLoteCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRecepcaoLoteCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRecepcaoLoteCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6850,6 +9675,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeRecepcaoLoteCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRecepcaoLoteCompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeRecepcaoLoteCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRecepcaoLoteCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeRecepcaoLoteCompletedEventArgs;
+    function GetDefaultInterface: _nfeRecepcaoLoteCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRecepcaoLoteCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRecepcaoLoteCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoRecepcaoEvento4 provides a Create and CreateRemote method to          
 // create instances of the default interface _RecepcaoEvento4 exposed by              
@@ -6860,6 +9711,32 @@ type
   CoRecepcaoEvento4 = class
     class function Create: _RecepcaoEvento4;
     class function CreateRemote(const MachineName: string): _RecepcaoEvento4;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TRecepcaoEvento4
+// Help String      : 
+// Default Interface: _RecepcaoEvento4
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TRecepcaoEvento4 = class(TOleServer)
+  private
+    FIntf: _RecepcaoEvento4;
+    function GetDefaultInterface: _RecepcaoEvento4;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _RecepcaoEvento4);
+    procedure Disconnect; override;
+    property DefaultInterface: _RecepcaoEvento4 read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6874,6 +9751,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs exposed by              
@@ -6884,6 +9787,32 @@ type
   CoNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs = class
     class function Create: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6898,6 +9827,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeAutorizacao4;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeAutorizacao4
+// Help String      : 
+// Default Interface: _NfeAutorizacao4
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeAutorizacao4 = class(TOleServer)
+  private
+    FIntf: _NfeAutorizacao4;
+    function GetDefaultInterface: _NfeAutorizacao4;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeAutorizacao4);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeAutorizacao4 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler exposed by              
@@ -6908,6 +9863,32 @@ type
   CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler = class
     class function Create: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6922,6 +9903,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler exposed by              
@@ -6932,6 +9939,32 @@ type
   CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler = class
     class function Create: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6946,6 +9979,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeRecepcao2 provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeRecepcao2 exposed by              
@@ -6956,6 +10015,32 @@ type
   CoNfeRecepcao2 = class
     class function Create: _NfeRecepcao2;
     class function CreateRemote(const MachineName: string): _NfeRecepcao2;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeRecepcao2
+// Help String      : 
+// Default Interface: _NfeRecepcao2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeRecepcao2 = class(TOleServer)
+  private
+    FIntf: _NfeRecepcao2;
+    function GetDefaultInterface: _NfeRecepcao2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeRecepcao2);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeRecepcao2 read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6970,6 +10055,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeRecepcaoLote2CompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeRecepcaoLote2CompletedEventHandler exposed by              
@@ -6980,6 +10091,32 @@ type
   ConfeRecepcaoLote2CompletedEventHandler = class
     class function Create: _nfeRecepcaoLote2CompletedEventHandler;
     class function CreateRemote(const MachineName: string): _nfeRecepcaoLote2CompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRecepcaoLote2CompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeRecepcaoLote2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRecepcaoLote2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeRecepcaoLote2CompletedEventHandler;
+    function GetDefaultInterface: _nfeRecepcaoLote2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRecepcaoLote2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRecepcaoLote2CompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -6994,6 +10131,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeRecepcaoLote2CompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeRecepcaoLote2CompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeRecepcaoLote2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeRecepcaoLote2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeRecepcaoLote2CompletedEventArgs;
+    function GetDefaultInterface: _nfeRecepcaoLote2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeRecepcaoLote2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeRecepcaoLote2CompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeInutilizacao provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeInutilizacao exposed by              
@@ -7004,6 +10167,32 @@ type
   CoNfeInutilizacao = class
     class function Create: _NfeInutilizacao;
     class function CreateRemote(const MachineName: string): _NfeInutilizacao;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeInutilizacao
+// Help String      : 
+// Default Interface: _NfeInutilizacao
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeInutilizacao = class(TOleServer)
+  private
+    FIntf: _NfeInutilizacao;
+    function GetDefaultInterface: _NfeInutilizacao;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeInutilizacao);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeInutilizacao read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7018,6 +10207,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs exposed by              
@@ -7028,6 +10243,32 @@ type
   CoNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs = class
     class function Create: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7042,6 +10283,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeInutilizacao4;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeInutilizacao4
+// Help String      : 
+// Default Interface: _NfeInutilizacao4
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeInutilizacao4 = class(TOleServer)
+  private
+    FIntf: _NfeInutilizacao4;
+    function GetDefaultInterface: _NfeInutilizacao4;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeInutilizacao4);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeInutilizacao4 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler exposed by              
@@ -7052,6 +10319,32 @@ type
   CoNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler = class
     class function Create: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7066,6 +10359,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeInutilizacao2 provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeInutilizacao2 exposed by              
@@ -7076,6 +10395,32 @@ type
   CoNfeInutilizacao2 = class
     class function Create: _NfeInutilizacao2;
     class function CreateRemote(const MachineName: string): _NfeInutilizacao2;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeInutilizacao2
+// Help String      : 
+// Default Interface: _NfeInutilizacao2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeInutilizacao2 = class(TOleServer)
+  private
+    FIntf: _NfeInutilizacao2;
+    function GetDefaultInterface: _NfeInutilizacao2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeInutilizacao2);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeInutilizacao2 read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7090,6 +10435,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeInutilizacaoNF2CompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeInutilizacaoNF2CompletedEventHandler exposed by              
@@ -7100,6 +10471,32 @@ type
   ConfeInutilizacaoNF2CompletedEventHandler = class
     class function Create: _nfeInutilizacaoNF2CompletedEventHandler;
     class function CreateRemote(const MachineName: string): _nfeInutilizacaoNF2CompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeInutilizacaoNF2CompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeInutilizacaoNF2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeInutilizacaoNF2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeInutilizacaoNF2CompletedEventHandler;
+    function GetDefaultInterface: _nfeInutilizacaoNF2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeInutilizacaoNF2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeInutilizacaoNF2CompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7114,6 +10511,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeInutilizacaoNF2CompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeInutilizacaoNF2CompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeInutilizacaoNF2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeInutilizacaoNF2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeInutilizacaoNF2CompletedEventArgs;
+    function GetDefaultInterface: _nfeInutilizacaoNF2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeInutilizacaoNF2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeInutilizacaoNF2CompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeConsulta provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeConsulta exposed by              
@@ -7124,6 +10547,32 @@ type
   CoNfeConsulta = class
     class function Create: _NfeConsulta;
     class function CreateRemote(const MachineName: string): _NfeConsulta;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeConsulta
+// Help String      : 
+// Default Interface: _NfeConsulta
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeConsulta = class(TOleServer)
+  private
+    FIntf: _NfeConsulta;
+    function GetDefaultInterface: _NfeConsulta;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeConsulta);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeConsulta read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7138,6 +10587,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs exposed by              
@@ -7148,6 +10623,32 @@ type
   CoNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs = class
     class function Create: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7162,6 +10663,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeConsultaDest;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeConsultaDest
+// Help String      : 
+// Default Interface: _NfeConsultaDest
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeConsultaDest = class(TOleServer)
+  private
+    FIntf: _NfeConsultaDest;
+    function GetDefaultInterface: _NfeConsultaDest;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeConsultaDest);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeConsultaDest read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfeConsultaDest_nfeCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg exposed by              
@@ -7172,6 +10699,32 @@ type
   CoNFe_Util_2G_nfeConsultaDest_nfeCabecMsg = class
     class function Create: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7186,6 +10739,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeConsultaNFDestCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeConsultaNFDestCompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeConsultaNFDestCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeConsultaNFDestCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeConsultaNFDestCompletedEventHandler;
+    function GetDefaultInterface: _nfeConsultaNFDestCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeConsultaNFDestCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeConsultaNFDestCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeConsultaNFDestCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeConsultaNFDestCompletedEventArgs exposed by              
@@ -7196,6 +10775,32 @@ type
   ConfeConsultaNFDestCompletedEventArgs = class
     class function Create: _nfeConsultaNFDestCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _nfeConsultaNFDestCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeConsultaNFDestCompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeConsultaNFDestCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeConsultaNFDestCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeConsultaNFDestCompletedEventArgs;
+    function GetDefaultInterface: _nfeConsultaNFDestCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeConsultaNFDestCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeConsultaNFDestCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7210,6 +10815,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeConsulta2;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeConsulta2
+// Help String      : 
+// Default Interface: _NfeConsulta2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeConsulta2 = class(TOleServer)
+  private
+    FIntf: _NfeConsulta2;
+    function GetDefaultInterface: _NfeConsulta2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeConsulta2);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeConsulta2 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_NfeConsulta2_nfeCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_NfeConsulta2_nfeCabecMsg exposed by              
@@ -7220,6 +10851,32 @@ type
   CoNFe_Util_2G_NfeConsulta2_nfeCabecMsg = class
     class function Create: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_NfeConsulta2_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_NfeConsulta2_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7234,6 +10891,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeConsultaNF2CompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeConsultaNF2CompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeConsultaNF2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeConsultaNF2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeConsultaNF2CompletedEventHandler;
+    function GetDefaultInterface: _nfeConsultaNF2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeConsultaNF2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeConsultaNF2CompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeConsultaNF2CompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeConsultaNF2CompletedEventArgs exposed by              
@@ -7244,6 +10927,32 @@ type
   ConfeConsultaNF2CompletedEventArgs = class
     class function Create: _nfeConsultaNF2CompletedEventArgs;
     class function CreateRemote(const MachineName: string): _nfeConsultaNF2CompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeConsultaNF2CompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeConsultaNF2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeConsultaNF2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeConsultaNF2CompletedEventArgs;
+    function GetDefaultInterface: _nfeConsultaNF2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeConsultaNF2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeConsultaNF2CompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7258,6 +10967,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeCancelamento;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeCancelamento
+// Help String      : 
+// Default Interface: _NfeCancelamento
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeCancelamento = class(TOleServer)
+  private
+    FIntf: _NfeCancelamento;
+    function GetDefaultInterface: _NfeCancelamento;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeCancelamento);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeCancelamento read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeCancelamentoNFCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeCancelamentoNFCompletedEventHandler exposed by              
@@ -7268,6 +11003,32 @@ type
   ConfeCancelamentoNFCompletedEventHandler = class
     class function Create: _nfeCancelamentoNFCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _nfeCancelamentoNFCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeCancelamentoNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeCancelamentoNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeCancelamentoNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeCancelamentoNFCompletedEventHandler;
+    function GetDefaultInterface: _nfeCancelamentoNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeCancelamentoNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeCancelamentoNFCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7282,6 +11043,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeCancelamentoNFCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeCancelamentoNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeCancelamentoNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeCancelamentoNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeCancelamentoNFCompletedEventArgs;
+    function GetDefaultInterface: _nfeCancelamentoNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeCancelamentoNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeCancelamentoNFCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeCancelamento2 provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeCancelamento2 exposed by              
@@ -7292,6 +11079,32 @@ type
   CoNfeCancelamento2 = class
     class function Create: _NfeCancelamento2;
     class function CreateRemote(const MachineName: string): _NfeCancelamento2;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeCancelamento2
+// Help String      : 
+// Default Interface: _NfeCancelamento2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeCancelamento2 = class(TOleServer)
+  private
+    FIntf: _NfeCancelamento2;
+    function GetDefaultInterface: _NfeCancelamento2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeCancelamento2);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeCancelamento2 read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7306,6 +11119,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeCancelamentoNF2CompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeCancelamentoNF2CompletedEventHandler exposed by              
@@ -7316,6 +11155,32 @@ type
   ConfeCancelamentoNF2CompletedEventHandler = class
     class function Create: _nfeCancelamentoNF2CompletedEventHandler;
     class function CreateRemote(const MachineName: string): _nfeCancelamentoNF2CompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeCancelamentoNF2CompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeCancelamentoNF2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeCancelamentoNF2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeCancelamentoNF2CompletedEventHandler;
+    function GetDefaultInterface: _nfeCancelamentoNF2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeCancelamentoNF2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeCancelamentoNF2CompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7330,6 +11195,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeCancelamentoNF2CompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeCancelamentoNF2CompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeCancelamentoNF2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeCancelamentoNF2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeCancelamentoNF2CompletedEventArgs;
+    function GetDefaultInterface: _nfeCancelamentoNF2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeCancelamentoNF2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeCancelamentoNF2CompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeDownloadNF provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeDownloadNF exposed by              
@@ -7340,6 +11231,32 @@ type
   CoNfeDownloadNF = class
     class function Create: _NfeDownloadNF;
     class function CreateRemote(const MachineName: string): _NfeDownloadNF;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeDownloadNF
+// Help String      : 
+// Default Interface: _NfeDownloadNF
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeDownloadNF = class(TOleServer)
+  private
+    FIntf: _NfeDownloadNF;
+    function GetDefaultInterface: _NfeDownloadNF;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeDownloadNF);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeDownloadNF read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7354,6 +11271,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfeDownload_nfeCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfeDownload_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfeDownload_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_nfeDownload_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfeDownload_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_nfeDownload_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfeDownload_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfeDownload_nfeCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeDownloadNFCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeDownloadNFCompletedEventHandler exposed by              
@@ -7364,6 +11307,32 @@ type
   ConfeDownloadNFCompletedEventHandler = class
     class function Create: _nfeDownloadNFCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _nfeDownloadNFCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeDownloadNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeDownloadNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeDownloadNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeDownloadNFCompletedEventHandler;
+    function GetDefaultInterface: _nfeDownloadNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeDownloadNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeDownloadNFCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7378,6 +11347,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeDownloadNFCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeDownloadNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeDownloadNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeDownloadNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeDownloadNFCompletedEventArgs;
+    function GetDefaultInterface: _nfeDownloadNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeDownloadNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeDownloadNFCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFeDistribuicaoDFe provides a Create and CreateRemote method to          
 // create instances of the default interface _NFeDistribuicaoDFe exposed by              
@@ -7388,6 +11383,32 @@ type
   CoNFeDistribuicaoDFe = class
     class function Create: _NFeDistribuicaoDFe;
     class function CreateRemote(const MachineName: string): _NFeDistribuicaoDFe;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFeDistribuicaoDFe
+// Help String      : 
+// Default Interface: _NFeDistribuicaoDFe
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFeDistribuicaoDFe = class(TOleServer)
+  private
+    FIntf: _NFeDistribuicaoDFe;
+    function GetDefaultInterface: _NFeDistribuicaoDFe;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFeDistribuicaoDFe);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFeDistribuicaoDFe read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7402,6 +11423,32 @@ type
     class function CreateRemote(const MachineName: string): _nfeDistDFeInteresseCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeDistDFeInteresseCompletedEventHandler
+// Help String      : 
+// Default Interface: _nfeDistDFeInteresseCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeDistDFeInteresseCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _nfeDistDFeInteresseCompletedEventHandler;
+    function GetDefaultInterface: _nfeDistDFeInteresseCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeDistDFeInteresseCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeDistDFeInteresseCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class ConfeDistDFeInteresseCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _nfeDistDFeInteresseCompletedEventArgs exposed by              
@@ -7412,6 +11459,32 @@ type
   ConfeDistDFeInteresseCompletedEventArgs = class
     class function Create: _nfeDistDFeInteresseCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _nfeDistDFeInteresseCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TnfeDistDFeInteresseCompletedEventArgs
+// Help String      : 
+// Default Interface: _nfeDistDFeInteresseCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TnfeDistDFeInteresseCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _nfeDistDFeInteresseCompletedEventArgs;
+    function GetDefaultInterface: _nfeDistDFeInteresseCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _nfeDistDFeInteresseCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _nfeDistDFeInteresseCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7426,6 +11499,32 @@ type
     class function CreateRemote(const MachineName: string): _NfeConsulta4;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeConsulta4
+// Help String      : 
+// Default Interface: _NfeConsulta4
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeConsulta4 = class(TOleServer)
+  private
+    FIntf: _NfeConsulta4;
+    function GetDefaultInterface: _NfeConsulta4;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeConsulta4);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeConsulta4 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler exposed by              
@@ -7436,6 +11535,32 @@ type
   CoNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler = class
     class function Create: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7450,6 +11575,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNfeStatusServico4 provides a Create and CreateRemote method to          
 // create instances of the default interface _NfeStatusServico4 exposed by              
@@ -7460,6 +11611,32 @@ type
   CoNfeStatusServico4 = class
     class function Create: _NfeStatusServico4;
     class function CreateRemote(const MachineName: string): _NfeStatusServico4;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNfeStatusServico4
+// Help String      : 
+// Default Interface: _NfeStatusServico4
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNfeStatusServico4 = class(TOleServer)
+  private
+    FIntf: _NfeStatusServico4;
+    function GetDefaultInterface: _NfeStatusServico4;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NfeStatusServico4);
+    procedure Disconnect; override;
+    property DefaultInterface: _NfeStatusServico4 read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7474,6 +11651,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs exposed by              
@@ -7484,6 +11687,32 @@ type
   CoNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs = class
     class function Create: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7498,6 +11727,32 @@ type
     class function CreateRemote(const MachineName: string): _RegistroSaida2;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TRegistroSaida2
+// Help String      : 
+// Default Interface: _RegistroSaida2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TRegistroSaida2 = class(TOleServer)
+  private
+    FIntf: _RegistroSaida2;
+    function GetDefaultInterface: _RegistroSaida2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _RegistroSaida2);
+    procedure Disconnect; override;
+    property DefaultInterface: _RegistroSaida2 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_MGregSai_nfeCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_MGregSai_nfeCabecMsg exposed by              
@@ -7508,6 +11763,32 @@ type
   CoNFe_Util_2G_MGregSai_nfeCabecMsg = class
     class function Create: _NFe_Util_2G_MGregSai_nfeCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_MGregSai_nfeCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_MGregSai_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_MGregSai_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_MGregSai_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_MGregSai_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_MGregSai_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_MGregSai_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_MGregSai_nfeCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7522,6 +11803,32 @@ type
     class function CreateRemote(const MachineName: string): _registrarSaidaCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TregistrarSaidaCompletedEventHandler
+// Help String      : 
+// Default Interface: _registrarSaidaCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TregistrarSaidaCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _registrarSaidaCompletedEventHandler;
+    function GetDefaultInterface: _registrarSaidaCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _registrarSaidaCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _registrarSaidaCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoregistrarSaidaCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _registrarSaidaCompletedEventArgs exposed by              
@@ -7532,6 +11839,32 @@ type
   CoregistrarSaidaCompletedEventArgs = class
     class function Create: _registrarSaidaCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _registrarSaidaCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TregistrarSaidaCompletedEventArgs
+// Help String      : 
+// Default Interface: _registrarSaidaCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TregistrarSaidaCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _registrarSaidaCompletedEventArgs;
+    function GetDefaultInterface: _registrarSaidaCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _registrarSaidaCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _registrarSaidaCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7546,6 +11879,32 @@ type
     class function CreateRemote(const MachineName: string): _CteConsulta;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCteConsulta
+// Help String      : 
+// Default Interface: _CteConsulta
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TCteConsulta = class(TOleServer)
+  private
+    FIntf: _CteConsulta;
+    function GetDefaultInterface: _CteConsulta;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CteConsulta);
+    procedure Disconnect; override;
+    property DefaultInterface: _CteConsulta read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_cteConsulta_cteCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_cteConsulta_cteCabecMsg exposed by              
@@ -7556,6 +11915,32 @@ type
   CoNFe_Util_2G_cteConsulta_cteCabecMsg = class
     class function Create: _NFe_Util_2G_cteConsulta_cteCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cteConsulta_cteCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cteConsulta_cteCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cteConsulta_cteCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_cteConsulta_cteCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cteConsulta_cteCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_cteConsulta_cteCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cteConsulta_cteCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cteConsulta_cteCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7570,6 +11955,32 @@ type
     class function CreateRemote(const MachineName: string): _cteConsultaCTCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcteConsultaCTCompletedEventHandler
+// Help String      : 
+// Default Interface: _cteConsultaCTCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcteConsultaCTCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _cteConsultaCTCompletedEventHandler;
+    function GetDefaultInterface: _cteConsultaCTCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cteConsultaCTCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _cteConsultaCTCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CocteConsultaCTCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _cteConsultaCTCompletedEventArgs exposed by              
@@ -7580,6 +11991,32 @@ type
   CocteConsultaCTCompletedEventArgs = class
     class function Create: _cteConsultaCTCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _cteConsultaCTCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcteConsultaCTCompletedEventArgs
+// Help String      : 
+// Default Interface: _cteConsultaCTCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcteConsultaCTCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _cteConsultaCTCompletedEventArgs;
+    function GetDefaultInterface: _cteConsultaCTCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cteConsultaCTCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _cteConsultaCTCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7594,6 +12031,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler exposed by              
@@ -7604,6 +12067,32 @@ type
   CoNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler = class
     class function Create: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7618,6 +12107,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoCleCadastro provides a Create and CreateRemote method to          
 // create instances of the default interface _CleCadastro exposed by              
@@ -7628,6 +12143,32 @@ type
   CoCleCadastro = class
     class function Create: _CleCadastro;
     class function CreateRemote(const MachineName: string): _CleCadastro;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCleCadastro
+// Help String      : 
+// Default Interface: _CleCadastro
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TCleCadastro = class(TOleServer)
+  private
+    FIntf: _CleCadastro;
+    function GetDefaultInterface: _CleCadastro;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CleCadastro);
+    procedure Disconnect; override;
+    property DefaultInterface: _CleCadastro read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7642,6 +12183,32 @@ type
     class function CreateRemote(const MachineName: string): _cleCadastroLote;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcleCadastroLote
+// Help String      : 
+// Default Interface: _cleCadastroLote
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TcleCadastroLote = class(TOleServer)
+  private
+    FIntf: _cleCadastroLote;
+    function GetDefaultInterface: _cleCadastroLote;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cleCadastroLote);
+    procedure Disconnect; override;
+    property DefaultInterface: _cleCadastroLote read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CocleCadastroLoteResponse provides a Create and CreateRemote method to          
 // create instances of the default interface _cleCadastroLoteResponse exposed by              
@@ -7652,6 +12219,32 @@ type
   CocleCadastroLoteResponse = class
     class function Create: _cleCadastroLoteResponse;
     class function CreateRemote(const MachineName: string): _cleCadastroLoteResponse;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcleCadastroLoteResponse
+// Help String      : 
+// Default Interface: _cleCadastroLoteResponse
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TcleCadastroLoteResponse = class(TOleServer)
+  private
+    FIntf: _cleCadastroLoteResponse;
+    function GetDefaultInterface: _cleCadastroLoteResponse;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cleCadastroLoteResponse);
+    procedure Disconnect; override;
+    property DefaultInterface: _cleCadastroLoteResponse read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7666,6 +12259,32 @@ type
     class function CreateRemote(const MachineName: string): _cleCadastroLoteCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcleCadastroLoteCompletedEventHandler
+// Help String      : 
+// Default Interface: _cleCadastroLoteCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcleCadastroLoteCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _cleCadastroLoteCompletedEventHandler;
+    function GetDefaultInterface: _cleCadastroLoteCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cleCadastroLoteCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _cleCadastroLoteCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CocleCadastroLoteCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _cleCadastroLoteCompletedEventArgs exposed by              
@@ -7676,6 +12295,32 @@ type
   CocleCadastroLoteCompletedEventArgs = class
     class function Create: _cleCadastroLoteCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _cleCadastroLoteCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcleCadastroLoteCompletedEventArgs
+// Help String      : 
+// Default Interface: _cleCadastroLoteCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcleCadastroLoteCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _cleCadastroLoteCompletedEventArgs;
+    function GetDefaultInterface: _cleCadastroLoteCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cleCadastroLoteCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _cleCadastroLoteCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7690,6 +12335,32 @@ type
     class function CreateRemote(const MachineName: string): _CancRegSaida2;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCancRegSaida2
+// Help String      : 
+// Default Interface: _CancRegSaida2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TCancRegSaida2 = class(TOleServer)
+  private
+    FIntf: _CancRegSaida2;
+    function GetDefaultInterface: _CancRegSaida2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CancRegSaida2);
+    procedure Disconnect; override;
+    property DefaultInterface: _CancRegSaida2 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_MGcancRegSai_nfeCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_MGcancRegSai_nfeCabecMsg exposed by              
@@ -7700,6 +12371,32 @@ type
   CoNFe_Util_2G_MGcancRegSai_nfeCabecMsg = class
     class function Create: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_MGcancRegSai_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_MGcancRegSai_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7714,6 +12411,32 @@ type
     class function CreateRemote(const MachineName: string): _cancRegSaida2CompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcancRegSaida2CompletedEventHandler
+// Help String      : 
+// Default Interface: _cancRegSaida2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcancRegSaida2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _cancRegSaida2CompletedEventHandler;
+    function GetDefaultInterface: _cancRegSaida2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cancRegSaida2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _cancRegSaida2CompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CocancRegSaida2CompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _cancRegSaida2CompletedEventArgs exposed by              
@@ -7724,6 +12447,32 @@ type
   CocancRegSaida2CompletedEventArgs = class
     class function Create: _cancRegSaida2CompletedEventArgs;
     class function CreateRemote(const MachineName: string): _cancRegSaida2CompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcancRegSaida2CompletedEventArgs
+// Help String      : 
+// Default Interface: _cancRegSaida2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcancRegSaida2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _cancRegSaida2CompletedEventArgs;
+    function GetDefaultInterface: _cancRegSaida2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cancRegSaida2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _cancRegSaida2CompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7738,6 +12487,32 @@ type
     class function CreateRemote(const MachineName: string): _CteRecepcaoEvento;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCteRecepcaoEvento
+// Help String      : 
+// Default Interface: _CteRecepcaoEvento
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TCteRecepcaoEvento = class(TOleServer)
+  private
+    FIntf: _CteRecepcaoEvento;
+    function GetDefaultInterface: _CteRecepcaoEvento;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CteRecepcaoEvento);
+    procedure Disconnect; override;
+    property DefaultInterface: _CteRecepcaoEvento read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg exposed by              
@@ -7748,6 +12523,32 @@ type
   CoNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg = class
     class function Create: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7762,6 +12563,32 @@ type
     class function CreateRemote(const MachineName: string): _cteRecepcaoEventoCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcteRecepcaoEventoCompletedEventHandler
+// Help String      : 
+// Default Interface: _cteRecepcaoEventoCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcteRecepcaoEventoCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _cteRecepcaoEventoCompletedEventHandler;
+    function GetDefaultInterface: _cteRecepcaoEventoCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cteRecepcaoEventoCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _cteRecepcaoEventoCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CocteRecepcaoEventoCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _cteRecepcaoEventoCompletedEventArgs exposed by              
@@ -7772,6 +12599,32 @@ type
   CocteRecepcaoEventoCompletedEventArgs = class
     class function Create: _cteRecepcaoEventoCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _cteRecepcaoEventoCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TcteRecepcaoEventoCompletedEventArgs
+// Help String      : 
+// Default Interface: _cteRecepcaoEventoCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TcteRecepcaoEventoCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _cteRecepcaoEventoCompletedEventArgs;
+    function GetDefaultInterface: _cteRecepcaoEventoCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _cteRecepcaoEventoCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _cteRecepcaoEventoCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7786,6 +12639,32 @@ type
     class function CreateRemote(const MachineName: string): _ccgConsGTIN;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TccgConsGTIN
+// Help String      : 
+// Default Interface: _ccgConsGTIN
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TccgConsGTIN = class(TOleServer)
+  private
+    FIntf: _ccgConsGTIN;
+    function GetDefaultInterface: _ccgConsGTIN;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _ccgConsGTIN);
+    procedure Disconnect; override;
+    property DefaultInterface: _ccgConsGTIN read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoCallccgConsGTINCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _CallccgConsGTINCompletedEventHandler exposed by              
@@ -7796,6 +12675,32 @@ type
   CoCallccgConsGTINCompletedEventHandler = class
     class function Create: _CallccgConsGTINCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _CallccgConsGTINCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCallccgConsGTINCompletedEventHandler
+// Help String      : 
+// Default Interface: _CallccgConsGTINCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TCallccgConsGTINCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _CallccgConsGTINCompletedEventHandler;
+    function GetDefaultInterface: _CallccgConsGTINCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CallccgConsGTINCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _CallccgConsGTINCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7810,6 +12715,32 @@ type
     class function CreateRemote(const MachineName: string): _CallccgConsGTINCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCallccgConsGTINCompletedEventArgs
+// Help String      : 
+// Default Interface: _CallccgConsGTINCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TCallccgConsGTINCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _CallccgConsGTINCompletedEventArgs;
+    function GetDefaultInterface: _CallccgConsGTINCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CallccgConsGTINCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _CallccgConsGTINCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro exposed by              
@@ -7820,6 +12751,32 @@ type
   CoNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro = class
     class function Create: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7834,6 +12791,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs exposed by              
@@ -7844,6 +12827,32 @@ type
   CoNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs = class
     class function Create: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7858,6 +12867,32 @@ type
     class function CreateRemote(const MachineName: string): _CadConsultaCadastro4;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCadConsultaCadastro4
+// Help String      : 
+// Default Interface: _CadConsultaCadastro4
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TCadConsultaCadastro4 = class(TOleServer)
+  private
+    FIntf: _CadConsultaCadastro4;
+    function GetDefaultInterface: _CadConsultaCadastro4;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CadConsultaCadastro4);
+    procedure Disconnect; override;
+    property DefaultInterface: _CadConsultaCadastro4 read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler exposed by              
@@ -7868,6 +12903,32 @@ type
   CoNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler = class
     class function Create: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7882,6 +12943,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoCadConsultaCadastro2 provides a Create and CreateRemote method to          
 // create instances of the default interface _CadConsultaCadastro2 exposed by              
@@ -7892,6 +12979,32 @@ type
   CoCadConsultaCadastro2 = class
     class function Create: _CadConsultaCadastro2;
     class function CreateRemote(const MachineName: string): _CadConsultaCadastro2;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TCadConsultaCadastro2
+// Help String      : 
+// Default Interface: _CadConsultaCadastro2
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TCadConsultaCadastro2 = class(TOleServer)
+  private
+    FIntf: _CadConsultaCadastro2;
+    function GetDefaultInterface: _CadConsultaCadastro2;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _CadConsultaCadastro2);
+    procedure Disconnect; override;
+    property DefaultInterface: _CadConsultaCadastro2 read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7906,6 +13019,32 @@ type
     class function CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg;
   end;
 
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg
+// Help String      : 
+// Default Interface: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (2) CanCreate
+// *********************************************************************//
+  TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg = class(TOleServer)
+  private
+    FIntf: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg;
+    function GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg);
+    procedure Disconnect; override;
+    property DefaultInterface: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg read GetDefaultInterface;
+  published
+  end;
+
 // *********************************************************************//
 // The Class CoconsultaCadastro2CompletedEventHandler provides a Create and CreateRemote method to          
 // create instances of the default interface _consultaCadastro2CompletedEventHandler exposed by              
@@ -7916,6 +13055,32 @@ type
   CoconsultaCadastro2CompletedEventHandler = class
     class function Create: _consultaCadastro2CompletedEventHandler;
     class function CreateRemote(const MachineName: string): _consultaCadastro2CompletedEventHandler;
+  end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TconsultaCadastro2CompletedEventHandler
+// Help String      : 
+// Default Interface: _consultaCadastro2CompletedEventHandler
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TconsultaCadastro2CompletedEventHandler = class(TOleServer)
+  private
+    FIntf: _consultaCadastro2CompletedEventHandler;
+    function GetDefaultInterface: _consultaCadastro2CompletedEventHandler;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _consultaCadastro2CompletedEventHandler);
+    procedure Disconnect; override;
+    property DefaultInterface: _consultaCadastro2CompletedEventHandler read GetDefaultInterface;
+  published
   end;
 
 // *********************************************************************//
@@ -7929,6 +13094,39 @@ type
     class function Create: _consultaCadastro2CompletedEventArgs;
     class function CreateRemote(const MachineName: string): _consultaCadastro2CompletedEventArgs;
   end;
+
+
+// *********************************************************************//
+// OLE Server Proxy class declaration
+// Server Object    : TconsultaCadastro2CompletedEventArgs
+// Help String      : 
+// Default Interface: _consultaCadastro2CompletedEventArgs
+// Def. Intf. DISP? : No
+// Event   Interface: 
+// TypeFlags        : (0)
+// *********************************************************************//
+  TconsultaCadastro2CompletedEventArgs = class(TOleServer)
+  private
+    FIntf: _consultaCadastro2CompletedEventArgs;
+    function GetDefaultInterface: _consultaCadastro2CompletedEventArgs;
+  protected
+    procedure InitServerData; override;
+  public
+    constructor Create(AOwner: TComponent); override;
+    destructor  Destroy; override;
+    procedure Connect; override;
+    procedure ConnectTo(svrIntf: _consultaCadastro2CompletedEventArgs);
+    procedure Disconnect; override;
+    property DefaultInterface: _consultaCadastro2CompletedEventArgs read GetDefaultInterface;
+  published
+  end;
+
+procedure Register;
+
+resourcestring
+  dtlServerPage = 'Servers';
+
+  dtlOcxPage = 'ActiveX';
 
 implementation
 
@@ -7944,6 +13142,3504 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_Util) as NFe_Util_2G_Interface;
 end;
 
+procedure TUtil.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{0162CF2B-365D-4DDE-86F5-F6343110D1A6}';
+    IntfIID:   '{99784343-9309-4F35-A1DE-03C7DA586D60}';
+    EventIID:  '{E60B694F-366A-4D55-A51A-6512D64DF3D2}';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TUtil.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    ConnectEvents(punk);
+    Fintf:= punk as NFe_Util_2G_Interface;
+  end;
+end;
+
+procedure TUtil.ConnectTo(svrIntf: NFe_Util_2G_Interface);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+  ConnectEvents(FIntf);
+end;
+
+procedure TUtil.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    DisconnectEvents(FIntf);
+    FIntf := nil;
+  end;
+end;
+
+function TUtil.GetDefaultInterface: NFe_Util_2G_Interface;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TUtil.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TUtil.Destroy;
+begin
+  inherited Destroy;
+end;
+
+procedure TUtil.InvokeEvent(DispID: TDispID; var Params: TVariantArray);
+begin
+  case DispID of
+    -1: Exit;  // DISPID_UNKNOWN
+  end; {case DispID}
+end;
+
+function TUtil.Versao: WideString;
+begin
+  Result := DefaultInterface.Versao;
+end;
+
+function TUtil.Versao2G(out DLL_nome: WideString; out DLL_versao: WideString; 
+                        out DLL_data: WideString; out DLL_dataValidade: WideString; 
+                        out URL_versao: WideString; out URL_data: WideString): WideString;
+begin
+  Result := DefaultInterface.Versao2G(DLL_nome, DLL_versao, DLL_data, DLL_dataValidade, URL_versao, 
+                                      URL_data);
+end;
+
+function TUtil.ConsultaStatus2G(const siglaWS: WideString; const siglaUF: WideString; 
+                                tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                                const Versao: WideString; out msgDados: WideString; 
+                                out msgRetWS: WideString; out msgResultado: WideString; 
+                                const proxy: WideString; const usuario: WideString; 
+                                const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.ConsultaStatus2G(siglaWS, siglaUF, tipoAmbiente, nomeCertificado, 
+                                              Versao, msgDados, msgRetWS, msgResultado, proxy, 
+                                              usuario, senha);
+end;
+
+function TUtil.EnviaLote2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           var msgDados: WideString; out msgRetWS: WideString; 
+                           out msgResultado: WideString; out nRec: WideString; 
+                           out dhRecbto: WideString; out tMed: WideString; const proxy: WideString; 
+                           const usuario: WideString; const senha: WideString; 
+                           const licenca: WideString): Integer;
+begin
+  Result := DefaultInterface.EnviaLote2G(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                         msgRetWS, msgResultado, nRec, dhRecbto, tMed, proxy, 
+                                         usuario, senha, licenca);
+end;
+
+function TUtil.BuscaLote2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           out msgDados: WideString; out cStat: Integer; 
+                           out msgResultado: WideString; const nroRecibo: WideString; 
+                           out cMsg: WideString; out xMsg: WideString; const proxy: WideString; 
+                           const usuario: WideString; const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.BuscaLote2G(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                         cStat, msgResultado, nroRecibo, cMsg, xMsg, proxy, 
+                                         usuario, senha);
+end;
+
+function TUtil.ConsultaNF2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; 
+                            out msgResultado: WideString; const chaveNFe: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.ConsultaNF2G(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                          msgRetWS, msgResultado, chaveNFe, proxy, usuario, senha);
+end;
+
+function TUtil.CancelaNF2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                           out msgResultado: WideString; const chaveNFe: WideString; 
+                           const nProtocolo: WideString; const justificativa: WideString; 
+                           out nProtocoloCanc: WideString; out dProtocoloCanc: WideString; 
+                           const proxy: WideString; const usuario: WideString; 
+                           const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.CancelaNF2G(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                         msgRetWS, cStat, msgResultado, chaveNFe, nProtocolo, 
+                                         justificativa, nProtocoloCanc, dProtocoloCanc, proxy, 
+                                         usuario, senha, licenca);
+end;
+
+function TUtil.InutilizaNroNF2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                const nomeCertificado: WideString; const Versao: WideString; 
+                                out msgDados: WideString; out msgRetWS: WideString; 
+                                out cStat: Integer; out msgResultado: WideString; 
+                                const cUF: WideString; const ano: WideString; 
+                                const CNPJ: WideString; const modelo: WideString; 
+                                const serie: WideString; const nroNFeInicial: WideString; 
+                                const nroNFeFinal: WideString; const justificativa: WideString; 
+                                out nProtocoloInut: WideString; out dProtocoloInut: WideString; 
+                                const proxy: WideString; const usuario: WideString; 
+                                const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.InutilizaNroNF2G(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                              msgDados, msgRetWS, cStat, msgResultado, cUF, ano, 
+                                              CNPJ, modelo, serie, nroNFeInicial, nroNFeFinal, 
+                                              justificativa, nProtocoloInut, dProtocoloInut, proxy, 
+                                              usuario, senha, licenca);
+end;
+
+function TUtil.EnviaNFe2G(const siglaWS: WideString; var NFe: WideString; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; out nroRecibo: WideString; 
+                          out dhRecbto: WideString; out tMed: WideString; const proxy: WideString; 
+                          const usuario: WideString; const senha: WideString; 
+                          const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaNFe2G(siglaWS, NFe, nomeCertificado, Versao, msgDados, msgRetWS, 
+                                        cStat, msgResultado, nroRecibo, dhRecbto, tMed, proxy, 
+                                        usuario, senha, licenca);
+end;
+
+function TUtil.BuscaNFe2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          var NFeAssinada: WideString; const nroRecibo: WideString; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; out nroProtocolo: WideString; 
+                          out dhProtocolo: WideString; out cMsg: WideString; out xMsg: WideString; 
+                          const proxy: WideString; const usuario: WideString; 
+                          const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.BuscaNFe2G(siglaWS, tipoAmbiente, NFeAssinada, nroRecibo, 
+                                        nomeCertificado, Versao, msgDados, msgRetWS, cStat, 
+                                        msgResultado, nroProtocolo, dhProtocolo, cMsg, xMsg, proxy, 
+                                        usuario, senha, licenca);
+end;
+
+function TUtil.ConsultaCad2G(const siglaUF: WideString; tipoAmbiente: Integer; 
+                             const nomeCertificado: WideString; const Versao: WideString; 
+                             out msgDados: WideString; out msgRetWS: WideString; 
+                             out msgResultado: WideString; const tpArgumento: WideString; 
+                             const argumento: WideString; const proxy: WideString; 
+                             const usuario: WideString; const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.ConsultaCad2G(siglaUF, tipoAmbiente, nomeCertificado, Versao, 
+                                           msgDados, msgRetWS, msgResultado, tpArgumento, 
+                                           argumento, proxy, usuario, senha);
+end;
+
+function TUtil.EnviaDPEC(var DPEC: WideString; const nomeCertificado: WideString; 
+                         out DPECAssinado: WideString; out msgRetWS: WideString; 
+                         out msgResultado: WideString; out dhRegDPEC: WideString; 
+                         out nRegDPEC: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString; 
+                         const licenca: WideString): Integer;
+begin
+  Result := DefaultInterface.EnviaDPEC(DPEC, nomeCertificado, DPECAssinado, msgRetWS, msgResultado, 
+                                       dhRegDPEC, nRegDPEC, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.ConsultaDPEC(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; 
+                            out msgResultado: WideString; const tpArgumento: WideString; 
+                            const argumento: WideString; out DPEC: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString; const licenca: WideString): Integer;
+begin
+  Result := DefaultInterface.ConsultaDPEC(tipoAmbiente, nomeCertificado, msgDados, msgRetWS, 
+                                          msgResultado, tpArgumento, argumento, DPEC, proxy, 
+                                          usuario, senha, licenca);
+end;
+
+function TUtil.EnviaCCe2G(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; const chaveNFe: WideString; 
+                          const textoCorrecao: WideString; textoAcentuado: Integer; 
+                          nroCCe: Integer; const dataCorrecao: WideString; 
+                          out nroProtocolo: WideString; out dhProtocolo: WideString; 
+                          const proxy: WideString; const usuario: WideString; 
+                          const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaCCe2G(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                        msgRetWS, cStat, msgResultado, chaveNFe, textoCorrecao, 
+                                        textoAcentuado, nroCCe, dataCorrecao, nroProtocolo, 
+                                        dhProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.UpLoadNFe(const padrao: WideString; const login: WideString; const NFe: WideString; 
+                         out msgDados: WideString; out msgRetWS: WideString; 
+                         out msgResultado: WideString; out listaMsg: WideString; 
+                         const proxy: WideString; const usuario: WideString; const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.UpLoadNFe(padrao, login, NFe, msgDados, msgRetWS, msgResultado, 
+                                       listaMsg, proxy, usuario, senha);
+end;
+
+function TUtil.EnviaCLe(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                        out msgCabec: WideString; var msgDados: WideString; 
+                        out msgRetWS: WideString; out msgResultado: WideString; 
+                        out chvCLe: WideString; const proxy: WideString; const usuario: WideString; 
+                        const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.EnviaCLe(tipoAmbiente, nomeCertificado, msgCabec, msgDados, msgRetWS, 
+                                      msgResultado, chvCLe, proxy, usuario, senha);
+end;
+
+function TUtil.Assinar(const XMLString: WideString; const RefUri: WideString; 
+                       const NomeTitular: WideString; out resultado: Integer; 
+                       out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.Assinar(XMLString, RefUri, NomeTitular, resultado, msgResultado);
+end;
+
+function TUtil.ValidaAssinatura(const XML: WideString; out msgResultado: WideString; 
+                                out Titular: WideString; out CNPJ: WideString; 
+                                out NroSerie: WideString; out Emissor: WideString; 
+                                out InicioValidade: WideString; out FimValidade: WideString): Integer;
+begin
+  Result := DefaultInterface.ValidaAssinatura(XML, msgResultado, Titular, CNPJ, NroSerie, Emissor, 
+                                              InicioValidade, FimValidade);
+end;
+
+function TUtil.PegaNomeCertificado(var nomeCertificado: WideString; out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.PegaNomeCertificado(nomeCertificado, msgResultado);
+end;
+
+function TUtil.PegaDadosCertificado(var Nome: WideString; out msgResultado: WideString; 
+                                    out Titular: WideString; out CNPJ: WideString; 
+                                    out NroSerie: WideString; out Emissor: WideString; 
+                                    out InicioValidade: WideString; out FimValidade: WideString): Integer;
+begin
+  Result := DefaultInterface.PegaDadosCertificado(Nome, msgResultado, Titular, CNPJ, NroSerie, 
+                                                  Emissor, InicioValidade, FimValidade);
+end;
+
+function TUtil.ValidaXML(const XML: WideString; tipoXML: Integer; out msgResultado: WideString; 
+                         out qtdeErros: Integer; out erroXML: WideString): Integer;
+begin
+  Result := DefaultInterface.ValidaXML(XML, tipoXML, msgResultado, qtdeErros, erroXML);
+end;
+
+function TUtil.CriaChaveNFe(const cUF: WideString; const ano: WideString; const Mes: WideString; 
+                            const CNPJ: WideString; const modelo: WideString; 
+                            const serie: WideString; const numero: WideString; 
+                            const codigoSeguranca: WideString; out msgResultado: WideString; 
+                            out cNF: WideString; out cDV: WideString; out chaveNFe: WideString): Integer;
+begin
+  Result := DefaultInterface.CriaChaveNFe(cUF, ano, Mes, CNPJ, modelo, serie, numero, 
+                                          codigoSeguranca, msgResultado, cNF, cDV, chaveNFe);
+end;
+
+function TUtil.CriaChaveNFe2G(const cUF: WideString; const ano: WideString; const Mes: WideString; 
+                              const CNPJ: WideString; const modelo: WideString; 
+                              const serie: WideString; const numero: WideString; 
+                              const tpEmis: WideString; const codigoSeguranca: WideString; 
+                              out msgResultado: WideString; out cNF: WideString; 
+                              out cDV: WideString; out chaveNFe: WideString): Integer;
+begin
+  Result := DefaultInterface.CriaChaveNFe2G(cUF, ano, Mes, CNPJ, modelo, serie, numero, tpEmis, 
+                                            codigoSeguranca, msgResultado, cNF, cDV, chaveNFe);
+end;
+
+function TUtil.CriaProcNFe(var NFeAssinada: WideString; out protocolo: WideString; 
+                           out resultado: Integer; const nomeCertificado: WideString; 
+                           out msgResultado: WideString; const proxy: WideString; 
+                           const usuario: WideString; const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.CriaProcNFe(NFeAssinada, protocolo, resultado, nomeCertificado, 
+                                         msgResultado, proxy, usuario, senha);
+end;
+
+function TUtil.CriaProcNFe2G(const siglaWS: WideString; var NFeAssinada: WideString; 
+                             out protocolo: WideString; out retCancNFe: WideString; 
+                             out resultado: Integer; const nomeCertificado: WideString; 
+                             out msgResultado: WideString; const proxy: WideString; 
+                             const usuario: WideString; const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.CriaProcNFe2G(siglaWS, NFeAssinada, protocolo, retCancNFe, resultado, 
+                                           nomeCertificado, msgResultado, proxy, usuario, senha);
+end;
+
+function TUtil.CriaProcCancNFe2G(const siglaWS: WideString; var cancNFe: WideString; 
+                                 out protocolo: WideString; out retCancNFe: WideString; 
+                                 out resultado: Integer; const nomeCertificado: WideString; 
+                                 out msgResultado: WideString; const proxy: WideString; 
+                                 const usuario: WideString; const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.CriaProcCancNFe2G(siglaWS, cancNFe, protocolo, retCancNFe, resultado, 
+                                               nomeCertificado, msgResultado, proxy, usuario, senha);
+end;
+
+function TUtil.criaDPEC(const _NFeLote: WideString; out _resultado: Integer; 
+                        out _msgResultado: WideString; out _erroXML: WideString): WideString;
+begin
+  Result := DefaultInterface.criaDPEC(_NFeLote, _resultado, _msgResultado, _erroXML);
+end;
+
+function TUtil.CriaCodigoBarrasContingencia(const cUF: WideString; tipoEmissao: Integer; 
+                                            const CNPJ: WideString; valorTotalNFe: Double; 
+                                            destaqueICMSproprio: Integer; destaqueICMSST: Integer; 
+                                            dataEmissaoNFe: TDateTime; 
+                                            out codigoBarras: WideString; 
+                                            out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.CriaCodigoBarrasContingencia(cUF, tipoEmissao, CNPJ, valorTotalNFe, 
+                                                          destaqueICMSproprio, destaqueICMSST, 
+                                                          dataEmissaoNFe, codigoBarras, msgResultado);
+end;
+
+function TUtil.GeraStringCode128C(const codigo: WideString; out code128c: WideString; 
+                                  out msgErro: WideString): Integer;
+begin
+  Result := DefaultInterface.GeraStringCode128C(codigo, code128c, msgErro);
+end;
+
+function TUtil.EnvEmail(const emailRemetente: WideString; const nomeRemetente: WideString; 
+                        const emailDestinatario: WideString; const emailBcc: WideString; 
+                        const assunto: WideString; const mensagem: WideString; 
+                        const arquivos: WideString; const smtpCliente: WideString; 
+                        const smtpPorta: WideString; const smtpSSL: WideString; 
+                        const smtpUsuario: WideString; const smtpSenha: WideString; 
+                        const HTML: WideString; const confirmacao: WideString; 
+                        out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.EnvEmail(emailRemetente, nomeRemetente, emailDestinatario, emailBcc, 
+                                      assunto, mensagem, arquivos, smtpCliente, smtpPorta, smtpSSL, 
+                                      smtpUsuario, smtpSenha, HTML, confirmacao, msgResultado);
+end;
+
+function TUtil.IdentaXML(const txtXML: WideString; out cResultado: Integer; 
+                         out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.IdentaXML(txtXML, cResultado, msgResultado);
+end;
+
+function TUtil.EliminaIdentacaoXML(const txtXML: WideString; out cResultado: Integer; 
+                                   out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.EliminaIdentacaoXML(txtXML, cResultado, msgResultado);
+end;
+
+function TUtil.LeArquivoANSI(const nomeArquivo: WideString; out cResultado: Integer; 
+                             out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.LeArquivoANSI(nomeArquivo, cResultado, msgResultado);
+end;
+
+function TUtil.encodeBase64(const nomeArquivo: WideString; out cResultado: Integer; 
+                            out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.encodeBase64(nomeArquivo, cResultado, msgResultado);
+end;
+
+function TUtil.decodeBase64(const txtBase64: WideString; out cResultado: Integer; 
+                            out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.decodeBase64(txtBase64, cResultado, msgResultado);
+end;
+
+function TUtil.ConverteArquivoBase64(const nomeArquivo: WideString; out cResultado: Integer; 
+                                     out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.ConverteArquivoBase64(nomeArquivo, cResultado, msgResultado);
+end;
+
+function TUtil.MontaLoteNFe(const Versao: WideString; const idLote: WideString; 
+                            const NFe: WideString; out quantidadeNFe: Integer; 
+                            out cResultado: Integer; out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.MontaLoteNFe(Versao, idLote, NFe, quantidadeNFe, cResultado, 
+                                          msgResultado);
+end;
+
+function TUtil.PegaProtNFe(const retConsReciNFe: WideString; out Versao: WideString; 
+                           out tpAmb: Integer; out verAplic: WideString; out nRec: WideString; 
+                           out cStat: Integer; out xMotivo: WideString; out cUF: Integer; 
+                           out cMsg: Integer; out xMsg: WideString; out qtdeProtNFe: Integer; 
+                           out cResultado: Integer; out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.PegaProtNFe(retConsReciNFe, Versao, tpAmb, verAplic, nRec, cStat, 
+                                         xMotivo, cUF, cMsg, xMsg, qtdeProtNFe, cResultado, 
+                                         msgResultado);
+end;
+
+function TUtil.MontaProcNFe(const Versao: WideString; const enviNFe: WideString; 
+                            const retConsReciNFe: WideString; out qtdeNFe: Integer; 
+                            out qtdeProcNFe: Integer; out cResultado: Integer; 
+                            out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.MontaProcNFe(Versao, enviNFe, retConsReciNFe, qtdeNFe, qtdeProcNFe, 
+                                          cResultado, msgResultado);
+end;
+
+function TUtil.geraPdfDANFE(const _NFe: WideString; const _origemDadosEmissor: WideString; 
+                            const _quadroRecibo: WideString; const _quadroFatura: WideString; 
+                            const _quadroISSQN: WideString; const _nroDPEC: WideString; 
+                            const _separadorItem: WideString; const _nomePDF: WideString; 
+                            out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.geraPdfDANFE(_NFe, _origemDadosEmissor, _quadroRecibo, _quadroFatura, 
+                                          _quadroISSQN, _nroDPEC, _separadorItem, _nomePDF, 
+                                          msgResultado);
+end;
+
+function TUtil.emitente(const _CNPJ: WideString; const _CPF: WideString; const _xNome: WideString; 
+                        const _xFant: WideString; const _xLgr: WideString; const _nro: WideString; 
+                        const _xCpl: WideString; const _xBairro: WideString; 
+                        const _cMun: WideString; const _xMun: WideString; const _UF: WideString; 
+                        const _CEP: WideString; const _cPais: WideString; const _xPais: WideString; 
+                        const _fone: WideString; const _IE: WideString; const _IEST: WideString; 
+                        const _IM: WideString; const _CNAE: WideString): WideString;
+begin
+  Result := DefaultInterface.emitente(_CNPJ, _CPF, _xNome, _xFant, _xLgr, _nro, _xCpl, _xBairro, 
+                                      _cMun, _xMun, _UF, _CEP, _cPais, _xPais, _fone, _IE, _IEST, 
+                                      _IM, _CNAE);
+end;
+
+function TUtil.localRetirada(const _CNPJ: WideString; const _xLgr: WideString; 
+                             const _nro: WideString; const _xCpl: WideString; 
+                             const _xBairro: WideString; const _cMun: WideString; 
+                             const _xMun: WideString; const _UF: WideString): WideString;
+begin
+  Result := DefaultInterface.localRetirada(_CNPJ, _xLgr, _nro, _xCpl, _xBairro, _cMun, _xMun, _UF);
+end;
+
+function TUtil.destinatario(const _CNPJ: WideString; const _CPF: WideString; 
+                            const _xNome: WideString; const _xLgr: WideString; 
+                            const _nro: WideString; const _xCpl: WideString; 
+                            const _xBairro: WideString; const _cMun: WideString; 
+                            const _xMun: WideString; const _UF: WideString; const _CEP: WideString; 
+                            const _cPais: WideString; const _xPais: WideString; 
+                            const _fone: WideString; const _IE: WideString; const _IESUF: WideString): WideString;
+begin
+  Result := DefaultInterface.destinatario(_CNPJ, _CPF, _xNome, _xLgr, _nro, _xCpl, _xBairro, _cMun, 
+                                          _xMun, _UF, _CEP, _cPais, _xPais, _fone, _IE, _IESUF);
+end;
+
+function TUtil.localEntrega(const _CNPJ: WideString; const _xLgr: WideString; 
+                            const _nro: WideString; const _xCpl: WideString; 
+                            const _xBairro: WideString; const _cMun: WideString; 
+                            const _xMun: WideString; const _UF: WideString): WideString;
+begin
+  Result := DefaultInterface.localEntrega(_CNPJ, _xLgr, _nro, _xCpl, _xBairro, _cMun, _xMun, _UF);
+end;
+
+function TUtil.identificador(_cUF: Integer; _cNF: Integer; const _natOp: WideString; 
+                             _indPag: Integer; _mod: Integer; _serie: Integer; _nNF: Integer; 
+                             _dEmi: TDateTime; _dSaiEnt: TDateTime; _tpNF: Integer; 
+                             const _cMunFG: WideString; const _NFref: WideString; _tpImp: Integer; 
+                             _tpEmis: Integer; _cDV: Integer; _tpAmb: Integer; _finNFe: Integer; 
+                             _procEmi: Integer; const _verProc: WideString): WideString;
+begin
+  Result := DefaultInterface.identificador(_cUF, _cNF, _natOp, _indPag, _mod, _serie, _nNF, _dEmi, 
+                                           _dSaiEnt, _tpNF, _cMunFG, _NFref, _tpImp, _tpEmis, _cDV, 
+                                           _tpAmb, _finNFe, _procEmi, _verProc);
+end;
+
+function TUtil.NFeRef(const _NFe: WideString): WideString;
+begin
+  Result := DefaultInterface.NFeRef(_NFe);
+end;
+
+function TUtil.NFRef(_cUF: Integer; const _AAMM: WideString; const _CNPJ: WideString; 
+                     _mod: Integer; _serie: Integer; _nNF: Integer): WideString;
+begin
+  Result := DefaultInterface.NFRef(_cUF, _AAMM, _CNPJ, _mod, _serie, _nNF);
+end;
+
+function TUtil.transportador(const _modFrete: WideString; const _transporta: WideString; 
+                             const _retTransp: WideString; const _veicTransp: WideString; 
+                             const _reboque: WideString; const _vol: WideString): WideString;
+begin
+  Result := DefaultInterface.transportador(_modFrete, _transporta, _retTransp, _veicTransp, 
+                                           _reboque, _vol);
+end;
+
+function TUtil.transporta(const _CNPJ: WideString; const _CPF: WideString; 
+                          const _xNome: WideString; const _IE: WideString; 
+                          const _xEnder: WideString; const _xMun: WideString; const _UF: WideString): WideString;
+begin
+  Result := DefaultInterface.transporta(_CNPJ, _CPF, _xNome, _IE, _xEnder, _xMun, _UF);
+end;
+
+function TUtil.retTransp(_vServ: Double; _vBCRet: Double; _pICMSRet: Double; _vICMSRet: Double; 
+                         _CFOP: Integer; const _cMunFG: WideString): WideString;
+begin
+  Result := DefaultInterface.retTransp(_vServ, _vBCRet, _pICMSRet, _vICMSRet, _CFOP, _cMunFG);
+end;
+
+function TUtil.veicTransp(const _placa: WideString; const _UF: WideString; const _RNTC: WideString): WideString;
+begin
+  Result := DefaultInterface.veicTransp(_placa, _UF, _RNTC);
+end;
+
+function TUtil.reboque(const _placa: WideString; const _UF: WideString; const _RNTC: WideString): WideString;
+begin
+  Result := DefaultInterface.reboque(_placa, _UF, _RNTC);
+end;
+
+function TUtil.vol(_qVol: Double; const _esp: WideString; const _marca: WideString; 
+                   const _nVol: WideString; _pesoL: Double; _pesoB: Double; 
+                   const _lacres: WideString): WideString;
+begin
+  Result := DefaultInterface.vol(_qVol, _esp, _marca, _nVol, _pesoL, _pesoB, _lacres);
+end;
+
+function TUtil.arma(_tpArma: Integer; const _nSerie: WideString; const _nCano: WideString; 
+                    const _descr: WideString): WideString;
+begin
+  Result := DefaultInterface.arma(_tpArma, _nSerie, _nCano, _descr);
+end;
+
+function TUtil.icms(const _orig: WideString; const _CST: WideString; _modBC: Integer; 
+                    _pRedBC: Double; _vBC: Double; _pICMS: Double; _vICMS: Double; 
+                    _modBCST: Integer; _pMVAST: Double; _pRedBCST: Double; _vBCST: Double; 
+                    _pICMSST: Double; _vICMSST: Double): WideString;
+begin
+  Result := DefaultInterface.icms(_orig, _CST, _modBC, _pRedBC, _vBC, _pICMS, _vICMS, _modBCST, 
+                                  _pMVAST, _pRedBCST, _vBCST, _pICMSST, _vICMSST);
+end;
+
+function TUtil.COFINS(const _CST: WideString; _vBC: Double; _pCOFINS: Double; _vCOFINS: Double; 
+                      _qBCProd: Double; _vAliqProd: Double): WideString;
+begin
+  Result := DefaultInterface.COFINS(_CST, _vBC, _pCOFINS, _vCOFINS, _qBCProd, _vAliqProd);
+end;
+
+function TUtil.COFINSST(_vBC: Double; _pCOFINS: Double; _vCOFINS: Double; _qBCProd: Double; 
+                        _vAliqProd: Double): WideString;
+begin
+  Result := DefaultInterface.COFINSST(_vBC, _pCOFINS, _vCOFINS, _qBCProd, _vAliqProd);
+end;
+
+function TUtil.PISST(_vBC: Double; _pPIS: Double; _vPIS: Double; _qBCProd: Double; 
+                     _vAliqProd: Double): WideString;
+begin
+  Result := DefaultInterface.PISST(_vBC, _pPIS, _vPIS, _qBCProd, _vAliqProd);
+end;
+
+function TUtil.PIS(const _CST: WideString; _vBC: Double; _pPIS: Double; _vPIS: Double; 
+                   _qBCProd: Double; _vAliqProd: Double): WideString;
+begin
+  Result := DefaultInterface.PIS(_CST, _vBC, _pPIS, _vPIS, _qBCProd, _vAliqProd);
+end;
+
+function TUtil.II(_vBC: Double; _vDespAdu: Double; _vII: Double; _vIOF: Double): WideString;
+begin
+  Result := DefaultInterface.II(_vBC, _vDespAdu, _vII, _vIOF);
+end;
+
+function TUtil.IPI(const _clEnq: WideString; const _CNPJProd: WideString; const _cSelo: WideString; 
+                   _qSelo: Double; const _cEnq: WideString; const _CST: WideString; _vBC: Double; 
+                   _pIPI: Double; _vIPI: Double; _qUnid: Double; _vUnid: Double): WideString;
+begin
+  Result := DefaultInterface.IPI(_clEnq, _CNPJProd, _cSelo, _qSelo, _cEnq, _CST, _vBC, _pIPI, 
+                                 _vIPI, _qUnid, _vUnid);
+end;
+
+function TUtil.ISSQN(_vBC: Double; _vAliq: Double; _vISSQN: Double; const _cMunFG: WideString; 
+                     _cListServ: Integer): WideString;
+begin
+  Result := DefaultInterface.ISSQN(_vBC, _vAliq, _vISSQN, _cMunFG, _cListServ);
+end;
+
+function TUtil.infAdProd(const _infAdProd: WideString): WideString;
+begin
+  Result := DefaultInterface.infAdProd(_infAdProd);
+end;
+
+function TUtil.infAdic(const _infAdFisco: WideString; const _infCpl: WideString; 
+                       const _obsCont: WideString; const _obsFisco: WideString; 
+                       const _procRef: WideString): WideString;
+begin
+  Result := DefaultInterface.infAdic(_infAdFisco, _infCpl, _obsCont, _obsFisco, _procRef);
+end;
+
+function TUtil.produto(const _cProd: WideString; const _cEAN: WideString; const _xProd: WideString; 
+                       const _NCM: WideString; const _EXTIPI: WideString; _genero: Integer; 
+                       _CFOP: Integer; const _uCom: WideString; _qCom: Double; _vUnCom: Double; 
+                       _vProd: Double; const _cEANTrib: WideString; const _uTrib: WideString; 
+                       _qTrib: Double; _vUnTrib: Double; _vFrete: Double; _vSeg: Double; 
+                       _vDesc: Double; const _DI: WideString; const _DetEspecifico: WideString): WideString;
+begin
+  Result := DefaultInterface.produto(_cProd, _cEAN, _xProd, _NCM, _EXTIPI, _genero, _CFOP, _uCom, 
+                                     _qCom, _vUnCom, _vProd, _cEANTrib, _uTrib, _qTrib, _vUnTrib, 
+                                     _vFrete, _vSeg, _vDesc, _DI, _DetEspecifico);
+end;
+
+function TUtil.totalICMS(_vBC: Double; _vICMS: Double; _vBCST: Double; _vST: Double; 
+                         _vProd: Double; _vFrete: Double; _vSeg: Double; _vDesc: Double; 
+                         _vII: Double; _vIPI: Double; _vPIS: Double; _vCOFINS: Double; 
+                         _vOutro: Double; _vNF: Double): WideString;
+begin
+  Result := DefaultInterface.totalICMS(_vBC, _vICMS, _vBCST, _vST, _vProd, _vFrete, _vSeg, _vDesc, 
+                                       _vII, _vIPI, _vPIS, _vCOFINS, _vOutro, _vNF);
+end;
+
+function TUtil.totalISS(_vServ: Double; _vBC: Double; _vISS: Double; _vPIS: Double; _vCOFINS: Double): WideString;
+begin
+  Result := DefaultInterface.totalISS(_vServ, _vBC, _vISS, _vPIS, _vCOFINS);
+end;
+
+function TUtil.tributoRetido(_vRetPIS: Double; _vRetCOFINS: Double; _vRetCSLL: Double; 
+                             _vBCIRRF: Double; _vIRRF: Double; _vBCRetPrev: Double; 
+                             _vRetPrev: Double): WideString;
+begin
+  Result := DefaultInterface.tributoRetido(_vRetPIS, _vRetCOFINS, _vRetCSLL, _vBCIRRF, _vIRRF, 
+                                           _vBCRetPrev, _vRetPrev);
+end;
+
+function TUtil.total(const _ICMSTot: WideString; const _ISSQNtot: WideString; 
+                     const _retTrib: WideString): WideString;
+begin
+  Result := DefaultInterface.total(_ICMSTot, _ISSQNtot, _retTrib);
+end;
+
+function TUtil.detalhe(_nItem: Integer; const _produto: WideString; const _imposto: WideString; 
+                       const _infAdProd: WideString): WideString;
+begin
+  Result := DefaultInterface.detalhe(_nItem, _produto, _imposto, _infAdProd);
+end;
+
+function TUtil.imposto(const _icms: WideString; const _ipi: WideString; const _ii: WideString; 
+                       const _pis: WideString; const _pisst: WideString; const _cofins: WideString; 
+                       const _cofinsst: WideString; const _issqn: WideString): WideString;
+begin
+  Result := DefaultInterface.imposto(_icms, _ipi, _ii, _pis, _pisst, _cofins, _cofinsst, _issqn);
+end;
+
+function TUtil.med(const _nLote: WideString; _qLote: Double; _dFab: TDateTime; _dVal: TDateTime; 
+                   _vPMC: Double): WideString;
+begin
+  Result := DefaultInterface.med(_nLote, _qLote, _dFab, _dVal, _vPMC);
+end;
+
+function TUtil.NFe(const _versao: WideString; const _Id: WideString; const _ide: WideString; 
+                   const _emit: WideString; const _avulsa: WideString; const _dest: WideString; 
+                   const _retirada: WideString; const _entrega: WideString; 
+                   const _detalhes: WideString; const _total: WideString; 
+                   const _transp: WideString; const _cobr: WideString; const _infAdic: WideString; 
+                   const _exporta: WideString; const _compra: WideString): WideString;
+begin
+  Result := DefaultInterface.NFe(_versao, _Id, _ide, _emit, _avulsa, _dest, _retirada, _entrega, 
+                                 _detalhes, _total, _transp, _cobr, _infAdic, _exporta, _compra);
+end;
+
+function TUtil.compra(const _xNEmp: WideString; const _xPed: WideString; const _xCont: WideString): WideString;
+begin
+  Result := DefaultInterface.compra(_xNEmp, _xPed, _xCont);
+end;
+
+function TUtil.exporta(const _UFEmbarq: WideString; const _xLocEmbarq: WideString): WideString;
+begin
+  Result := DefaultInterface.exporta(_UFEmbarq, _xLocEmbarq);
+end;
+
+function TUtil.procRef(const _nProc: WideString; _indProc: Integer): WideString;
+begin
+  Result := DefaultInterface.procRef(_nProc, _indProc);
+end;
+
+function TUtil.obsFisco(const _xCampo: WideString; const _xTexto: WideString): WideString;
+begin
+  Result := DefaultInterface.obsFisco(_xCampo, _xTexto);
+end;
+
+function TUtil.obsCont(const _xCampo: WideString; const _xTexto: WideString): WideString;
+begin
+  Result := DefaultInterface.obsCont(_xCampo, _xTexto);
+end;
+
+function TUtil.cobr(const _nfat: WideString; _vOrig: Double; _vDesc: Double; _vLiq: Double; 
+                    const _dup: WideString): WideString;
+begin
+  Result := DefaultInterface.cobr(_nfat, _vOrig, _vDesc, _vLiq, _dup);
+end;
+
+function TUtil.dup(const _nDup: WideString; _dVenc: TDateTime; _vDup: Double): WideString;
+begin
+  Result := DefaultInterface.dup(_nDup, _dVenc, _vDup);
+end;
+
+function TUtil.veicProd(_tpOp: Integer; const _chassi: WideString; const _cCor: WideString; 
+                        const _xCor: WideString; const _pot: WideString; const _CM3: WideString; 
+                        const _peloL: WideString; const _pesoB: WideString; 
+                        const _nSerie: WideString; const _tpComb: WideString; 
+                        const _nMotor: WideString; const _CMKG: WideString; 
+                        const _dist: WideString; const _RENAVAM: WideString; 
+                        const _anoMod: WideString; const _anoFab: WideString; 
+                        const _tpPint: WideString; const _tpVeic: WideString; 
+                        const _espVeic: WideString; const _VIN: WideString; 
+                        const _condVeic: WideString; const _cMod: WideString): WideString;
+begin
+  Result := DefaultInterface.veicProd(_tpOp, _chassi, _cCor, _xCor, _pot, _CM3, _peloL, _pesoB, 
+                                      _nSerie, _tpComb, _nMotor, _CMKG, _dist, _RENAVAM, _anoMod, 
+                                      _anoFab, _tpPint, _tpVeic, _espVeic, _VIN, _condVeic, _cMod);
+end;
+
+function TUtil.adi(_nAdicao: Integer; _nSeqAdic: Integer; const _cFabricante: WideString; 
+                   _vDescDI: Double): WideString;
+begin
+  Result := DefaultInterface.adi(_nAdicao, _nSeqAdic, _cFabricante, _vDescDI);
+end;
+
+function TUtil.DI(const _nDI: WideString; _dDi: TDateTime; const _xLocDesemb: WideString; 
+                  const _UFDesemb: WideString; _dDesemb: TDateTime; const _cExportador: WideString; 
+                  const _adi: WideString): WideString;
+begin
+  Result := DefaultInterface.DI(_nDI, _dDi, _xLocDesemb, _UFDesemb, _dDesemb, _cExportador, _adi);
+end;
+
+function TUtil.comb(const _cProdANP: WideString; const _CODIF: WideString; _qTemp: Double; 
+                    _qBCProd: Double; _vAliqProd: Double; _vCIDE: Double; _vBCICMS: Double; 
+                    _vICMS: Double; _vBCICMSST: Double; _vICMSST: Double; _vBCICMSSTDest: Double; 
+                    _vICMSSTDest: Double; _vBCICMSSTCons: Double; _vICMSSTCons: Double; 
+                    const _UFCons: WideString): WideString;
+begin
+  Result := DefaultInterface.comb(_cProdANP, _CODIF, _qTemp, _qBCProd, _vAliqProd, _vCIDE, 
+                                  _vBCICMS, _vICMS, _vBCICMSST, _vICMSST, _vBCICMSSTDest, 
+                                  _vICMSSTDest, _vBCICMSSTCons, _vICMSSTCons, _UFCons);
+end;
+
+function TUtil.avulsa(const _CNPJ: WideString; const _xOrgao: WideString; const _matr: WideString; 
+                      const _xAgente: WideString; const _fone: WideString; const _UF: WideString; 
+                      const _nDAR: WideString; _dEmi: TDateTime; _vDAR: Double; 
+                      const _repEmi: WideString; _dPag: TDateTime): WideString;
+begin
+  Result := DefaultInterface.avulsa(_CNPJ, _xOrgao, _matr, _xAgente, _fone, _UF, _nDAR, _dEmi, 
+                                    _vDAR, _repEmi, _dPag);
+end;
+
+function TUtil.lacres(const _lacre: WideString): WideString;
+begin
+  Result := DefaultInterface.lacres(_lacre);
+end;
+
+function TUtil.emitente2G(const _CNPJ: WideString; const _CPF: WideString; 
+                          const _xNome: WideString; const _xFant: WideString; 
+                          const _xLgr: WideString; const _nro: WideString; const _xCpl: WideString; 
+                          const _xBairro: WideString; const _cMun: WideString; 
+                          const _xMun: WideString; const _UF: WideString; const _CEP: WideString; 
+                          const _cPais: WideString; const _xPais: WideString; 
+                          const _fone: WideString; const _IE: WideString; const _IEST: WideString; 
+                          const _IM: WideString; const _CNAE: WideString; const _CRT: WideString): WideString;
+begin
+  Result := DefaultInterface.emitente2G(_CNPJ, _CPF, _xNome, _xFant, _xLgr, _nro, _xCpl, _xBairro, 
+                                        _cMun, _xMun, _UF, _CEP, _cPais, _xPais, _fone, _IE, _IEST, 
+                                        _IM, _CNAE, _CRT);
+end;
+
+function TUtil.localRetirada2G(const _CNPJ: WideString; const _CPF: WideString; 
+                               const _xLgr: WideString; const _nro: WideString; 
+                               const _xCpl: WideString; const _xBairro: WideString; 
+                               const _cMun: WideString; const _xMun: WideString; 
+                               const _UF: WideString): WideString;
+begin
+  Result := DefaultInterface.localRetirada2G(_CNPJ, _CPF, _xLgr, _nro, _xCpl, _xBairro, _cMun, 
+                                             _xMun, _UF);
+end;
+
+function TUtil.destinatario2G(const _CNPJ: WideString; const _CPF: WideString; 
+                              const _xNome: WideString; const _xLgr: WideString; 
+                              const _nro: WideString; const _xCpl: WideString; 
+                              const _xBairro: WideString; const _cMun: WideString; 
+                              const _xMun: WideString; const _UF: WideString; 
+                              const _CEP: WideString; const _cPais: WideString; 
+                              const _xPais: WideString; const _fone: WideString; 
+                              const _IE: WideString; const _IESUF: WideString; 
+                              const _email: WideString): WideString;
+begin
+  Result := DefaultInterface.destinatario2G(_CNPJ, _CPF, _xNome, _xLgr, _nro, _xCpl, _xBairro, 
+                                            _cMun, _xMun, _UF, _CEP, _cPais, _xPais, _fone, _IE, 
+                                            _IESUF, _email);
+end;
+
+function TUtil.localEntrega2G(const _CNPJ: WideString; const _CPF: WideString; 
+                              const _xLgr: WideString; const _nro: WideString; 
+                              const _xCpl: WideString; const _xBairro: WideString; 
+                              const _cMun: WideString; const _xMun: WideString; 
+                              const _UF: WideString): WideString;
+begin
+  Result := DefaultInterface.localEntrega2G(_CNPJ, _CPF, _xLgr, _nro, _xCpl, _xBairro, _cMun, 
+                                            _xMun, _UF);
+end;
+
+function TUtil.identificador2G(_cUF: Integer; _cNF: Integer; const _natOp: WideString; 
+                               _indPag: Integer; _mod: Integer; _serie: Integer; _nNF: Integer; 
+                               _dEmi: TDateTime; _dSaiEnt: TDateTime; const _hSaiEnt: WideString; 
+                               _tpNF: Integer; const _cMunFG: WideString; const _NFref: WideString; 
+                               _tpImp: Integer; _tpEmis: Integer; _cDV: Integer; _tpAmb: Integer; 
+                               _finNFe: Integer; _procEmi: Integer; const _verProc: WideString; 
+                               _dhCont: TDateTime; const _xJust: WideString): WideString;
+begin
+  Result := DefaultInterface.identificador2G(_cUF, _cNF, _natOp, _indPag, _mod, _serie, _nNF, 
+                                             _dEmi, _dSaiEnt, _hSaiEnt, _tpNF, _cMunFG, _NFref, 
+                                             _tpImp, _tpEmis, _cDV, _tpAmb, _finNFe, _procEmi, 
+                                             _verProc, _dhCont, _xJust);
+end;
+
+function TUtil.transportador2G(const _modFrete: WideString; const _transporta: WideString; 
+                               const _retTransp: WideString; const _veicTransp: WideString; 
+                               const _reboque: WideString; const _vagao: WideString; 
+                               const _balsa: WideString; const _vol: WideString): WideString;
+begin
+  Result := DefaultInterface.transportador2G(_modFrete, _transporta, _retTransp, _veicTransp, 
+                                             _reboque, _vagao, _balsa, _vol);
+end;
+
+function TUtil.icms2G(const _orig: WideString; const _CST: WideString; _modBC: Integer; 
+                      _pRedBC: Double; _vBC: Double; _pICMS: Double; _vICMS: Double; 
+                      _modBCST: Integer; _pMVAST: Double; _pRedBCST: Double; _vBCST: Double; 
+                      _pICMSST: Double; _vICMSST: Double; _vBCSTRet: Double; _vICMSSRet: Double; 
+                      _vBCSTDest: Double; _vICMSSTDest: Double; _motDesICMS: Integer; 
+                      _pBCOp: Double; const _UFST: WideString; _pCredSN: Double; 
+                      _vCredICMSSN: Double): WideString;
+begin
+  Result := DefaultInterface.icms2G(_orig, _CST, _modBC, _pRedBC, _vBC, _pICMS, _vICMS, _modBCST, 
+                                    _pMVAST, _pRedBCST, _vBCST, _pICMSST, _vICMSST, _vBCSTRet, 
+                                    _vICMSSRet, _vBCSTDest, _vICMSSTDest, _motDesICMS, _pBCOp, 
+                                    _UFST, _pCredSN, _vCredICMSSN);
+end;
+
+function TUtil.ISSQN2G(_vBC: Double; _vAliq: Double; _vISSQN: Double; const _cMunFG: WideString; 
+                       _cListServ: Integer; const _cSitTrib: WideString): WideString;
+begin
+  Result := DefaultInterface.ISSQN2G(_vBC, _vAliq, _vISSQN, _cMunFG, _cListServ, _cSitTrib);
+end;
+
+function TUtil.infAdic2G(const _infAdFisco: WideString; const _infCpl: WideString; 
+                         const _obsCont: WideString; const _obsFisco: WideString; 
+                         const _procRef: WideString): WideString;
+begin
+  Result := DefaultInterface.infAdic2G(_infAdFisco, _infCpl, _obsCont, _obsFisco, _procRef);
+end;
+
+function TUtil.produto2G(const _cProd: WideString; const _cEAN: WideString; 
+                         const _xProd: WideString; const _NCM: WideString; 
+                         const _EXTIPI: WideString; _CFOP: Integer; const _uCom: WideString; 
+                         const _qCom: WideString; const _vUnCom: WideString; _vProd: Double; 
+                         const _cEANTrib: WideString; const _uTrib: WideString; 
+                         const _qTrib: WideString; const _vUnTrib: WideString; _vFrete: Double; 
+                         _vSeg: Double; _vDesc: Double; _vOutro: Double; _indTot: Integer; 
+                         const _DI: WideString; const _DetEspecifico: WideString; 
+                         const _xPed: WideString; _nItemPed: Integer): WideString;
+begin
+  Result := DefaultInterface.produto2G(_cProd, _cEAN, _xProd, _NCM, _EXTIPI, _CFOP, _uCom, _qCom, 
+                                       _vUnCom, _vProd, _cEANTrib, _uTrib, _qTrib, _vUnTrib, 
+                                       _vFrete, _vSeg, _vDesc, _vOutro, _indTot, _DI, 
+                                       _DetEspecifico, _xPed, _nItemPed);
+end;
+
+function TUtil.veicProd2G(_tpOp: Integer; const _chassi: WideString; const _cCor: WideString; 
+                          const _xCor: WideString; const _pot: WideString; 
+                          const _cilin: WideString; const _peloL: WideString; 
+                          const _pesoB: WideString; const _nSerie: WideString; 
+                          const _tpComb: WideString; const _nMotor: WideString; 
+                          const _CMT: WideString; const _dist: WideString; 
+                          const _anoMod: WideString; const _anoFab: WideString; 
+                          const _tpPint: WideString; const _tpVeic: WideString; 
+                          const _espVeic: WideString; const _VIN: WideString; 
+                          const _condVeic: WideString; const _cMod: WideString; 
+                          const _cCorDENATRAN: WideString; const _lota: WideString; 
+                          const _tpRest: WideString): WideString;
+begin
+  Result := DefaultInterface.veicProd2G(_tpOp, _chassi, _cCor, _xCor, _pot, _cilin, _peloL, _pesoB, 
+                                        _nSerie, _tpComb, _nMotor, _CMT, _dist, _anoMod, _anoFab, 
+                                        _tpPint, _tpVeic, _espVeic, _VIN, _condVeic, _cMod, 
+                                        _cCorDENATRAN, _lota, _tpRest);
+end;
+
+function TUtil.comb2G(const _cProdANP: WideString; const _CODIF: WideString; _qTemp: Double; 
+                      const _UFCons: WideString; _qBCProd: Double; _vAliqProd: Double; 
+                      _vCIDE: Double): WideString;
+begin
+  Result := DefaultInterface.comb2G(_cProdANP, _CODIF, _qTemp, _UFCons, _qBCProd, _vAliqProd, _vCIDE);
+end;
+
+function TUtil.NFRefP(_cUF: Integer; const _AAMM: WideString; const _CNPJ: WideString; 
+                      const _CPF: WideString; const _IE: WideString; _mod: Integer; 
+                      _serie: Integer; _nNF: Integer): WideString;
+begin
+  Result := DefaultInterface.NFRefP(_cUF, _AAMM, _CNPJ, _CPF, _IE, _mod, _serie, _nNF);
+end;
+
+function TUtil.CTeRef(const _CTe: WideString): WideString;
+begin
+  Result := DefaultInterface.CTeRef(_CTe);
+end;
+
+function TUtil.ECFRef(const _mod: WideString; _nECF: Integer; _nCOO: Integer): WideString;
+begin
+  Result := DefaultInterface.ECFRef(_mod, _nECF, _nCOO);
+end;
+
+function TUtil.forDia(_dia: Integer; const _qtde: WideString): WideString;
+begin
+  Result := DefaultInterface.forDia(_dia, _qtde);
+end;
+
+function TUtil.deduc(const _xDed: WideString; _vDed: Double): WideString;
+begin
+  Result := DefaultInterface.deduc(_xDed, _vDed);
+end;
+
+function TUtil.cana(const _safra: WideString; const _ref: WideString; const _forDias: WideString; 
+                    const _qTotMes: WideString; const _qTotAnt: WideString; 
+                    const _qTotGer: WideString; const _deducs: WideString; _vFor: Double; 
+                    _vTotDed: Double; _vLiqFor: Double): WideString;
+begin
+  Result := DefaultInterface.cana(_safra, _ref, _forDias, _qTotMes, _qTotAnt, _qTotGer, _deducs, 
+                                  _vFor, _vTotDed, _vLiqFor);
+end;
+
+function TUtil.NFe2G(const _versao: WideString; const _Id: WideString; const _ide: WideString; 
+                     const _emit: WideString; const _avulsa: WideString; const _dest: WideString; 
+                     const _retirada: WideString; const _entrega: WideString; 
+                     const _detalhes: WideString; const _total: WideString; 
+                     const _transp: WideString; const _cobr: WideString; 
+                     const _infAdic: WideString; const _exporta: WideString; 
+                     const _compra: WideString; const _cana: WideString): WideString;
+begin
+  Result := DefaultInterface.NFe2G(_versao, _Id, _ide, _emit, _avulsa, _dest, _retirada, _entrega, 
+                                   _detalhes, _total, _transp, _cobr, _infAdic, _exporta, _compra, 
+                                   _cana);
+end;
+
+function TUtil.imposto2G(const _icms: WideString; const _ipi: WideString; const _ii: WideString; 
+                         const _pis: WideString; const _pisst: WideString; 
+                         const _cofins: WideString; const _cofinsst: WideString; 
+                         const _issqn: WideString): WideString;
+begin
+  Result := DefaultInterface.imposto2G(_icms, _ipi, _ii, _pis, _pisst, _cofins, _cofinsst, _issqn);
+end;
+
+function TUtil.Txt2XML(const txt: WideString; geraChaveNFe: Integer; 
+                       const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                       out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                       out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.Txt2XML(txt, geraChaveNFe, codigoSeguranca, txtNumerado, resultado, 
+                                     erros, qtErros, msgResultado);
+end;
+
+function TUtil.Txt2XML2G(const txt: WideString; geraChaveNFe: Integer; 
+                         const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                         out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                         out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.Txt2XML2G(txt, geraChaveNFe, codigoSeguranca, txtNumerado, resultado, 
+                                       erros, qtErros, msgResultado);
+end;
+
+function TUtil.XML2Txt(const XML: WideString; out erros: WideString; out qtErros: Integer; 
+                       out resultado: Integer; out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.XML2Txt(XML, erros, qtErros, resultado, msgResultado);
+end;
+
+function TUtil.versaoLicenca(const CNPJ: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.versaoLicenca(CNPJ, licenca);
+end;
+
+function TUtil.ftpUpload(const servidorFTP: WideString; const nomeArquivoRemoto: WideString; 
+                         const nomeArquivoLocal: WideString; const usuario: WideString; 
+                         const senha: WideString; out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.ftpUpload(servidorFTP, nomeArquivoRemoto, nomeArquivoLocal, usuario, 
+                                       senha, msgResultado);
+end;
+
+function TUtil.ftpDownload(const servidorFTP: WideString; const nomeArquivoRemoto: WideString; 
+                           const nomeArquivoLocal: WideString; const usuario: WideString; 
+                           const senha: WideString; out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.ftpDownload(servidorFTP, nomeArquivoRemoto, nomeArquivoLocal, usuario, 
+                                         senha, msgResultado);
+end;
+
+function TUtil.EnviaManDest(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const chaveNFe: WideString; 
+                            const CNPJAutor: WideString; const dhEvento: WideString; 
+                            tpEvento: Integer; const xJust: WideString; 
+                            out nroProtocolo: WideString; out dhProtocolo: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaManDest(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                          msgRetWS, cStat, msgResultado, chaveNFe, CNPJAutor, 
+                                          dhEvento, tpEvento, xJust, nroProtocolo, dhProtocolo, 
+                                          proxy, usuario, senha, licenca);
+end;
+
+function TUtil.ConsultaNFDest(const siglaWS: WideString; const siglaUF: WideString; 
+                              tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                              const Versao: WideString; out msgDados: WideString; 
+                              out msgRetWS: WideString; out cStat: Integer; 
+                              out msgResultado: WideString; const CNPJ: WideString; 
+                              indNFe: Integer; indEmi: Integer; const ultNSU: WideString; 
+                              out dhResp: WideString; out indCont: Integer; 
+                              out ultNSUConsultado: WideString; const proxy: WideString; 
+                              const usuario: WideString; const senha: WideString; 
+                              const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ConsultaNFDest(siglaWS, siglaUF, tipoAmbiente, nomeCertificado, 
+                                            Versao, msgDados, msgRetWS, cStat, msgResultado, CNPJ, 
+                                            indNFe, indEmi, ultNSU, dhResp, indCont, 
+                                            ultNSUConsultado, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.DownloadNFWS(const siglaWS: WideString; const siglaUF: WideString; 
+                            tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                            const Versao: WideString; out msgDados: WideString; 
+                            out msgRetWS: WideString; out cStat: Integer; 
+                            out msgResultado: WideString; const CNPJDest: WideString; 
+                            const chaveNFe: WideString; const proxy: WideString; 
+                            const usuario: WideString; const senha: WideString; 
+                            const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.DownloadNFWS(siglaWS, siglaUF, tipoAmbiente, nomeCertificado, Versao, 
+                                          msgDados, msgRetWS, cStat, msgResultado, CNPJDest, 
+                                          chaveNFe, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.DownloadNFWeb(const nomeCertificado: WideString; const chaveNFe: WideString; 
+                             const CNPJ: WideString; out resultado: Integer; 
+                             out msgResultado: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.DownloadNFWeb(nomeCertificado, chaveNFe, CNPJ, resultado, 
+                                           msgResultado, licenca);
+end;
+
+function TUtil.InutilizaNroNF2G_xBase(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                      const nomeCertificado: WideString; const Versao: WideString; 
+                                      out msgDados: WideString; out msgRetWS: WideString; 
+                                      out cStat: Integer; out msgResultado: WideString; 
+                                      const cUF: WideString; const ano: WideString; 
+                                      const CNPJ: WideString; const modelo: WideString; 
+                                      const serie: WideString; const nroNFeInicial: WideString; 
+                                      const nroNFeFinal: WideString; 
+                                      const justificativa: WideString; 
+                                      out nProtocoloInut: WideString; 
+                                      out dProtocoloInut: WideString; const proxy: WideString; 
+                                      const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.InutilizaNroNF2G_xBase(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                    msgDados, msgRetWS, cStat, msgResultado, cUF, 
+                                                    ano, CNPJ, modelo, serie, nroNFeInicial, 
+                                                    nroNFeFinal, justificativa, nProtocoloInut, 
+                                                    dProtocoloInut, proxy, licenca);
+end;
+
+function TUtil.EnviaGNRE(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                         const Versao: WideString; var msgDados: WideString; 
+                         out msgRetWS: WideString; out msgResultado: WideString; 
+                         out nroRecibo: WideString; out dhRecibo: WideString; 
+                         out tEstProc: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.EnviaGNRE(tipoAmbiente, nomeCertificado, Versao, msgDados, msgRetWS, 
+                                       msgResultado, nroRecibo, dhRecibo, tEstProc, proxy, usuario, 
+                                       senha);
+end;
+
+function TUtil.BuscaGNRE(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                         const Versao: WideString; out msgDados: WideString; 
+                         out msgRetWS: WideString; const nroRecibo: WideString; out cStat: Integer; 
+                         out msgResultado: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.BuscaGNRE(tipoAmbiente, nomeCertificado, Versao, msgDados, msgRetWS, 
+                                       nroRecibo, cStat, msgResultado, proxy, usuario, senha);
+end;
+
+function TUtil.ConsultaConfigGNRE(tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                                  const Versao: WideString; out msgDados: WideString; 
+                                  const UF: WideString; const receita: WideString; 
+                                  out cStat: Integer; out msgResultado: WideString; 
+                                  const proxy: WideString; const usuario: WideString; 
+                                  const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.ConsultaConfigGNRE(tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                                UF, receita, cStat, msgResultado, proxy, usuario, 
+                                                senha);
+end;
+
+function TUtil.CancelaNFEvento(const siglaWS: WideString; tipoAmbiente: Integer; 
+                               const nomeCertificado: WideString; const Versao: WideString; 
+                               out msgDados: WideString; out msgRetWS: WideString; 
+                               out cStat: Integer; out msgResultado: WideString; 
+                               const chaveNFe: WideString; const nProtocolo: WideString; 
+                               const justificativa: WideString; const dhEvento: WideString; 
+                               out nProtocoloCanc: WideString; out dProtocoloCanc: WideString; 
+                               const proxy: WideString; const usuario: WideString; 
+                               const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.CancelaNFEvento(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                             msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                             nProtocolo, justificativa, dhEvento, nProtocoloCanc, 
+                                             dProtocoloCanc, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.ConsultaNFEvento(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                const nomeCertificado: WideString; const Versao: WideString; 
+                                out msgDados: WideString; out msgRetWS: WideString; 
+                                out cStat: Integer; out msgResultado: WideString; 
+                                const chaveNFe: WideString; out protNFe: WideString; 
+                                out eventoCanc: WideString; out eventoCCe: WideString; 
+                                const proxy: WideString; const usuario: WideString; 
+                                const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.ConsultaNFEvento(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                              msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                              protNFe, eventoCanc, eventoCCe, proxy, usuario, senha);
+end;
+
+function TUtil.produto2GItem(const _cProd: WideString; const _cEAN: WideString; 
+                             const _xProd: WideString; const _NCM: WideString; 
+                             const _EXTIPI: WideString; _CFOP: Integer; const _uCom: WideString; 
+                             const _qCom: WideString; const _vUnCom: WideString; _vProd: Double; 
+                             const _cEANTrib: WideString; const _uTrib: WideString; 
+                             const _qTrib: WideString; const _vUnTrib: WideString; _vFrete: Double; 
+                             _vSeg: Double; _vDesc: Double; _vOutro: Double; _indTot: Integer; 
+                             const _DI: WideString; const _DetEspecifico: WideString; 
+                             const _xPed: WideString; const _nItemPed: WideString): WideString;
+begin
+  Result := DefaultInterface.produto2GItem(_cProd, _cEAN, _xProd, _NCM, _EXTIPI, _CFOP, _uCom, 
+                                           _qCom, _vUnCom, _vProd, _cEANTrib, _uTrib, _qTrib, 
+                                           _vUnTrib, _vFrete, _vSeg, _vDesc, _vOutro, _indTot, _DI, 
+                                           _DetEspecifico, _xPed, _nItemPed);
+end;
+
+function TUtil.imposto2GNovo(_vTotTrib: Double; const _icms: WideString; const _ipi: WideString; 
+                             const _ii: WideString; const _pis: WideString; 
+                             const _pisst: WideString; const _cofins: WideString; 
+                             const _cofinsst: WideString; const _issqn: WideString): WideString;
+begin
+  Result := DefaultInterface.imposto2GNovo(_vTotTrib, _icms, _ipi, _ii, _pis, _pisst, _cofins, 
+                                           _cofinsst, _issqn);
+end;
+
+function TUtil.totalICMSNovo(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; vProd: Double; 
+                             vFrete: Double; vSeg: Double; vDesc: Double; vII: Double; 
+                             vIPI: Double; vPIS: Double; vCOFINS: Double; vOutro: Double; 
+                             vNF: Double; vTotTrib: Double): WideString;
+begin
+  Result := DefaultInterface.totalICMSNovo(vBC, vICMS, vBCST, vST, vProd, vFrete, vSeg, vDesc, vII, 
+                                           vIPI, vPIS, vCOFINS, vOutro, vNF, vTotTrib);
+end;
+
+function TUtil.produto2GFCI(const _cProd: WideString; const _cEAN: WideString; 
+                            const _xProd: WideString; const _NCM: WideString; 
+                            const _EXTIPI: WideString; _CFOP: Integer; const _uCom: WideString; 
+                            const _qCom: WideString; const _vUnCom: WideString; _vProd: Double; 
+                            const _cEANTrib: WideString; const _uTrib: WideString; 
+                            const _qTrib: WideString; const _vUnTrib: WideString; _vFrete: Double; 
+                            _vSeg: Double; _vDesc: Double; _vOutro: Double; _indTot: Integer; 
+                            const _DI: WideString; const _DetEspecifico: WideString; 
+                            const _xPed: WideString; const _nItemPed: WideString; 
+                            const _nFCI: WideString): WideString;
+begin
+  Result := DefaultInterface.produto2GFCI(_cProd, _cEAN, _xProd, _NCM, _EXTIPI, _CFOP, _uCom, 
+                                          _qCom, _vUnCom, _vProd, _cEANTrib, _uTrib, _qTrib, 
+                                          _vUnTrib, _vFrete, _vSeg, _vDesc, _vOutro, _indTot, _DI, 
+                                          _DetEspecifico, _xPed, _nItemPed, _nFCI);
+end;
+
+function TUtil.EnvEmail2(const emailRemetente: WideString; const nomeRemetente: WideString; 
+                         const emailDestinatario: WideString; const emailBcc: WideString; 
+                         const assunto: WideString; const mensagem: WideString; 
+                         const arquivos: WideString; const smtpCliente: WideString; 
+                         const smtpPorta: WideString; const smtpSSL: WideString; 
+                         const smtpUsuario: WideString; const smtpSenha: WideString; 
+                         const HTML: WideString; const confirmacao: WideString; 
+                         out msgResultado: WideString; const timeout: WideString): Integer;
+begin
+  Result := DefaultInterface.EnvEmail2(emailRemetente, nomeRemetente, emailDestinatario, emailBcc, 
+                                       assunto, mensagem, arquivos, smtpCliente, smtpPorta, 
+                                       smtpSSL, smtpUsuario, smtpSenha, HTML, confirmacao, 
+                                       msgResultado, timeout);
+end;
+
+function TUtil.EnviaNFSincrono(const siglaWS: WideString; const NFe: WideString; 
+                               const nomeCertificado: WideString; const Versao: WideString; 
+                               out msgDados: WideString; out msgRetWS: WideString; 
+                               out cStat: Integer; out msgResultado: WideString; 
+                               out nroProtocolo: WideString; out dhProtocolo: WideString; 
+                               out NFAssinada: WideString; const proxy: WideString; 
+                               const usuario: WideString; const senha: WideString; 
+                               const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaNFSincrono(siglaWS, NFe, nomeCertificado, Versao, msgDados, 
+                                             msgRetWS, cStat, msgResultado, nroProtocolo, 
+                                             dhProtocolo, NFAssinada, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.EnviaLoteV3(const siglaWS: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           const msgDados: WideString; GZip: Integer; out msgRetWS: WideString; 
+                           out msgResultado: WideString; out nRec: WideString; 
+                           out dhRecbto: WideString; out tMed: WideString; const proxy: WideString; 
+                           const usuario: WideString; const senha: WideString; 
+                           const licenca: WideString): Integer;
+begin
+  Result := DefaultInterface.EnviaLoteV3(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                         GZip, msgRetWS, msgResultado, nRec, dhRecbto, tMed, proxy, 
+                                         usuario, senha, licenca);
+end;
+
+function TUtil.BuscaLoteV3(const siglaWS: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           out msgDados: WideString; out cStat: Integer; 
+                           out msgResultado: WideString; const nroRecibo: WideString; 
+                           out cMsg: WideString; out xMsg: WideString; const proxy: WideString; 
+                           const usuario: WideString; const senha: WideString): WideString;
+begin
+  Result := DefaultInterface.BuscaLoteV3(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                         cStat, msgResultado, nroRecibo, cMsg, xMsg, proxy, 
+                                         usuario, senha);
+end;
+
+function TUtil.identificador300(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                indPag: Integer; mod_: Integer; serie: Integer; nNF: Integer; 
+                                const dhEmi: WideString; const dhSaiEnt: WideString; tpNF: Integer; 
+                                idDest: Integer; const cMunFG: WideString; 
+                                const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                cDV: Integer; tpAmb: Integer; finNFe: Integer; indFinal: Integer; 
+                                indPres: Integer; procEmi: Integer; const verProc: WideString; 
+                                const dhCont_Opc: WideString; const xJust_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.identificador300(cUF, cNF, natOp, indPag, mod_, serie, nNF, dhEmi, 
+                                              dhSaiEnt, tpNF, idDest, cMunFG, NFref_Opc, tpImp, 
+                                              tpEmis, cDV, tpAmb, finNFe, indFinal, indPres, 
+                                              procEmi, verProc, dhCont_Opc, xJust_Opc);
+end;
+
+function TUtil.destinatario300(const CNPJ: WideString; const CPF: WideString; 
+                               const idEstrangeiro: WideString; const xNome: WideString; 
+                               const xLgr: WideString; const nro: WideString; 
+                               const xCpl: WideString; const xBairro: WideString; 
+                               const cMun: WideString; const xMun: WideString; 
+                               const UF: WideString; const CEP: WideString; 
+                               const cPais: WideString; const xPais: WideString; 
+                               const fone: WideString; const IE: WideString; 
+                               const IESUF: WideString; const eMail: WideString): WideString;
+begin
+  Result := DefaultInterface.destinatario300(CNPJ, CPF, idEstrangeiro, xNome, xLgr, nro, xCpl, 
+                                             xBairro, cMun, xMun, UF, CEP, cPais, xPais, fone, IE, 
+                                             IESUF, eMail);
+end;
+
+function TUtil.pagamento(const tPag: WideString; vPag: Double; const CNPJ_Opc: WideString; 
+                         const tBand_Opc: WideString; const cAut_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.pagamento(tPag, vPag, CNPJ_Opc, tBand_Opc, cAut_Opc);
+end;
+
+function TUtil.NFe300(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                      const emit: WideString; const avulsa_Opc: WideString; const dest: WideString; 
+                      const retirada_Opc: WideString; const entrega_Opc: WideString; 
+                      const detalhes: WideString; const total: WideString; 
+                      const transp: WideString; const cobr_Opc: WideString; 
+                      const pag_Opc: WideString; const infAdic_Opc: WideString; 
+                      const exporta_Opc: WideString; const compra_Opc: WideString; 
+                      const cana_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.NFe300(Versao, Id, ide, emit, avulsa_Opc, dest, retirada_Opc, 
+                                    entrega_Opc, detalhes, total, transp, cobr_Opc, pag_Opc, 
+                                    infAdic_Opc, exporta_Opc, compra_Opc, cana_Opc);
+end;
+
+function TUtil.geraUrlNFCe(const idToken: WideString; const Token: WideString; 
+                           const versaoQRCode: WideString; const NFCe: WideString; 
+                           var url: WideString; out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.geraUrlNFCe(idToken, Token, versaoQRCode, NFCe, url, msgResultado);
+end;
+
+function TUtil.destinatario310(const CNPJ: WideString; const CPF: WideString; 
+                               const idEstrangeiro: WideString; const xNome: WideString; 
+                               const xLgr: WideString; const nro: WideString; 
+                               const xCpl_Opc: WideString; const xBairro: WideString; 
+                               const cMun: WideString; const xMun: WideString; 
+                               const UF: WideString; const CEP_Opc: WideString; 
+                               const cPais_Opc: WideString; const xPais_Opc: WideString; 
+                               const fone_Opc: WideString; const indIEDest: WideString; 
+                               const IE_Opc: WideString; const IESUF_Opc: WideString; 
+                               const IM_Opc: WideString; const eMail_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.destinatario310(CNPJ, CPF, idEstrangeiro, xNome, xLgr, nro, xCpl_Opc, 
+                                             xBairro, cMun, xMun, UF, CEP_Opc, cPais_Opc, 
+                                             xPais_Opc, fone_Opc, indIEDest, IE_Opc, IESUF_Opc, 
+                                             IM_Opc, eMail_Opc);
+end;
+
+function TUtil.NFe310(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                      const emit: WideString; const avulsa_Opc: WideString; 
+                      const dest_Opc: WideString; const retirada_Opc: WideString; 
+                      const entrega_Opc: WideString; const detalhes: WideString; 
+                      const total: WideString; const transp: WideString; 
+                      const cobr_Opc: WideString; const pag_Opc: WideString; 
+                      const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                      const compra_Opc: WideString; const cana_Opc: WideString; 
+                      const autXML_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.NFe310(Versao, Id, ide, emit, avulsa_Opc, dest_Opc, retirada_Opc, 
+                                    entrega_Opc, detalhes, total, transp, cobr_Opc, pag_Opc, 
+                                    infAdic_Opc, exporta_Opc, compra_Opc, cana_Opc, autXML_Opc);
+end;
+
+function TUtil.produto310(const cProd: WideString; const cEAN: WideString; const xProd: WideString; 
+                          const NCM: WideString; const NVE_Opc: WideString; 
+                          const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                          const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                          const cEANTrib: WideString; const uTrib: WideString; 
+                          const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                          vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                          const DI_Opc: WideString; const detExport_Opc: WideString; 
+                          const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                          const nItemPed_Opc: WideString; const nFCI_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.produto310(cProd, cEAN, xProd, NCM, NVE_Opc, EXTIPI_Opc, CFOP, uCom, 
+                                        qCom, vUnCom, vProd, cEANTrib, uTrib, qTrib, vUnTrib, 
+                                        vFrete, vSeg, vDesc, vOutro, indTot, DI_Opc, detExport_Opc, 
+                                        DetEspecifico_Opc, xPed_Opc, nItemPed_Opc, nFCI_Opc);
+end;
+
+function TUtil.adi310(nAdicao: Integer; nSeqAdic: Integer; const cFabricante: WideString; 
+                      vDescDI_Opc: Double; const nDraw_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.adi310(nAdicao, nSeqAdic, cFabricante, vDescDI_Opc, nDraw_Opc);
+end;
+
+function TUtil.DI310(const nDI: WideString; const dDi: WideString; const xLocDesemb: WideString; 
+                     const UFDesemb: WideString; const dDesemb: WideString; tpViaTransp: Integer; 
+                     vAFRMM_Opc: Double; tpIntermedio: Integer; const CNPJ_Opc: WideString; 
+                     const UFTerceiro_Opc: WideString; const cExportador: WideString; 
+                     const adi: WideString): WideString;
+begin
+  Result := DefaultInterface.DI310(nDI, dDi, xLocDesemb, UFDesemb, dDesemb, tpViaTransp, 
+                                   vAFRMM_Opc, tpIntermedio, CNPJ_Opc, UFTerceiro_Opc, cExportador, 
+                                   adi);
+end;
+
+function TUtil.detExport(const nDraw_Opc: WideString; const nRE: WideString; 
+                         const chNFe: WideString; const qExport: WideString): WideString;
+begin
+  Result := DefaultInterface.detExport(nDraw_Opc, nRE, chNFe, qExport);
+end;
+
+function TUtil.nRECOPI(const nRECOPI: WideString): WideString;
+begin
+  Result := DefaultInterface.nRECOPI(nRECOPI);
+end;
+
+function TUtil.icms310(const orig: WideString; const CST: WideString; modBC: Integer; 
+                       pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; modBCST: Integer; 
+                       pMVAST: Double; pRedBCST: Double; vBCST: Double; pICMSST: Double; 
+                       vICMSST: Double; vBCSTRet: Double; vICMSSTRet: Double; 
+                       vBCICMSSTDest: Double; vICMSSTDest: Double; motDesICMS: Integer; 
+                       pBCOp: Double; const UFST: WideString; pCredSN: Double; vCredICMSSN: Double; 
+                       vICMSDeson: Double; vICMSOp: Double; pDif: Double; vICMSDif: Double): WideString;
+begin
+  Result := DefaultInterface.icms310(orig, CST, modBC, pRedBC, vBC, pICMS, vICMS, modBCST, pMVAST, 
+                                     pRedBCST, vBCST, pICMSST, vICMSST, vBCSTRet, vICMSSTRet, 
+                                     vBCICMSSTDest, vICMSSTDest, motDesICMS, pBCOp, UFST, pCredSN, 
+                                     vCredICMSSN, vICMSDeson, vICMSOp, pDif, vICMSDif);
+end;
+
+function TUtil.totalICMS310(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; vProd: Double; 
+                            vFrete: Double; vSeg: Double; vDesc: Double; vII: Double; vIPI: Double; 
+                            vPIS: Double; vCOFINS: Double; vOutro: Double; vNF: Double; 
+                            vTotTrib: Double; vICMSDeson: Double): WideString;
+begin
+  Result := DefaultInterface.totalICMS310(vBC, vICMS, vBCST, vST, vProd, vFrete, vSeg, vDesc, vII, 
+                                          vIPI, vPIS, vCOFINS, vOutro, vNF, vTotTrib, vICMSDeson);
+end;
+
+function TUtil.detalhe310(nItem: Integer; const produto: WideString; const imposto: WideString; 
+                          const infAdProd_Opc: WideString; pDevol_Opc: Double; vIPIDevol_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.detalhe310(nItem, produto, imposto, infAdProd_Opc, pDevol_Opc, 
+                                        vIPIDevol_Opc);
+end;
+
+function TUtil.ISSQN310(vBC: Double; vAliq: Double; vISSQN: Double; const cMunFG: WideString; 
+                        const cListServ: WideString; vDeducao_Opc: Double; vOutro_Opc: Double; 
+                        vDescIncond_Opc: Double; vDescCond_Opc: Double; vISSRet_Opc: Double; 
+                        const indISS: WideString; const cServico_Opc: WideString; 
+                        const cMun_Opc: WideString; const cPais_Opc: WideString; 
+                        const nProcesso_Opc: WideString; const indIncentivo: WideString): WideString;
+begin
+  Result := DefaultInterface.ISSQN310(vBC, vAliq, vISSQN, cMunFG, cListServ, vDeducao_Opc, 
+                                      vOutro_Opc, vDescIncond_Opc, vDescCond_Opc, vISSRet_Opc, 
+                                      indISS, cServico_Opc, cMun_Opc, cPais_Opc, nProcesso_Opc, 
+                                      indIncentivo);
+end;
+
+function TUtil.totalISS310(vServ_Opc: Double; vBC_Opc: Double; vISS_Opc: Double; vPIS_Opc: Double; 
+                           vCOFINS_Opc: Double; const dCompet: WideString; vDeducao_Opc: Double; 
+                           vOutro_Opc: Double; vDescIncond_Opc: Double; vDescCond_Opc: Double; 
+                           vISSRet_Opc: Double; const cRegTrib_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.totalISS310(vServ_Opc, vBC_Opc, vISS_Opc, vPIS_Opc, vCOFINS_Opc, 
+                                         dCompet, vDeducao_Opc, vOutro_Opc, vDescIncond_Opc, 
+                                         vDescCond_Opc, vISSRet_Opc, cRegTrib_Opc);
+end;
+
+function TUtil.exporta310(const UFSaidaPais: WideString; const xLocEmbarq: WideString; 
+                          const xLocDespacho_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.exporta310(UFSaidaPais, xLocEmbarq, xLocDespacho_Opc);
+end;
+
+function TUtil.comb310(const cProdANP: WideString; pMixGN_Opc: Double; const CODIF_Opc: WideString; 
+                       qTemp_Opc: Double; const UFCons: WideString; qBCProd_Opc: Double; 
+                       vAliqProd_Opc: Double; vCIDE_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.comb310(cProdANP, pMixGN_Opc, CODIF_Opc, qTemp_Opc, UFCons, 
+                                     qBCProd_Opc, vAliqProd_Opc, vCIDE_Opc);
+end;
+
+function TUtil.imposto310(vTotTrib: Double; const Grupo_Icms: WideString; 
+                          const Grupo_Ipi: WideString; const Grupo_Ii: WideString; 
+                          const Grupo_Pis: WideString; const Grupo_Pisst: WideString; 
+                          const Grupo_Cofins: WideString; const Grupo_Cofinsst: WideString; 
+                          const Grupo_Issqn: WideString): WideString;
+begin
+  Result := DefaultInterface.imposto310(vTotTrib, Grupo_Icms, Grupo_Ipi, Grupo_Ii, Grupo_Pis, 
+                                        Grupo_Pisst, Grupo_Cofins, Grupo_Cofinsst, Grupo_Issqn);
+end;
+
+function TUtil.autXML(const CNPJ: WideString; const CPF: WideString): WideString;
+begin
+  Result := DefaultInterface.autXML(CNPJ, CPF);
+end;
+
+function TUtil.ValidaProcNFe(const nomeArquivo: WideString; out resultado: Integer; 
+                             const nomeCertificado: WideString; out msgResultado: WideString; 
+                             const proxy_Opc: WideString; const usuario_Opc: WideString; 
+                             const senha_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.ValidaProcNFe(nomeArquivo, resultado, nomeCertificado, msgResultado, 
+                                           proxy_Opc, usuario_Opc, senha_Opc);
+end;
+
+function TUtil.XML2Txt310(const XML: WideString; out erros: WideString; out qtErros: Integer; 
+                          out resultado: Integer; out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.XML2Txt310(XML, erros, qtErros, resultado, msgResultado);
+end;
+
+function TUtil.ValidaSchemaXML(const XML: WideString; const NomeArquivoSchemaXML: WideString; 
+                               out msgResultado: WideString; out qtdeErros: Integer; 
+                               out erroXML: WideString): Integer;
+begin
+  Result := DefaultInterface.ValidaSchemaXML(XML, NomeArquivoSchemaXML, msgResultado, qtdeErros, 
+                                             erroXML);
+end;
+
+function TUtil.geraQRCode(const url: WideString; escala: Integer; const nomeArquivo: WideString; 
+                          out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.geraQRCode(url, escala, nomeArquivo, msgResultado);
+end;
+
+function TUtil.NVE(const NVE: WideString): WideString;
+begin
+  Result := DefaultInterface.NVE(NVE);
+end;
+
+function TUtil.ConsultaCT(const siglaWS: WideString; const siglaUF: WideString; 
+                          tipoAmbiente: Integer; const nomeCertificado: WideString; 
+                          const Versao: WideString; out msgDados: WideString; 
+                          out msgRetWS: WideString; out msgResultado: WideString; 
+                          const chaveCTe: WideString; const proxy: WideString; 
+                          const usuario: WideString; const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.ConsultaCT(siglaWS, siglaUF, tipoAmbiente, nomeCertificado, Versao, 
+                                        msgDados, msgRetWS, msgResultado, chaveCTe, proxy, usuario, 
+                                        senha);
+end;
+
+function TUtil.EnviaEPEC(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         out msgDados: WideString; out msgRetWS: WideString; 
+                         out resultado: Integer; out msgResultado: WideString; 
+                         const XMLNFe: WideString; const dhEvento: WideString; 
+                         out nProtocoloEPEC: WideString; out dProtocoloEPEC: WideString; 
+                         out listaChNFe: WideString; const proxy: WideString; 
+                         const usuario: WideString; const senha: WideString; 
+                         const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaEPEC(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                       msgRetWS, resultado, msgResultado, XMLNFe, dhEvento, 
+                                       nProtocoloEPEC, dProtocoloEPEC, listaChNFe, proxy, usuario, 
+                                       senha, licenca);
+end;
+
+function TUtil.geraPdfDACTE(const XML: WideString; const logo: WideString; 
+                            const quadroRecibo: WideString; const visualizar: WideString; 
+                            const parametros: WideString; out msgResultado: WideString): Integer;
+begin
+  Result := DefaultInterface.geraPdfDACTE(XML, logo, quadroRecibo, visualizar, parametros, 
+                                          msgResultado);
+end;
+
+function TUtil.Txt2XML310(const txt: WideString; geraChaveNFe: Integer; 
+                          const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                          out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                          out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.Txt2XML310(txt, geraChaveNFe, codigoSeguranca, txtNumerado, resultado, 
+                                        erros, qtErros, msgResultado);
+end;
+
+function TUtil.consNSU(const siglaWS: WideString; tipoAmbiente: Integer; 
+                       const nomeCertificado: WideString; const Versao: WideString; 
+                       out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                       out msgResultado: WideString; const CNPJ: WideString; const cUF: WideString; 
+                       const NSU: WideString; out verAplic: WideString; out dhResp: WideString; 
+                       out ultNSU: WideString; out maxNSU: WideString; out NSUXML: WideString; 
+                       out schemaXML: WideString; const proxy: WideString; 
+                       const usuario: WideString; const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.consNSU(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                     msgRetWS, cStat, msgResultado, CNPJ, cUF, NSU, verAplic, 
+                                     dhResp, ultNSU, maxNSU, NSUXML, schemaXML, proxy, usuario, 
+                                     senha, licenca);
+end;
+
+function TUtil.distNSU(const siglaWS: WideString; tipoAmbiente: Integer; 
+                       const nomeCertificado: WideString; const Versao: WideString; 
+                       out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                       out msgResultado: WideString; const CNPJ: WideString; const cUF: WideString; 
+                       const ultNSURecebido: WideString; out verAplic: WideString; 
+                       out dhResp: WideString; out ultNSU: WideString; out maxNSU: WideString; 
+                       out qtdeDocto: Integer; const proxy: WideString; const usuario: WideString; 
+                       const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.distNSU(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                     msgRetWS, cStat, msgResultado, CNPJ, cUF, ultNSURecebido, 
+                                     verAplic, dhResp, ultNSU, maxNSU, qtdeDocto, proxy, usuario, 
+                                     senha, licenca);
+end;
+
+function TUtil.EnviaPedProrrog(const siglaWS: WideString; tipoAmbiente: Integer; 
+                               const nomeCertificado: WideString; const Versao: WideString; 
+                               out msgDados: WideString; out msgRetWS: WideString; 
+                               out cStat: Integer; out msgResultado: WideString; 
+                               const chaveNFe: WideString; const nProt: WideString; 
+                               const itensPedido: WideString; const tpEvento: WideString; 
+                               textoAcentuado: Integer; nroSeq: Integer; 
+                               const dataEvento: WideString; out nroProtocolo: WideString; 
+                               out dhProtocolo: WideString; const proxy: WideString; 
+                               const usuario: WideString; const senha: WideString; 
+                               const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaPedProrrog(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                             msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                             nProt, itensPedido, tpEvento, textoAcentuado, nroSeq, 
+                                             dataEvento, nroProtocolo, dhProtocolo, proxy, usuario, 
+                                             senha, licenca);
+end;
+
+function TUtil.itemPedido(const numItem: WideString; const qtdeItem: WideString): WideString;
+begin
+  Result := DefaultInterface.itemPedido(numItem, qtdeItem);
+end;
+
+function TUtil.EnviaCancPedProrrog(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   out msgDados: WideString; out msgRetWS: WideString; 
+                                   out cStat: Integer; out msgResultado: WideString; 
+                                   const chaveNFe: WideString; const tpEvento: WideString; 
+                                   const idPedidoCancelado: WideString; const nProt: WideString; 
+                                   textoAcentuado: Integer; nroSeq: Integer; 
+                                   const dataEvento: WideString; out nroProtocolo: WideString; 
+                                   out dhProtocolo: WideString; const proxy: WideString; 
+                                   const usuario: WideString; const senha: WideString; 
+                                   const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaCancPedProrrog(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                 msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                                 tpEvento, idPedidoCancelado, nProt, 
+                                                 textoAcentuado, nroSeq, dataEvento, nroProtocolo, 
+                                                 dhProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.encerrante(const nBico: WideString; const nBomba_Opc: WideString; 
+                          const nTanque: WideString; const vEncIni: WideString; 
+                          const vEncFin: WideString): WideString;
+begin
+  Result := DefaultInterface.encerrante(nBico, nBomba_Opc, nTanque, vEncIni, vEncFin);
+end;
+
+function TUtil.combNT2015002(const cProdANP: WideString; pMixGN_Opc: Double; 
+                             const CODIF_Opc: WideString; qTemp_Opc: Double; 
+                             const UFCons: WideString; qBCProd_Opc: Double; vAliqProd_Opc: Double; 
+                             vCIDE_Opc: Double; const encerrante_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.combNT2015002(cProdANP, pMixGN_Opc, CODIF_Opc, qTemp_Opc, UFCons, 
+                                           qBCProd_Opc, vAliqProd_Opc, vCIDE_Opc, encerrante_Opc);
+end;
+
+function TUtil.pagamentoNT2015002(const tPag: WideString; vPag: Double; const CNPJ_Opc: WideString; 
+                                  const tBand_Opc: WideString; const cAut_Opc: WideString; 
+                                  const tpIntegra_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.pagamentoNT2015002(tPag, vPag, CNPJ_Opc, tBand_Opc, cAut_Opc, 
+                                                tpIntegra_Opc);
+end;
+
+function TUtil.AssinarNFCe(const NFe: WideString; const nomeCertificado: WideString; 
+                           const idToken: WideString; const Token: WideString; 
+                           const versaoQRCode: WideString; const URLConsulta: WideString; 
+                           const indSinc: WideString; out cStat: Integer; 
+                           out msgResultado: WideString; out lote: WideString; 
+                           out urlNFCe: WideString): WideString;
+begin
+  Result := DefaultInterface.AssinarNFCe(NFe, nomeCertificado, idToken, Token, versaoQRCode, 
+                                         URLConsulta, indSinc, cStat, msgResultado, lote, urlNFCe);
+end;
+
+function TUtil.produtoNT2015003(const cProd: WideString; const cEAN: WideString; 
+                                const xProd: WideString; const NCM: WideString; 
+                                const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                                const EXTIPI_Opc: WideString; CFOP: Integer; 
+                                const uCom: WideString; const qCom: WideString; 
+                                const vUnCom: WideString; vProd: Double; 
+                                const cEANTrib: WideString; const uTrib: WideString; 
+                                const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                                vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                                const DI_Opc: WideString; const detExport_Opc: WideString; 
+                                const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                                const nItemPed_Opc: WideString; const nFCI_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.produtoNT2015003(cProd, cEAN, xProd, NCM, NVE_Opc, CEST_Opc, 
+                                              EXTIPI_Opc, CFOP, uCom, qCom, vUnCom, vProd, 
+                                              cEANTrib, uTrib, qTrib, vUnTrib, vFrete, vSeg, vDesc, 
+                                              vOutro, indTot, DI_Opc, detExport_Opc, 
+                                              DetEspecifico_Opc, xPed_Opc, nItemPed_Opc, nFCI_Opc);
+end;
+
+function TUtil.ICMSUFDest(vBCUFDest: Double; pFCPUFDest: Double; pICMSUFDest: Double; 
+                          pICMSInter: Double; pICMSInterPart: Double; vFCPUFDest: Double; 
+                          vICMSUFDest: Double; vICMSUFRemet: Double): WideString;
+begin
+  Result := DefaultInterface.ICMSUFDest(vBCUFDest, pFCPUFDest, pICMSUFDest, pICMSInter, 
+                                        pICMSInterPart, vFCPUFDest, vICMSUFDest, vICMSUFRemet);
+end;
+
+function TUtil.totalICMSNT2015003(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; 
+                                  vProd: Double; vFrete: Double; vSeg: Double; vDesc: Double; 
+                                  vII: Double; vIPI: Double; vPIS: Double; vCOFINS: Double; 
+                                  vOutro: Double; vNF: Double; vTotTrib: Double; 
+                                  vICMSDeson: Double; vICMSUFDest_Opc: Double; 
+                                  vICMSUFRemet_Opc: Double; vFCPUFDest_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.totalICMSNT2015003(vBC, vICMS, vBCST, vST, vProd, vFrete, vSeg, vDesc, 
+                                                vII, vIPI, vPIS, vCOFINS, vOutro, vNF, vTotTrib, 
+                                                vICMSDeson, vICMSUFDest_Opc, vICMSUFRemet_Opc, 
+                                                vFCPUFDest_Opc);
+end;
+
+function TUtil.impostoNT2015003(vTotTrib: Double; const Grupo_Icms: WideString; 
+                                const Grupo_Ipi: WideString; const Grupo_Ii: WideString; 
+                                const Grupo_Pis: WideString; const Grupo_Pisst: WideString; 
+                                const Grupo_Cofins: WideString; const Grupo_Cofinsst: WideString; 
+                                const Grupo_Issqn: WideString; const Grupo_ICMSUFDest: WideString): WideString;
+begin
+  Result := DefaultInterface.impostoNT2015003(vTotTrib, Grupo_Icms, Grupo_Ipi, Grupo_Ii, Grupo_Pis, 
+                                              Grupo_Pisst, Grupo_Cofins, Grupo_Cofinsst, 
+                                              Grupo_Issqn, Grupo_ICMSUFDest);
+end;
+
+function TUtil.calcICMSUFDest(formaCalculo: Integer; valorBase: Double; aliqDestino: Double; 
+                              aliqInterestadual: Double; aliqFCP: Double; anoOperacao: Integer; 
+                              out vBCUFDest: Double; out pFCPUFDest: Double; 
+                              out pICMSUFDest: Double; out pICMSInter: Double; 
+                              out pICMSInterPart: Double; out vFCPUFDest: Double; 
+                              out vICMSUFDest: Double; out vICMSUFRemet: Double; 
+                              out vBCOpeInter: Double; out vICMSOpeInter: Double; 
+                              out cResultado: Integer; out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.calcICMSUFDest(formaCalculo, valorBase, aliqDestino, 
+                                            aliqInterestadual, aliqFCP, anoOperacao, vBCUFDest, 
+                                            pFCPUFDest, pICMSUFDest, pICMSInter, pICMSInterPart, 
+                                            vFCPUFDest, vICMSUFDest, vICMSUFRemet, vBCOpeInter, 
+                                            vICMSOpeInter, cResultado, msgResultado);
+end;
+
+function TUtil.Txt2XML2015003(const txt: WideString; geraChaveNFe: Integer; 
+                              const codigoSeguranca: WideString; out txtNumerado: WideString; 
+                              out resultado: Integer; out erros: WideString; out qtErros: Integer; 
+                              out msgResultado: WideString): WideString;
+begin
+  Result := DefaultInterface.Txt2XML2015003(txt, geraChaveNFe, codigoSeguranca, txtNumerado, 
+                                            resultado, erros, qtErros, msgResultado);
+end;
+
+function TUtil.consChNFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                         const nomeCertificado: WideString; const Versao: WideString; 
+                         out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                         out msgResultado: WideString; const CNPJ: WideString; 
+                         const chaveNFe: WideString; out verAplic: WideString; 
+                         out NSUXML: WideString; out schemaXML: WideString; 
+                         const proxy: WideString; const usuario: WideString; 
+                         const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.consChNFe(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                       msgRetWS, cStat, msgResultado, CNPJ, chaveNFe, verAplic, 
+                                       NSUXML, schemaXML, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.identificador400(cUF: Integer; cNF: Integer; const natOp: WideString; mod_: Integer; 
+                                serie: Integer; nNF: Integer; const dhEmi: WideString; 
+                                const dhSaiEnt: WideString; tpNF: Integer; idDest: Integer; 
+                                const cMunFG: WideString; const NFref_Opc: WideString; 
+                                tpImp: Integer; tpEmis: Integer; cDV: Integer; tpAmb: Integer; 
+                                finNFe: Integer; indFinal: Integer; indPres: Integer; 
+                                procEmi: Integer; const verProc: WideString; 
+                                const dhCont_Opc: WideString; const xJust_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.identificador400(cUF, cNF, natOp, mod_, serie, nNF, dhEmi, dhSaiEnt, 
+                                              tpNF, idDest, cMunFG, NFref_Opc, tpImp, tpEmis, cDV, 
+                                              tpAmb, finNFe, indFinal, indPres, procEmi, verProc, 
+                                              dhCont_Opc, xJust_Opc);
+end;
+
+function TUtil.produto400(const cProd: WideString; const cEAN: WideString; const xProd: WideString; 
+                          const NCM: WideString; const NVE_Opc: WideString; 
+                          const CEST_Opc: WideString; const indEscala_Opc: WideString; 
+                          const CNPJFab_Opc: WideString; const cBenef_Opc: WideString; 
+                          const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                          const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                          const cEANTrib: WideString; const uTrib: WideString; 
+                          const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                          vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                          const DI_Opc: WideString; const detExport_Opc: WideString; 
+                          const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                          const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                          const rastro_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.produto400(cProd, cEAN, xProd, NCM, NVE_Opc, CEST_Opc, indEscala_Opc, 
+                                        CNPJFab_Opc, cBenef_Opc, EXTIPI_Opc, CFOP, uCom, qCom, 
+                                        vUnCom, vProd, cEANTrib, uTrib, qTrib, vUnTrib, vFrete, 
+                                        vSeg, vDesc, vOutro, indTot, DI_Opc, detExport_Opc, 
+                                        DetEspecifico_Opc, xPed_Opc, nItemPed_Opc, nFCI_Opc, 
+                                        rastro_Opc);
+end;
+
+function TUtil.rastro(const nLote: WideString; qLote: Double; dFab: TDateTime; dVal: TDateTime; 
+                      const cAgreg_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.rastro(nLote, qLote, dFab, dVal, cAgreg_Opc);
+end;
+
+function TUtil.med400(const cProdANVISA: WideString; vPMC: Double): WideString;
+begin
+  Result := DefaultInterface.med400(cProdANVISA, vPMC);
+end;
+
+function TUtil.comb400(const cProdANP: WideString; const descANP: WideString; pGLP_Opc: Double; 
+                       pGNn_Opc: Double; pGNi_Opc: Double; vPart_Opc: Double; 
+                       const CODIF_Opc: WideString; qTemp_Opc: Double; const UFCons: WideString; 
+                       qBCProd_Opc: Double; vAliqProd_Opc: Double; vCIDE_Opc: Double; 
+                       const encerrante_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.comb400(cProdANP, descANP, pGLP_Opc, pGNn_Opc, pGNi_Opc, vPart_Opc, 
+                                     CODIF_Opc, qTemp_Opc, UFCons, qBCProd_Opc, vAliqProd_Opc, 
+                                     vCIDE_Opc, encerrante_Opc);
+end;
+
+function TUtil.icms400(const orig: WideString; const CST: WideString; modBC: Integer; 
+                       pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; modBCST: Integer; 
+                       pMVAST: Double; pRedBCST: Double; vBCST: Double; pICMSST: Double; 
+                       vICMSST: Double; vBCSTRet: Double; vICMSSRet: Double; vBCSTDest: Double; 
+                       vICMSSTDest: Double; motDesICMS: Integer; pBCOp: Double; 
+                       const UFST: WideString; pCredSN: Double; vCredICMSSN: Double; 
+                       vICMSDeson: Double; vICMSOp: Double; pDif: Double; vICMSDif: Double; 
+                       vBCFCP: Double; pFCP: Double; vFCP: Double; vBCFCPST: Double; 
+                       pFCPST: Double; vFCPST: Double; vBCFCPSTRet: Double; pFCPSTRet: Double; 
+                       vFCPSTRet: Double; pST: Double): WideString;
+begin
+  Result := DefaultInterface.icms400(orig, CST, modBC, pRedBC, vBC, pICMS, vICMS, modBCST, pMVAST, 
+                                     pRedBCST, vBCST, pICMSST, vICMSST, vBCSTRet, vICMSSRet, 
+                                     vBCSTDest, vICMSSTDest, motDesICMS, pBCOp, UFST, pCredSN, 
+                                     vCredICMSSN, vICMSDeson, vICMSOp, pDif, vICMSDif, vBCFCP, 
+                                     pFCP, vFCP, vBCFCPST, pFCPST, vFCPST, vBCFCPSTRet, pFCPSTRet, 
+                                     vFCPSTRet, pST);
+end;
+
+function TUtil.ICMSUFDest400(vBCUFDest: Double; vBCFCPUFDest_Opc: Double; pFCPUFDest_Opc: Double; 
+                             pICMSUFDest: Double; pICMSInter: Double; pICMSInterPart: Double; 
+                             vFCPUFDest_Opc: Double; vICMSUFDest: Double; vICMSUFRemet: Double): WideString;
+begin
+  Result := DefaultInterface.ICMSUFDest400(vBCUFDest, vBCFCPUFDest_Opc, pFCPUFDest_Opc, 
+                                           pICMSUFDest, pICMSInter, pICMSInterPart, vFCPUFDest_Opc, 
+                                           vICMSUFDest, vICMSUFRemet);
+end;
+
+function TUtil.totalICMS400(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; vProd: Double; 
+                            vFrete: Double; vSeg: Double; vDesc: Double; vII: Double; vIPI: Double; 
+                            vPIS: Double; vCOFINS: Double; vOutro: Double; vNF: Double; 
+                            vTotTrib: Double; vICMSDeson: Double; vICMSUFDest_Opc: Double; 
+                            vICMSUFRemet_Opc: Double; vFCPUFDest_Opc: Double; vFCP: Double; 
+                            vFCPST: Double; vFCPSTRet: Double; vIPIDevol: Double): WideString;
+begin
+  Result := DefaultInterface.totalICMS400(vBC, vICMS, vBCST, vST, vProd, vFrete, vSeg, vDesc, vII, 
+                                          vIPI, vPIS, vCOFINS, vOutro, vNF, vTotTrib, vICMSDeson, 
+                                          vICMSUFDest_Opc, vICMSUFRemet_Opc, vFCPUFDest_Opc, vFCP, 
+                                          vFCPST, vFCPSTRet, vIPIDevol);
+end;
+
+function TUtil.AssinarNFCe400(const NFe: WideString; const nomeCertificado: WideString; 
+                              const idToken: WideString; const Token: WideString; 
+                              const versaoQRCode: WideString; const URLConsulta: WideString; 
+                              const urlChave: WideString; const indSinc: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              out lote: WideString; out urlNFCe: WideString): WideString;
+begin
+  Result := DefaultInterface.AssinarNFCe400(NFe, nomeCertificado, idToken, Token, versaoQRCode, 
+                                            URLConsulta, urlChave, indSinc, cStat, msgResultado, 
+                                            lote, urlNFCe);
+end;
+
+function TUtil.pagamento400(const detPag: WideString; vTroco_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.pagamento400(detPag, vTroco_Opc);
+end;
+
+function TUtil.detPag(const indPag_Opc: WideString; const tPag: WideString; vPag: Double; 
+                      const tpIntegra_Opc: WideString; const CNPJ_Opc: WideString; 
+                      const tBand_Opc: WideString; const cAut_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.detPag(indPag_Opc, tPag, vPag, tpIntegra_Opc, CNPJ_Opc, tBand_Opc, 
+                                    cAut_Opc);
+end;
+
+function TUtil.IPI400(const CNPJProd: WideString; const cSelo: WideString; qSelo: Double; 
+                      const cEnq: WideString; const CST: WideString; vBC: Double; pIPI: Double; 
+                      vIPI: Double; qUnid: Double; vUnid: Double): WideString;
+begin
+  Result := DefaultInterface.IPI400(CNPJProd, cSelo, qSelo, cEnq, CST, vBC, pIPI, vIPI, qUnid, vUnid);
+end;
+
+function TUtil.produto400VFP(const cProd: WideString; const cEAN: WideString; 
+                             const xProd: WideString; const NCM: WideString; 
+                             const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                             const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                             const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                             const cEANTrib: WideString; const uTrib: WideString; 
+                             const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                             vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                             const DI_Opc: WideString; const detExport_Opc: WideString; 
+                             const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                             const nItemPed_Opc: WideString; const camposV400: WideString): WideString;
+begin
+  Result := DefaultInterface.produto400VFP(cProd, cEAN, xProd, NCM, NVE_Opc, CEST_Opc, EXTIPI_Opc, 
+                                           CFOP, uCom, qCom, vUnCom, vProd, cEANTrib, uTrib, qTrib, 
+                                           vUnTrib, vFrete, vSeg, vDesc, vOutro, indTot, DI_Opc, 
+                                           detExport_Opc, DetEspecifico_Opc, xPed_Opc, 
+                                           nItemPed_Opc, camposV400);
+end;
+
+function TUtil.icms400VFP(const orig: WideString; const CST: WideString; modBC: Integer; 
+                          pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; 
+                          modBCST: Integer; pMVAST: Double; pRedBCST: Double; vBCST: Double; 
+                          pICMSST: Double; vICMSST: Double; vBCSTRet: Double; vICMSSTRet: Double; 
+                          vBCICMSSTDest: Double; vICMSSTDest: Double; motDesICMS: Integer; 
+                          pBCOp: Double; const UFST: WideString; pCredSN: Double; 
+                          vCredICMSSN: Double; vICMSDeson: Double; vICMSOp: Double; pDif: Double; 
+                          vICMSDif: Double; const camposV400: WideString): WideString;
+begin
+  Result := DefaultInterface.icms400VFP(orig, CST, modBC, pRedBC, vBC, pICMS, vICMS, modBCST, 
+                                        pMVAST, pRedBCST, vBCST, pICMSST, vICMSST, vBCSTRet, 
+                                        vICMSSTRet, vBCICMSSTDest, vICMSSTDest, motDesICMS, pBCOp, 
+                                        UFST, pCredSN, vCredICMSSN, vICMSDeson, vICMSOp, pDif, 
+                                        vICMSDif, camposV400);
+end;
+
+function TUtil.calcICMSUFDest400(formaCalculo: Integer; valorBase: Double; aliqDestino: Double; 
+                                 aliqInterestadual: Double; valorBaseFCP: Double; aliqFCP: Double; 
+                                 anoOperacao: Integer; out vBCUFDest: Double; 
+                                 out pFCPUFDest: Double; out pICMSUFDest: Double; 
+                                 out pICMSInter: Double; out pICMSInterPart: Double; 
+                                 out vFCPUFDest: Double; out vICMSUFDest: Double; 
+                                 out vICMSUFRemet: Double; out vBCOpeInter: Double; 
+                                 out vICMSOpeInter: Double; out cResultado: Integer; 
+                                 out msgResultado: WideString; out vBCFCPUFDest: Double): WideString;
+begin
+  Result := DefaultInterface.calcICMSUFDest400(formaCalculo, valorBase, aliqDestino, 
+                                               aliqInterestadual, valorBaseFCP, aliqFCP, 
+                                               anoOperacao, vBCUFDest, pFCPUFDest, pICMSUFDest, 
+                                               pICMSInter, pICMSInterPart, vFCPUFDest, vICMSUFDest, 
+                                               vICMSUFRemet, vBCOpeInter, vICMSOpeInter, 
+                                               cResultado, msgResultado, vBCFCPUFDest);
+end;
+
+function TUtil.envRegSaida(const siglaWS: WideString; tipoAmbiente: Integer; 
+                           const nomeCertificado: WideString; const Versao: WideString; 
+                           out msgDados: WideString; out msgRetWS: WideString; 
+                           out msgResultado: WideString; const chaveNFe: WideString; 
+                           const nSeqRegSaida: WideString; const dtHrRegSaida: WideString; 
+                           const placaVeiculo_Opc: WideString; const UFVeiculo_Opc: WideString; 
+                           const placaCarreta_Opc: WideString; const UFCarreta_Opc: WideString; 
+                           const placaCarreta2_Opc: WideString; const UFCarreta2_Opc: WideString; 
+                           const qtdVias_Opc: WideString; const formSeg_Opc: WideString; 
+                           out dhRecbto: WideString; out nProt: WideString; 
+                           const proxy: WideString; const usuario: WideString; 
+                           const senha: WideString; const licenca: WideString): Integer;
+begin
+  Result := DefaultInterface.envRegSaida(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                         msgRetWS, msgResultado, chaveNFe, nSeqRegSaida, 
+                                         dtHrRegSaida, placaVeiculo_Opc, UFVeiculo_Opc, 
+                                         placaCarreta_Opc, UFCarreta_Opc, placaCarreta2_Opc, 
+                                         UFCarreta2_Opc, qtdVias_Opc, formSeg_Opc, dhRecbto, nProt, 
+                                         proxy, usuario, senha, licenca);
+end;
+
+function TUtil.cancRegSaida(const siglaWS: WideString; tipoAmbiente: Integer; 
+                            const nomeCertificado: WideString; const Versao: WideString; 
+                            out msgDados: WideString; out msgRetWS: WideString; 
+                            out msgResultado: WideString; const chaveNFe: WideString; 
+                            const nProt: WideString; const xJust: WideString; 
+                            out dhRecbto: WideString; out nProtocolo: WideString; 
+                            const proxy: WideString; const usuario: WideString; 
+                            const senha: WideString; const licenca: WideString): Integer;
+begin
+  Result := DefaultInterface.cancRegSaida(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                          msgRetWS, msgResultado, chaveNFe, nProt, xJust, dhRecbto, 
+                                          nProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.icmsEfet(const orig: WideString; const CST: WideString; vBCSTRet_Opc: Double; 
+                        pST_Opc: Double; vICMSSTRet_Opc: Double; vBCFCPSTRet_Opc: Double; 
+                        pFCPSTRet_Opc: Double; vFCPSTRet_Opc: Double; pRedBCEfet_Opc: Double; 
+                        vBCEfet_Opc: Double; pICMSEfet_Opc: Double; vICMSEfet_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.icmsEfet(orig, CST, vBCSTRet_Opc, pST_Opc, vICMSSTRet_Opc, 
+                                      vBCFCPSTRet_Opc, pFCPSTRet_Opc, vFCPSTRet_Opc, 
+                                      pRedBCEfet_Opc, vBCEfet_Opc, pICMSEfet_Opc, vICMSEfet_Opc);
+end;
+
+function TUtil.EnviaPrestDesacordo(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   out msgDados: WideString; out msgRetWS: WideString; 
+                                   out cStat: Integer; out msgResultado: WideString; 
+                                   const chaveCTe: WideString; const CNPJTomador: WideString; 
+                                   const xObs: WideString; const dhEvento: WideString; 
+                                   out nProtocolo: WideString; out dProtocolo: WideString; 
+                                   const proxy: WideString; const usuario: WideString; 
+                                   const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaPrestDesacordo(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                 msgDados, msgRetWS, cStat, msgResultado, chaveCTe, 
+                                                 CNPJTomador, xObs, dhEvento, nProtocolo, 
+                                                 dProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.CancelaNFSubst(const siglaWS: WideString; tipoAmbiente: Integer; 
+                              const nomeCertificado: WideString; const Versao: WideString; 
+                              out msgDados: WideString; out msgRetWS: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              const chaveNFe: WideString; const nProtocolo: WideString; 
+                              const justificativa: WideString; const dhEvento: WideString; 
+                              const verAplic: WideString; const chaveNFeSubst: WideString; 
+                              out nProtocoloCanc: WideString; out dProtocoloCanc: WideString; 
+                              const proxy: WideString; const usuario: WideString; 
+                              const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.CancelaNFSubst(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                            msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                            nProtocolo, justificativa, dhEvento, verAplic, 
+                                            chaveNFeSubst, nProtocoloCanc, dProtocoloCanc, proxy, 
+                                            usuario, senha, licenca);
+end;
+
+function TUtil.infRespTec(const CNPJ: WideString; const xContato: WideString; 
+                          const eMail: WideString; const fone: WideString; 
+                          const idCSRT: WideString; const CSRT_Opc: WideString; 
+                          const chaveNFe_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.infRespTec(CNPJ, xContato, eMail, fone, idCSRT, CSRT_Opc, chaveNFe_Opc);
+end;
+
+function TUtil.localEntregaNT201805(const CNPJ: WideString; const CPF: WideString; 
+                                    const xNome_Opc: WideString; const xLgr: WideString; 
+                                    const nro: WideString; const xCpl_Opc: WideString; 
+                                    const xBairro: WideString; const cMun: WideString; 
+                                    const xMun: WideString; const UF: WideString; 
+                                    const CEP_Opc: WideString; const cPais_Opc: WideString; 
+                                    const xPais_Opc: WideString; const fone_Opc: WideString; 
+                                    const eMail_Opc: WideString; const IE_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.localEntregaNT201805(CNPJ, CPF, xNome_Opc, xLgr, nro, xCpl_Opc, 
+                                                  xBairro, cMun, xMun, UF, CEP_Opc, cPais_Opc, 
+                                                  xPais_Opc, fone_Opc, eMail_Opc, IE_Opc);
+end;
+
+function TUtil.localRetiradaNT201805(const CNPJ: WideString; const CPF: WideString; 
+                                     const xNome_Opc: WideString; const xLgr: WideString; 
+                                     const nro: WideString; const xCpl_Opc: WideString; 
+                                     const xBairro: WideString; const cMun: WideString; 
+                                     const xMun: WideString; const UF: WideString; 
+                                     const CEP_Opc: WideString; const cPais_Opc: WideString; 
+                                     const xPais_Opc: WideString; const fone_Opc: WideString; 
+                                     const eMail_Opc: WideString; const IE_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.localRetiradaNT201805(CNPJ, CPF, xNome_Opc, xLgr, nro, xCpl_Opc, 
+                                                   xBairro, cMun, xMun, UF, CEP_Opc, cPais_Opc, 
+                                                   xPais_Opc, fone_Opc, eMail_Opc, IE_Opc);
+end;
+
+function TUtil.medNT201805(const cProdANVISA: WideString; const xMotivoIsencao_Opc: WideString; 
+                           vPMC: Double): WideString;
+begin
+  Result := DefaultInterface.medNT201805(cProdANVISA, xMotivoIsencao_Opc, vPMC);
+end;
+
+function TUtil.icmsEfetNT201805(const orig: WideString; const CST: WideString; vBCSTRet: Double; 
+                                pST: Double; vICMSSubstituto: Double; vICMSSTRet: Double; 
+                                vBCFCPSTRet: Double; pFCPSTRet: Double; vFCPSTRet: Double; 
+                                pRedBCEfet: Double; vBCEfet: Double; pICMSEfet: Double; 
+                                vICMSEfet: Double; vBCSTDest: Double; vICMSSTDest: Double): WideString;
+begin
+  Result := DefaultInterface.icmsEfetNT201805(orig, CST, vBCSTRet, pST, vICMSSubstituto, 
+                                              vICMSSTRet, vBCFCPSTRet, pFCPSTRet, vFCPSTRet, 
+                                              pRedBCEfet, vBCEfet, pICMSEfet, vICMSEfet, vBCSTDest, 
+                                              vICMSSTDest);
+end;
+
+function TUtil.NFe201805(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                         const emit: WideString; const avulsa_Opc: WideString; 
+                         const dest_Opc: WideString; const retirada_Opc: WideString; 
+                         const entrega_Opc: WideString; const detalhes: WideString; 
+                         const total: WideString; const transp: WideString; 
+                         const cobr_Opc: WideString; const pag_Opc: WideString; 
+                         const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                         const compra_Opc: WideString; const cana_Opc: WideString; 
+                         const autXML_Opc: WideString; const infRespTec_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.NFe201805(Versao, Id, ide, emit, avulsa_Opc, dest_Opc, retirada_Opc, 
+                                       entrega_Opc, detalhes, total, transp, cobr_Opc, pag_Opc, 
+                                       infAdic_Opc, exporta_Opc, compra_Opc, cana_Opc, autXML_Opc, 
+                                       infRespTec_Opc);
+end;
+
+function TUtil.identificador202006(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                   mod_: Integer; serie: Integer; nNF: Integer; 
+                                   const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                   tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                   const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                   cDV: Integer; tpAmb: Integer; finNFe: Integer; 
+                                   indFinal: Integer; indPres: Integer; procEmi: Integer; 
+                                   const verProc: WideString; const dhCont_Opc: WideString; 
+                                   const xJust_Opc: WideString; indIntermed_Opc: Integer): WideString;
+begin
+  Result := DefaultInterface.identificador202006(cUF, cNF, natOp, mod_, serie, nNF, dhEmi, 
+                                                 dhSaiEnt, tpNF, idDest, cMunFG, NFref_Opc, tpImp, 
+                                                 tpEmis, cDV, tpAmb, finNFe, indFinal, indPres, 
+                                                 procEmi, verProc, dhCont_Opc, xJust_Opc, 
+                                                 indIntermed_Opc);
+end;
+
+function TUtil.infIntermed(const CNPJ: WideString; const idCadIntTran: WideString): WideString;
+begin
+  Result := DefaultInterface.infIntermed(CNPJ, idCadIntTran);
+end;
+
+function TUtil.NFe202006(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                         const emit: WideString; const avulsa_Opc: WideString; 
+                         const dest_Opc: WideString; const retirada_Opc: WideString; 
+                         const entrega_Opc: WideString; const detalhes: WideString; 
+                         const total: WideString; const transp: WideString; 
+                         const cobr_Opc: WideString; const pag_Opc: WideString; 
+                         const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                         const compra_Opc: WideString; const cana_Opc: WideString; 
+                         const autXML_Opc: WideString; const infRespTec_Opc: WideString; 
+                         const infIntermed_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.NFe202006(Versao, Id, ide, emit, avulsa_Opc, dest_Opc, retirada_Opc, 
+                                       entrega_Opc, detalhes, total, transp, cobr_Opc, pag_Opc, 
+                                       infAdic_Opc, exporta_Opc, compra_Opc, cana_Opc, autXML_Opc, 
+                                       infRespTec_Opc, infIntermed_Opc);
+end;
+
+function TUtil.EnviaAtorInter(const siglaWS: WideString; tipoAmbiente: Integer; 
+                              const nomeCertificado: WideString; const Versao: WideString; 
+                              out msgDados: WideString; out msgRetWS: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              const chaveNFe: WideString; const CNPJAutor: WideString; 
+                              const dhEvento: WideString; const cOrgaoAutor: WideString; 
+                              tpAutor: Integer; const verAplic: WideString; 
+                              const CNPJCPFAutorizado: WideString; tpAutorizacao: Integer; 
+                              nroSeqEvento: Integer; out nroProtocolo: WideString; 
+                              out dhProtocolo: WideString; const proxy: WideString; 
+                              const usuario: WideString; const senha: WideString; 
+                              const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaAtorInter(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                            msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                            CNPJAutor, dhEvento, cOrgaoAutor, tpAutor, verAplic, 
+                                            CNPJCPFAutorizado, tpAutorizacao, nroSeqEvento, 
+                                            nroProtocolo, dhProtocolo, proxy, usuario, senha, 
+                                            licenca);
+end;
+
+function TUtil.detPag202006(const indPag_Opc: WideString; const tPag: WideString; 
+                            const xPag_Opc: WideString; vPag: Double; 
+                            const tpIntegra_Opc: WideString; const CNPJ_Opc: WideString; 
+                            const tBand_Opc: WideString; const cAut_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.detPag202006(indPag_Opc, tPag, xPag_Opc, vPag, tpIntegra_Opc, 
+                                          CNPJ_Opc, tBand_Opc, cAut_Opc);
+end;
+
+function TUtil.EnviaCENFE(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; const chaveNFe: WideString; 
+                          const dhEvento: WideString; nroCENFe: Integer; 
+                          const verAplic: WideString; const dhEntrega: WideString; 
+                          const nDoc: WideString; const xNome: WideString; latGPS: Double; 
+                          longGPS: Double; const hashComprovante: WideString; 
+                          const dhHashComprovante: WideString; out nProtocolo: WideString; 
+                          out dProtocolo: WideString; const proxy: WideString; 
+                          const usuario: WideString; const senha: WideString; 
+                          const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaCENFE(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                        msgRetWS, cStat, msgResultado, chaveNFe, dhEvento, 
+                                        nroCENFe, verAplic, dhEntrega, nDoc, xNome, latGPS, 
+                                        longGPS, hashComprovante, dhHashComprovante, nProtocolo, 
+                                        dProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.calcSha1(const texto: WideString): WideString;
+begin
+  Result := DefaultInterface.calcSha1(texto);
+end;
+
+function TUtil.EnviaCancCENFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                              const nomeCertificado: WideString; const Versao: WideString; 
+                              out msgDados: WideString; out msgRetWS: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              const chaveNFe: WideString; const dhEvento: WideString; 
+                              nroCancCE: Integer; const verAplic: WideString; 
+                              const nProtEvento: WideString; out nProtocolo: WideString; 
+                              out dProtocolo: WideString; const proxy: WideString; 
+                              const usuario: WideString; const senha: WideString; 
+                              const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaCancCENFe(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                            msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                            dhEvento, nroCancCE, verAplic, nProtEvento, nProtocolo, 
+                                            dProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.icmsNT2020005(const orig: WideString; const CST: WideString; modBC: Integer; 
+                             pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; 
+                             modBCST: Integer; pMVAST: Double; pRedBCST: Double; vBCST: Double; 
+                             pICMSST: Double; vICMSST: Double; vBCSTRet: Double; vICMSSRet: Double; 
+                             vBCSTDest: Double; vICMSSTDest: Double; motDesICMS: Integer; 
+                             pBCOp: Double; const UFST: WideString; pCredSN: Double; 
+                             vCredICMSSN: Double; vICMSDeson: Double; vICMSOp: Double; 
+                             pDif: Double; vICMSDif: Double; vBCFCP: Double; pFCP: Double; 
+                             vFCP: Double; vBCFCPST: Double; pFCPST: Double; vFCPST: Double; 
+                             vBCFCPSTRet: Double; pFCPSTRet: Double; vFCPSTRet: Double; 
+                             pST: Double; pFCPDif: Double; vFCPDif: Double; vFCPEfet: Double; 
+                             vICMSSTDeson: Double; motDesICMSST: Integer): WideString;
+begin
+  Result := DefaultInterface.icmsNT2020005(orig, CST, modBC, pRedBC, vBC, pICMS, vICMS, modBCST, 
+                                           pMVAST, pRedBCST, vBCST, pICMSST, vICMSST, vBCSTRet, 
+                                           vICMSSRet, vBCSTDest, vICMSSTDest, motDesICMS, pBCOp, 
+                                           UFST, pCredSN, vCredICMSSN, vICMSDeson, vICMSOp, pDif, 
+                                           vICMSDif, vBCFCP, pFCP, vFCP, vBCFCPST, pFCPST, vFCPST, 
+                                           vBCFCPSTRet, pFCPSTRet, vFCPSTRet, pST, pFCPDif, 
+                                           vFCPDif, vFCPEfet, vICMSSTDeson, motDesICMSST);
+end;
+
+function TUtil.PISSTNT2020005(vBC: Double; pPIS: Double; vPIS: Double; qBCProd: Double; 
+                              vAliqProd: Double; indSomaPISST: Integer): WideString;
+begin
+  Result := DefaultInterface.PISSTNT2020005(vBC, pPIS, vPIS, qBCProd, vAliqProd, indSomaPISST);
+end;
+
+function TUtil.COFINSSTNT2020005(vBC: Double; pCOFINS: Double; vCOFINS: Double; qBCProd: Double; 
+                                 vAliqProd: Double; indSomaCOFINSST: Integer): WideString;
+begin
+  Result := DefaultInterface.COFINSSTNT2020005(vBC, pCOFINS, vCOFINS, qBCProd, vAliqProd, 
+                                               indSomaCOFINSST);
+end;
+
+function TUtil.detalheNT2021004(nItem: Integer; const produto: WideString; 
+                                const imposto: WideString; const infAdProd_Opc: WideString; 
+                                pDevol_Opc: Double; vIPIDevol_Opc: Double; 
+                                const obsContItem_Opc: WideString; 
+                                const obsFiscoItem_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.detalheNT2021004(nItem, produto, imposto, infAdProd_Opc, pDevol_Opc, 
+                                              vIPIDevol_Opc, obsContItem_Opc, obsFiscoItem_Opc);
+end;
+
+function TUtil.procRefNT2021004(const nProc: WideString; indProc: Integer; 
+                                const tpAto_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.procRefNT2021004(nProc, indProc, tpAto_Opc);
+end;
+
+function TUtil.ConsGTIN(const nomeCertificado: WideString; const Versao: WideString; 
+                        out msgDados: WideString; out msgRetWS: WideString; 
+                        out msgResultado: WideString; const GTIN: WideString; 
+                        out dhResp: WideString; out tpGTIN: WideString; out xProd: WideString; 
+                        out NCM: WideString; out CEST1: WideString; out CEST2: WideString; 
+                        out CEST3: WideString; const proxy: WideString; const usuario: WideString; 
+                        const senha: WideString): Integer;
+begin
+  Result := DefaultInterface.ConsGTIN(nomeCertificado, Versao, msgDados, msgRetWS, msgResultado, 
+                                      GTIN, dhResp, tpGTIN, xProd, NCM, CEST1, CEST2, CEST3, proxy, 
+                                      usuario, senha);
+end;
+
+function TUtil.NFeSigRef(const NFe: WideString): WideString;
+begin
+  Result := DefaultInterface.NFeSigRef(NFe);
+end;
+
+function TUtil.combNT2023001(const cProdANP: WideString; const descANP: WideString; 
+                             pGLP_Opc: Double; pGNn_Opc: Double; pGNi_Opc: Double; 
+                             vPart_Opc: Double; const CODIF_Opc: WideString; qTemp_Opc: Double; 
+                             const UFCons: WideString; qBCProd_Opc: Double; vAliqProd_Opc: Double; 
+                             vCIDE_Opc: Double; const encerrante_Opc: WideString; pBio_Opc: Double; 
+                             const origComb_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.combNT2023001(cProdANP, descANP, pGLP_Opc, pGNn_Opc, pGNi_Opc, 
+                                           vPart_Opc, CODIF_Opc, qTemp_Opc, UFCons, qBCProd_Opc, 
+                                           vAliqProd_Opc, vCIDE_Opc, encerrante_Opc, pBio_Opc, 
+                                           origComb_Opc);
+end;
+
+function TUtil.origComb(indImport: Integer; cUFOrig: Integer; pOrig: Double): WideString;
+begin
+  Result := DefaultInterface.origComb(indImport, cUFOrig, pOrig);
+end;
+
+function TUtil.icms02(const orig: WideString; qBCMono_Opc: Double; adRemICMS: Double; 
+                      vICMSMono: Double): WideString;
+begin
+  Result := DefaultInterface.icms02(orig, qBCMono_Opc, adRemICMS, vICMSMono);
+end;
+
+function TUtil.icms15(const orig: WideString; qBCMono_Opc: Double; adRemICMS: Double; 
+                      vICMSMono: Double; qBCMonoReten_Opc: Double; adRemICMSReten: Double; 
+                      vICMSMonoReten: Double; pRedAdRem_Opc: Double; motRedAdRem_Opc: Integer): WideString;
+begin
+  Result := DefaultInterface.icms15(orig, qBCMono_Opc, adRemICMS, vICMSMono, qBCMonoReten_Opc, 
+                                    adRemICMSReten, vICMSMonoReten, pRedAdRem_Opc, motRedAdRem_Opc);
+end;
+
+function TUtil.icms53(const orig: WideString; qBCMono_Opc: Double; adRemICMS_Opc: Double; 
+                      vICMSMonoOp_Opc: Double; pDif_Opc: Double; vICMSMonoDif_Opc: Double; 
+                      vICMSMono_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.icms53(orig, qBCMono_Opc, adRemICMS_Opc, vICMSMonoOp_Opc, pDif_Opc, 
+                                    vICMSMonoDif_Opc, vICMSMono_Opc);
+end;
+
+function TUtil.icms61(const orig: WideString; qBCMonoRet_Opc: Double; adRemICMSRet: Double; 
+                      vICMSMonoRet: Double): WideString;
+begin
+  Result := DefaultInterface.icms61(orig, qBCMonoRet_Opc, adRemICMSRet, vICMSMonoRet);
+end;
+
+function TUtil.totalICMSNT2023001(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; 
+                                  vProd: Double; vFrete: Double; vSeg: Double; vDesc: Double; 
+                                  vII: Double; vIPI: Double; vPIS: Double; vCOFINS: Double; 
+                                  vOutro: Double; vNF: Double; vTotTrib: Double; 
+                                  vICMSDeson: Double; vICMSUFDest_Opc: Double; 
+                                  vICMSUFRemet_Opc: Double; vFCPUFDest_Opc: Double; vFCP: Double; 
+                                  vFCPST: Double; vFCPSTRet: Double; vIPIDevol: Double; 
+                                  qBCMono_Opc: Double; vICMSMono_Opc: Double; 
+                                  qBCMonoReten_Opc: Double; vICMSMonoReten_Opc: Double; 
+                                  qBCMonoRet_Opc: Double; vICMSMonoRet_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.totalICMSNT2023001(vBC, vICMS, vBCST, vST, vProd, vFrete, vSeg, vDesc, 
+                                                vII, vIPI, vPIS, vCOFINS, vOutro, vNF, vTotTrib, 
+                                                vICMSDeson, vICMSUFDest_Opc, vICMSUFRemet_Opc, 
+                                                vFCPUFDest_Opc, vFCP, vFCPST, vFCPSTRet, vIPIDevol, 
+                                                qBCMono_Opc, vICMSMono_Opc, qBCMonoReten_Opc, 
+                                                vICMSMonoReten_Opc, qBCMonoRet_Opc, vICMSMonoRet_Opc);
+end;
+
+function TUtil.totalICMSNT2023001VFP(vBC: Double; vICMS: Double; vBCST: Double; vST: Double; 
+                                     vProd: Double; vFrete: Double; vSeg: Double; vDesc: Double; 
+                                     vII: Double; vIPI: Double; vPIS: Double; vCOFINS: Double; 
+                                     vOutro: Double; vNF: Double; vTotTrib: Double; 
+                                     vICMSDeson: Double; vICMSUFDest_Opc: Double; 
+                                     vICMSUFRemet_Opc: Double; vFCPUFDest_Opc: Double; 
+                                     vFCP: Double; vFCPST: Double; vFCPSTRet: Double; 
+                                     vIPIDevol: Double; const camposNT2023001: WideString): WideString;
+begin
+  Result := DefaultInterface.totalICMSNT2023001VFP(vBC, vICMS, vBCST, vST, vProd, vFrete, vSeg, 
+                                                   vDesc, vII, vIPI, vPIS, vCOFINS, vOutro, vNF, 
+                                                   vTotTrib, vICMSDeson, vICMSUFDest_Opc, 
+                                                   vICMSUFRemet_Opc, vFCPUFDest_Opc, vFCP, vFCPST, 
+                                                   vFCPSTRet, vIPIDevol, camposNT2023001);
+end;
+
+function TUtil.detPag2023004(const indPag_Opc: WideString; const tPag: WideString; 
+                             const xPag_Opc: WideString; vPag: Double; 
+                             const tpIntegra_Opc: WideString; const CNPJ_Opc: WideString; 
+                             const tBand_Opc: WideString; const cAut_Opc: WideString; 
+                             const dPag_Opc: WideString; const CNPJPag_Opc: WideString; 
+                             const UFPag_Opc: WideString; const CNPJReceb_Opc: WideString; 
+                             const idTermPag_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.detPag2023004(indPag_Opc, tPag, xPag_Opc, vPag, tpIntegra_Opc, 
+                                           CNPJ_Opc, tBand_Opc, cAut_Opc, dPag_Opc, CNPJPag_Opc, 
+                                           UFPag_Opc, CNPJReceb_Opc, idTermPag_Opc);
+end;
+
+function TUtil.icmsNT2023004(const orig: WideString; const CST: WideString; modBC: Integer; 
+                             pRedBC: Double; vBC: Double; pICMS: Double; vICMS: Double; 
+                             modBCST: Integer; pMVAST: Double; pRedBCST: Double; vBCST: Double; 
+                             pICMSST: Double; vICMSST: Double; vBCSTRet: Double; vICMSSRet: Double; 
+                             vBCSTDest: Double; vICMSSTDest: Double; motDesICMS: Integer; 
+                             pBCOp: Double; const UFST: WideString; pCredSN: Double; 
+                             vCredICMSSN: Double; vICMSDeson: Double; vICMSOp: Double; 
+                             pDif: Double; vICMSDif: Double; vBCFCP: Double; pFCP: Double; 
+                             vFCP: Double; vBCFCPST: Double; pFCPST: Double; vFCPST: Double; 
+                             vBCFCPSTRet: Double; pFCPSTRet: Double; vFCPSTRet: Double; 
+                             pST: Double; pFCPDif: Double; vFCPDif: Double; vFCPEfet: Double; 
+                             vICMSSTDeson: Double; motDesICMSST: Integer; indDeduzDeson: Integer; 
+                             const cBenefRBC: WideString): WideString;
+begin
+  Result := DefaultInterface.icmsNT2023004(orig, CST, modBC, pRedBC, vBC, pICMS, vICMS, modBCST, 
+                                           pMVAST, pRedBCST, vBCST, pICMSST, vICMSST, vBCSTRet, 
+                                           vICMSSRet, vBCSTDest, vICMSSTDest, motDesICMS, pBCOp, 
+                                           UFST, pCredSN, vCredICMSSN, vICMSDeson, vICMSOp, pDif, 
+                                           vICMSDif, vBCFCP, pFCP, vFCP, vBCFCPST, pFCPST, vFCPST, 
+                                           vBCFCPSTRet, pFCPSTRet, vFCPSTRet, pST, pFCPDif, 
+                                           vFCPDif, vFCPEfet, vICMSSTDeson, motDesICMSST, 
+                                           indDeduzDeson, cBenefRBC);
+end;
+
+function TUtil.CredPresumido(const cCredPresumido: WideString; pCredPresumido: Double; 
+                             vCredPresumido: Double): WideString;
+begin
+  Result := DefaultInterface.CredPresumido(cCredPresumido, pCredPresumido, vCredPresumido);
+end;
+
+function TUtil.produtoNT2019001(const cProd: WideString; const cEAN: WideString; 
+                                const xProd: WideString; const NCM: WideString; 
+                                const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                                const indEscala_Opc: WideString; const CNPJFab_Opc: WideString; 
+                                const cBenef_Opc: WideString; const EXTIPI_Opc: WideString; 
+                                CFOP: Integer; const uCom: WideString; const qCom: WideString; 
+                                const vUnCom: WideString; vProd: Double; 
+                                const cEANTrib: WideString; const uTrib: WideString; 
+                                const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                                vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                                const DI_Opc: WideString; const detExport_Opc: WideString; 
+                                const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                                const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                                const rastro_Opc: WideString; const credPresumido_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.produtoNT2019001(cProd, cEAN, xProd, NCM, NVE_Opc, CEST_Opc, 
+                                              indEscala_Opc, CNPJFab_Opc, cBenef_Opc, EXTIPI_Opc, 
+                                              CFOP, uCom, qCom, vUnCom, vProd, cEANTrib, uTrib, 
+                                              qTrib, vUnTrib, vFrete, vSeg, vDesc, vOutro, indTot, 
+                                              DI_Opc, detExport_Opc, DetEspecifico_Opc, xPed_Opc, 
+                                              nItemPed_Opc, nFCI_Opc, rastro_Opc, credPresumido_Opc);
+end;
+
+function TUtil.EnviaIENFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; const CNPJAutor: WideString; 
+                          const chaveNFe: WideString; const dhEvento: WideString; 
+                          nSeqIENFe: Integer; const verAplic: WideString; 
+                          const dhTentativaEntrega: WideString; nTentativa: Integer; 
+                          tpMotivo: Integer; const xJustMotivo: WideString; latGPS: Double; 
+                          longGPS: Double; const hashTentativaEntrega: WideString; 
+                          const dhHashTentativaEntrega: WideString; out nProtocolo: WideString; 
+                          out dProtocolo: WideString; const proxy: WideString; 
+                          const usuario: WideString; const senha: WideString; 
+                          const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaIENFe(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                        msgRetWS, cStat, msgResultado, CNPJAutor, chaveNFe, 
+                                        dhEvento, nSeqIENFe, verAplic, dhTentativaEntrega, 
+                                        nTentativa, tpMotivo, xJustMotivo, latGPS, longGPS, 
+                                        hashTentativaEntrega, dhHashTentativaEntrega, nProtocolo, 
+                                        dProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.EnviaCancIENFe(const siglaWS: WideString; tipoAmbiente: Integer; 
+                              const nomeCertificado: WideString; const Versao: WideString; 
+                              out msgDados: WideString; out msgRetWS: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              const CNPJAutor: WideString; const chaveNFe: WideString; 
+                              const dhEvento: WideString; nSeqCancIENFe: Integer; 
+                              const verAplic: WideString; const nProtEvento: WideString; 
+                              out nProtocolo: WideString; out dProtocolo: WideString; 
+                              const proxy: WideString; const usuario: WideString; 
+                              const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaCancIENFe(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                            msgDados, msgRetWS, cStat, msgResultado, CNPJAutor, 
+                                            chaveNFe, dhEvento, nSeqCancIENFe, verAplic, 
+                                            nProtEvento, nProtocolo, dProtocolo, proxy, usuario, 
+                                            senha, licenca);
+end;
+
+function TUtil.EnviaManDest2(const siglaWS: WideString; tipoAmbiente: Integer; 
+                             const nomeCertificado: WideString; const Versao: WideString; 
+                             out msgDados: WideString; out msgRetWS: WideString; 
+                             out cStat: Integer; out msgResultado: WideString; 
+                             const chaveNFe: WideString; const CNPJAutor: WideString; 
+                             const dhEvento: WideString; tpEvento: Integer; nSeqEvento: Integer; 
+                             const xJust: WideString; out nroProtocolo: WideString; 
+                             out dhProtocolo: WideString; const proxy: WideString; 
+                             const usuario: WideString; const senha: WideString; 
+                             const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaManDest2(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                           msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                           CNPJAutor, dhEvento, tpEvento, nSeqEvento, xJust, 
+                                           nroProtocolo, dhProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.EnviaECONF(const siglaWS: WideString; tipoAmbiente: Integer; 
+                          const nomeCertificado: WideString; const Versao: WideString; 
+                          out msgDados: WideString; out msgRetWS: WideString; out cStat: Integer; 
+                          out msgResultado: WideString; const chaveNFe: WideString; 
+                          const detPag: WideString; const dhEvento: WideString; 
+                          nSeqEvento: Integer; const verAplic: WideString; 
+                          out nProtocolo: WideString; out dProtocolo: WideString; 
+                          const proxy: WideString; const usuario: WideString; 
+                          const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaECONF(siglaWS, tipoAmbiente, nomeCertificado, Versao, msgDados, 
+                                        msgRetWS, cStat, msgResultado, chaveNFe, detPag, dhEvento, 
+                                        nSeqEvento, verAplic, nProtocolo, dProtocolo, proxy, 
+                                        usuario, senha, licenca);
+end;
+
+function TUtil.EnviaCancECONF(const siglaWS: WideString; tipoAmbiente: Integer; 
+                              const nomeCertificado: WideString; const Versao: WideString; 
+                              out msgDados: WideString; out msgRetWS: WideString; 
+                              out cStat: Integer; out msgResultado: WideString; 
+                              const chaveNFe: WideString; const nProtEvento: WideString; 
+                              const dhEvento: WideString; nSeqEvento: Integer; 
+                              const verAplic: WideString; out nProtocolo: WideString; 
+                              out dProtocolo: WideString; const proxy: WideString; 
+                              const usuario: WideString; const senha: WideString; 
+                              const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.EnviaCancECONF(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                            msgDados, msgRetWS, cStat, msgResultado, chaveNFe, 
+                                            nProtEvento, dhEvento, nSeqEvento, verAplic, 
+                                            nProtocolo, dProtocolo, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.detPagECONF(const indPag_Opc: WideString; const tPag: WideString; 
+                           const xPag_Opc: WideString; vPag: Double; const dPag: WideString; 
+                           const CNPJPag_Opc: WideString; const UFPag_Opc: WideString; 
+                           const CNPJIF_Opc: WideString; const tBand_Opc: WideString; 
+                           const cAut_Opc: WideString; const CNPJReceb_Opc: WideString; 
+                           const UFReceb_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.detPagECONF(indPag_Opc, tPag, xPag_Opc, vPag, dPag, CNPJPag_Opc, 
+                                         UFPag_Opc, CNPJIF_Opc, tBand_Opc, cAut_Opc, CNPJReceb_Opc, 
+                                         UFReceb_Opc);
+end;
+
+function TUtil.defensivo(const nReceituario: WideString; const CPFRespTec: WideString): WideString;
+begin
+  Result := DefaultInterface.defensivo(nReceituario, CPFRespTec);
+end;
+
+function TUtil.guiaTransito(tpGuia: Integer; const UFGuia_Opc: WideString; 
+                            const serieGuia_Opc: WideString; const nGuia: WideString): WideString;
+begin
+  Result := DefaultInterface.guiaTransito(tpGuia, UFGuia_Opc, serieGuia_Opc, nGuia);
+end;
+
+function TUtil.NFe2024003(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                          const emit: WideString; const avulsa_Opc: WideString; 
+                          const dest_Opc: WideString; const retirada_Opc: WideString; 
+                          const entrega_Opc: WideString; const detalhes: WideString; 
+                          const total: WideString; const transp: WideString; 
+                          const cobr_Opc: WideString; const pag_Opc: WideString; 
+                          const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                          const compra_Opc: WideString; const cana_Opc: WideString; 
+                          const autXML_Opc: WideString; const infRespTec_Opc: WideString; 
+                          const infIntermed_Opc: WideString; const agropecuario_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.NFe2024003(Versao, Id, ide, emit, avulsa_Opc, dest_Opc, retirada_Opc, 
+                                        entrega_Opc, detalhes, total, transp, cobr_Opc, pag_Opc, 
+                                        infAdic_Opc, exporta_Opc, compra_Opc, cana_Opc, autXML_Opc, 
+                                        infRespTec_Opc, infIntermed_Opc, agropecuario_Opc);
+end;
+
+function TUtil.identificadorRTC(cUF: Integer; cNF: Integer; const natOp: WideString; mod_: Integer; 
+                                serie: Integer; nNF: Integer; const dhEmi: WideString; 
+                                const dhSaiEnt: WideString; tpNF: Integer; idDest: Integer; 
+                                const cMunFG: WideString; const NFref_Opc: WideString; 
+                                tpImp: Integer; tpEmis: Integer; cDV: Integer; tpAmb: Integer; 
+                                finNFe: Integer; indFinal: Integer; indPres: Integer; 
+                                procEmi: Integer; const verProc: WideString; 
+                                const dhCont: WideString; const xJust: WideString; 
+                                indIntermed_Opc: Integer; const cMunFGIBS_Opc: WideString; 
+                                const tpNFDebito_Opc: WideString; 
+                                const tpNFCredito_Opc: WideString; 
+                                const gCompraGov_Opc: WideString; 
+                                const NFePagAntecipado_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.identificadorRTC(cUF, cNF, natOp, mod_, serie, nNF, dhEmi, dhSaiEnt, 
+                                              tpNF, idDest, cMunFG, NFref_Opc, tpImp, tpEmis, cDV, 
+                                              tpAmb, finNFe, indFinal, indPres, procEmi, verProc, 
+                                              dhCont, xJust, indIntermed_Opc, cMunFGIBS_Opc, 
+                                              tpNFDebito_Opc, tpNFCredito_Opc, gCompraGov_Opc, 
+                                              NFePagAntecipado_Opc);
+end;
+
+function TUtil.gCompraGov(tpEnteGov: Integer; pRedutor: Double; tpOperGov: Integer): WideString;
+begin
+  Result := DefaultInterface.gCompraGov(tpEnteGov, pRedutor, tpOperGov);
+end;
+
+function TUtil.IS_(const CSTIS: WideString; const cClassTribIS: WideString; vBCIS: Double; 
+                   PIS: Double; adRemIS_Opc: Double; const uTrib_Opc: WideString; 
+                   qTrib_Opc: Double; vIS: Double): WideString;
+begin
+  Result := DefaultInterface.IS_(CSTIS, cClassTribIS, vBCIS, PIS, adRemIS_Opc, uTrib_Opc, 
+                                 qTrib_Opc, vIS);
+end;
+
+function TUtil.IBSCBS(const CST: WideString; const cClassTrib: WideString; 
+                      const gTributo: WideString; const gCredPresIBSZFM_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.IBSCBS(CST, cClassTrib, gTributo, gCredPresIBSZFM_Opc);
+end;
+
+function TUtil.gIBSUF(pIBSUF: Double; pDif_Opc: Double; vDif_Opc: Double; vDevTrib_Opc: Double; 
+                      pRedAliq_Opc: Double; pAliqEfet_Opc: Double; vIBSUF: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSUF(pIBSUF, pDif_Opc, vDif_Opc, vDevTrib_Opc, pRedAliq_Opc, 
+                                    pAliqEfet_Opc, vIBSUF);
+end;
+
+function TUtil.gIBSMun(pIBSMun: Double; pDif_Opc: Double; vDif_Opc: Double; vDevTrib_Opc: Double; 
+                       pRedAliq_Opc: Double; pAliqEfet_Opc: Double; vIBSMun: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSMun(pIBSMun, pDif_Opc, vDif_Opc, vDevTrib_Opc, pRedAliq_Opc, 
+                                     pAliqEfet_Opc, vIBSMun);
+end;
+
+function TUtil.gCBS(pCBS: Double; pDif_Opc: Double; vDif_Opc: Double; vDevTrib_Opc: Double; 
+                    pRedAliq_Opc: Double; pAliqEfet_Opc: Double; vCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gCBS(pCBS, pDif_Opc, vDif_Opc, vDevTrib_Opc, pRedAliq_Opc, 
+                                  pAliqEfet_Opc, vCBS);
+end;
+
+function TUtil.gTribRegular(const CSTReg: WideString; const cClassTribReg: WideString; 
+                            pAliqEfetRegIBSUF: Double; vTribRegIBSUF: Double; 
+                            pAliqEfetRegIBSMun: Double; vTribRegIBSMun: Double; 
+                            pAliqEfetRegCBS: Double; vTribRegCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gTribRegular(CSTReg, cClassTribReg, pAliqEfetRegIBSUF, vTribRegIBSUF, 
+                                          pAliqEfetRegIBSMun, vTribRegIBSMun, pAliqEfetRegCBS, 
+                                          vTribRegCBS);
+end;
+
+function TUtil.gIBSCredPres(const cCredPres: WideString; pCredPres: Double; vCredPres_Alt: Double; 
+                            vCredPresCondSus_Alt: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSCredPres(cCredPres, pCredPres, vCredPres_Alt, vCredPresCondSus_Alt);
+end;
+
+function TUtil.gCBSCredPres(const cCredPres: WideString; pCredPres: Double; vCredPres_Alt: Double; 
+                            vCredPresCondSus_Alt: Double): WideString;
+begin
+  Result := DefaultInterface.gCBSCredPres(cCredPres, pCredPres, vCredPres_Alt, vCredPresCondSus_Alt);
+end;
+
+function TUtil.gIBSCBSMono(qBCMono: Double; adRemIBS: Double; adRemCBS: Double; vIBSMono: Double; 
+                           vCBSMono: Double; qBCMonoReten_Opc: Double; adRemIBSReten_Opc: Double; 
+                           vIBSMonoReten_Opc: Double; adRemCBSReten_Opc: Double; 
+                           vCBSMonoReten_Opc: Double; qBCMonoRet_Opc: Double; 
+                           adRemIBSRet_Opc: Double; vIBSMonoRet_Opc: Double; 
+                           adRemCBSRet_Opc: Double; vCBSMonoRet_Opc: Double; pDifIBS_Opc: Double; 
+                           vIBSMonoDif_Opc: Double; pDifCBS_Opc: Double; vCBSMonoDif_Opc: Double; 
+                           vTotIBSMonoItem: Double; vTotCBSMonoItem: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSCBSMono(qBCMono, adRemIBS, adRemCBS, vIBSMono, vCBSMono, 
+                                         qBCMonoReten_Opc, adRemIBSReten_Opc, vIBSMonoReten_Opc, 
+                                         adRemCBSReten_Opc, vCBSMonoReten_Opc, qBCMonoRet_Opc, 
+                                         adRemIBSRet_Opc, vIBSMonoRet_Opc, adRemCBSRet_Opc, 
+                                         vCBSMonoRet_Opc, pDifIBS_Opc, vIBSMonoDif_Opc, 
+                                         pDifCBS_Opc, vCBSMonoDif_Opc, vTotIBSMonoItem, 
+                                         vTotCBSMonoItem);
+end;
+
+function TUtil.DFeReferenciado(const chaveAcesso: WideString; nItem: Integer): WideString;
+begin
+  Result := DefaultInterface.DFeReferenciado(chaveAcesso, nItem);
+end;
+
+function TUtil.gIBSCBS(vBC: Double; const gIBSUF: WideString; const gIBSMun: WideString; 
+                       vIBS: Double; const gCBS: WideString; const gTribRegular_Opc: WideString; 
+                       const gIBSCredPres_Opc: WideString; const gCBSCredPres_Opc: WideString; 
+                       const gTribCompraGov_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.gIBSCBS(vBC, gIBSUF, gIBSMun, vIBS, gCBS, gTribRegular_Opc, 
+                                     gIBSCredPres_Opc, gCBSCredPres_Opc, gTribCompraGov_Opc);
+end;
+
+function TUtil.impostoRTC(vTotTrib: Double; const Grupo_Icms: WideString; 
+                          const Grupo_Ipi: WideString; const Grupo_Ii: WideString; 
+                          const Grupo_Pis: WideString; const Grupo_Pisst: WideString; 
+                          const Grupo_Cofins: WideString; const Grupo_Cofinsst: WideString; 
+                          const Grupo_Issqn: WideString; const Grupo_ICMSUFDest: WideString; 
+                          const Grupo_IS: WideString; const Grupo_IBSCBS: WideString): WideString;
+begin
+  Result := DefaultInterface.impostoRTC(vTotTrib, Grupo_Icms, Grupo_Ipi, Grupo_Ii, Grupo_Pis, 
+                                        Grupo_Pisst, Grupo_Cofins, Grupo_Cofinsst, Grupo_Issqn, 
+                                        Grupo_ICMSUFDest, Grupo_IS, Grupo_IBSCBS);
+end;
+
+function TUtil.gIBSTot(vDif_UF: Double; vDevTrib_UF: Double; vIBSUF: Double; vDif_Mun: Double; 
+                       vDevTrib_Mun: Double; vIBSMun: Double; vIBS: Double; vCredPres: Double; 
+                       vCredPresCondSus: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSTot(vDif_UF, vDevTrib_UF, vIBSUF, vDif_Mun, vDevTrib_Mun, vIBSMun, 
+                                     vIBS, vCredPres, vCredPresCondSus);
+end;
+
+function TUtil.gCBSTot(vDif: Double; vDevTrib: Double; vCBS: Double; vCredPres: Double; 
+                       vCredPresCondSus: Double): WideString;
+begin
+  Result := DefaultInterface.gCBSTot(vDif, vDevTrib, vCBS, vCredPres, vCredPresCondSus);
+end;
+
+function TUtil.gMonoTot(vIBSMono: Double; vCBSMono: Double; vIBSMonoReten: Double; 
+                        vCBSMonoReten: Double; vIBSMonoRet: Double; vCBSMonoRet: Double): WideString;
+begin
+  Result := DefaultInterface.gMonoTot(vIBSMono, vCBSMono, vIBSMonoReten, vCBSMonoReten, 
+                                      vIBSMonoRet, vCBSMonoRet);
+end;
+
+function TUtil.IBSCBSTot(vBCIBSCBS: Double; const gIBS_Opc: WideString; const gCBS_Opc: WideString; 
+                         const gMono_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.IBSCBSTot(vBCIBSCBS, gIBS_Opc, gCBS_Opc, gMono_Opc);
+end;
+
+function TUtil.totalRTC(const ICMSTot: WideString; const ISSQNtot: WideString; 
+                        const retTrib: WideString; vIS: Double; const IBSCBSTot: WideString; 
+                        vNFTot: Double): WideString;
+begin
+  Result := DefaultInterface.totalRTC(ICMSTot, ISSQNtot, retTrib, vIS, IBSCBSTot, vNFTot);
+end;
+
+function TUtil.detalheRTC(nItem: Integer; const produto: WideString; const imposto: WideString; 
+                          const infAdProd_Opc: WideString; pDevol_Opc: Double; 
+                          vIPIDevol_Opc: Double; const obsContItem_Opc: WideString; 
+                          const obsFiscoItem_Opc: WideString; vItem_Opc: Double; 
+                          const DFeReferenciado_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.detalheRTC(nItem, produto, imposto, infAdProd_Opc, pDevol_Opc, 
+                                        vIPIDevol_Opc, obsContItem_Opc, obsFiscoItem_Opc, 
+                                        vItem_Opc, DFeReferenciado_Opc);
+end;
+
+function TUtil.ev112110_informaPagto(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                     const nomeCertificado: WideString; const Versao: WideString; 
+                                     tpAutor: Integer; const CNPJAutor: WideString; 
+                                     const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                     const dhEvento: WideString; nSeqEvento: Integer; 
+                                     const verAplic: WideString; out nProtocolo: WideString; 
+                                     out dProtocolo: WideString; out msgDados: WideString; 
+                                     out msgRetWS: WideString; out cStat: Integer; 
+                                     out msgResultado: WideString; const proxy: WideString; 
+                                     const usuario: WideString; const senha: WideString; 
+                                     const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev112110_informaPagto(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                   tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                   dhEvento, nSeqEvento, verAplic, nProtocolo, 
+                                                   dProtocolo, msgDados, msgRetWS, cStat, 
+                                                   msgResultado, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.ev211110_credPresumido(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                      const nomeCertificado: WideString; const Versao: WideString; 
+                                      tpAutor: Integer; const CNPJAutor: WideString; 
+                                      const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                      const dhEvento: WideString; nSeqEvento: Integer; 
+                                      const verAplic: WideString; const gCredPres: WideString; 
+                                      out nProtocolo: WideString; out dProtocolo: WideString; 
+                                      out msgDados: WideString; out msgRetWS: WideString; 
+                                      out cStat: Integer; out msgResultado: WideString; 
+                                      const proxy: WideString; const usuario: WideString; 
+                                      const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev211110_credPresumido(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                    tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                    dhEvento, nSeqEvento, verAplic, gCredPres, 
+                                                    nProtocolo, dProtocolo, msgDados, msgRetWS, 
+                                                    cStat, msgResultado, proxy, usuario, senha, 
+                                                    licenca);
+end;
+
+function TUtil.gCredPres(nItem: Integer; vBC: Double; const cCredPresIBS_Opc: WideString; 
+                         pCredPresIBS_Opc: Double; vCredPresIBS_Opc: Double; 
+                         const cCredPresCBS_Opc: WideString; pCredPresCBS_Opc: Double; 
+                         vCredPresCBS_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.gCredPres(nItem, vBC, cCredPresIBS_Opc, pCredPresIBS_Opc, 
+                                       vCredPresIBS_Opc, cCredPresCBS_Opc, pCredPresCBS_Opc, 
+                                       vCredPresCBS_Opc);
+end;
+
+function TUtil.ev211120_destConsumo(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                    const nomeCertificado: WideString; const Versao: WideString; 
+                                    tpAutor: Integer; const CNPJAutor: WideString; 
+                                    const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                    const dhEvento: WideString; nSeqEvento: Integer; 
+                                    const verAplic: WideString; const gConsumo: WideString; 
+                                    out nProtocolo: WideString; out dProtocolo: WideString; 
+                                    out msgDados: WideString; out msgRetWS: WideString; 
+                                    out cStat: Integer; out msgResultado: WideString; 
+                                    const proxy: WideString; const usuario: WideString; 
+                                    const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev211120_destConsumo(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                  tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                  dhEvento, nSeqEvento, verAplic, gConsumo, 
+                                                  nProtocolo, dProtocolo, msgDados, msgRetWS, 
+                                                  cStat, msgResultado, proxy, usuario, senha, 
+                                                  licenca);
+end;
+
+function TUtil.gConsumo(nItem: Integer; vIBS: Double; vCBS: Double; qConsumo: Double; 
+                        const uConsumo: WideString; const DFeRef: WideString; nItemDFeRef: Integer): WideString;
+begin
+  Result := DefaultInterface.gConsumo(nItem, vIBS, vCBS, qConsumo, uConsumo, DFeRef, nItemDFeRef);
+end;
+
+function TUtil.ev211124_perdaFOB(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                 const nomeCertificado: WideString; const Versao: WideString; 
+                                 tpAutor: Integer; const CNPJAutor: WideString; 
+                                 const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                 const dhEvento: WideString; nSeqEvento: Integer; 
+                                 const verAplic: WideString; const gPerecimento: WideString; 
+                                 out nProtocolo: WideString; out dProtocolo: WideString; 
+                                 out msgDados: WideString; out msgRetWS: WideString; 
+                                 out cStat: Integer; out msgResultado: WideString; 
+                                 const proxy: WideString; const usuario: WideString; 
+                                 const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev211124_perdaFOB(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                               tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, dhEvento, 
+                                               nSeqEvento, verAplic, gPerecimento, nProtocolo, 
+                                               dProtocolo, msgDados, msgRetWS, cStat, msgResultado, 
+                                               proxy, usuario, senha, licenca);
+end;
+
+function TUtil.gPerecimento(nItem: Integer; vIBS: Double; vCBS: Double; qPerecimento: Double; 
+                            const uPerecimento: WideString): WideString;
+begin
+  Result := DefaultInterface.gPerecimento(nItem, vIBS, vCBS, qPerecimento, uPerecimento);
+end;
+
+function TUtil.ev211128_aceiteDebito(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                     const nomeCertificado: WideString; const Versao: WideString; 
+                                     tpAutor: Integer; const CNPJAutor: WideString; 
+                                     const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                     const dhEvento: WideString; nSeqEvento: Integer; 
+                                     const verAplic: WideString; const indAceitacao: WideString; 
+                                     out nProtocolo: WideString; out dProtocolo: WideString; 
+                                     out msgDados: WideString; out msgRetWS: WideString; 
+                                     out cStat: Integer; out msgResultado: WideString; 
+                                     const proxy: WideString; const usuario: WideString; 
+                                     const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev211128_aceiteDebito(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                   tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                   dhEvento, nSeqEvento, verAplic, indAceitacao, 
+                                                   nProtocolo, dProtocolo, msgDados, msgRetWS, 
+                                                   cStat, msgResultado, proxy, usuario, senha, 
+                                                   licenca);
+end;
+
+function TUtil.ev211130_imobilizaItem(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                      const nomeCertificado: WideString; const Versao: WideString; 
+                                      tpAutor: Integer; const CNPJAutor: WideString; 
+                                      const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                      const dhEvento: WideString; nSeqEvento: Integer; 
+                                      const verAplic: WideString; const gImobilizacao: WideString; 
+                                      out nProtocolo: WideString; out dProtocolo: WideString; 
+                                      out msgDados: WideString; out msgRetWS: WideString; 
+                                      out cStat: Integer; out msgResultado: WideString; 
+                                      const proxy: WideString; const usuario: WideString; 
+                                      const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev211130_imobilizaItem(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                    tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                    dhEvento, nSeqEvento, verAplic, gImobilizacao, 
+                                                    nProtocolo, dProtocolo, msgDados, msgRetWS, 
+                                                    cStat, msgResultado, proxy, usuario, senha, 
+                                                    licenca);
+end;
+
+function TUtil.gImobilizacao(nItem: Integer; vIBS: Double; vCBS: Double; qImobilizado: Double; 
+                             const uImobilizado: WideString): WideString;
+begin
+  Result := DefaultInterface.gImobilizacao(nItem, vIBS, vCBS, qImobilizado, uImobilizado);
+end;
+
+function TUtil.ev211140_credCombustivel(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                        const nomeCertificado: WideString; 
+                                        const Versao: WideString; tpAutor: Integer; 
+                                        const CNPJAutor: WideString; const cOrgaoAutor: WideString; 
+                                        const chaveNFe: WideString; const dhEvento: WideString; 
+                                        nSeqEvento: Integer; const verAplic: WideString; 
+                                        const gConsumoComb: WideString; out nProtocolo: WideString; 
+                                        out dProtocolo: WideString; out msgDados: WideString; 
+                                        out msgRetWS: WideString; out cStat: Integer; 
+                                        out msgResultado: WideString; const proxy: WideString; 
+                                        const usuario: WideString; const senha: WideString; 
+                                        const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev211140_credCombustivel(siglaWS, tipoAmbiente, nomeCertificado, 
+                                                      Versao, tpAutor, CNPJAutor, cOrgaoAutor, 
+                                                      chaveNFe, dhEvento, nSeqEvento, verAplic, 
+                                                      gConsumoComb, nProtocolo, dProtocolo, 
+                                                      msgDados, msgRetWS, cStat, msgResultado, 
+                                                      proxy, usuario, senha, licenca);
+end;
+
+function TUtil.gConsumoComb(nItem: Integer; vIBS: Double; vCBS: Double; qComb: Double; 
+                            const uComb: WideString): WideString;
+begin
+  Result := DefaultInterface.gConsumoComb(nItem, vIBS, vCBS, qComb, uComb);
+end;
+
+function TUtil.ev211150_credBensServicos(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                         const nomeCertificado: WideString; 
+                                         const Versao: WideString; tpAutor: Integer; 
+                                         const CNPJAutor: WideString; 
+                                         const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                         const dhEvento: WideString; nSeqEvento: Integer; 
+                                         const verAplic: WideString; const gCredito: WideString; 
+                                         out nProtocolo: WideString; out dProtocolo: WideString; 
+                                         out msgDados: WideString; out msgRetWS: WideString; 
+                                         out cStat: Integer; out msgResultado: WideString; 
+                                         const proxy: WideString; const usuario: WideString; 
+                                         const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev211150_credBensServicos(siglaWS, tipoAmbiente, nomeCertificado, 
+                                                       Versao, tpAutor, CNPJAutor, cOrgaoAutor, 
+                                                       chaveNFe, dhEvento, nSeqEvento, verAplic, 
+                                                       gCredito, nProtocolo, dProtocolo, msgDados, 
+                                                       msgRetWS, cStat, msgResultado, proxy, 
+                                                       usuario, senha, licenca);
+end;
+
+function TUtil.gCredito(nItem: Integer; vCredIBS: Double; vCredCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gCredito(nItem, vCredIBS, vCredCBS);
+end;
+
+function TUtil.ev212110_transCredIBS(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                     const nomeCertificado: WideString; const Versao: WideString; 
+                                     tpAutor: Integer; const CNPJAutor: WideString; 
+                                     const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                     const dhEvento: WideString; nSeqEvento: Integer; 
+                                     const verAplic: WideString; const indAceitacao: WideString; 
+                                     out nProtocolo: WideString; out dProtocolo: WideString; 
+                                     out msgDados: WideString; out msgRetWS: WideString; 
+                                     out cStat: Integer; out msgResultado: WideString; 
+                                     const proxy: WideString; const usuario: WideString; 
+                                     const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev212110_transCredIBS(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                   tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                   dhEvento, nSeqEvento, verAplic, indAceitacao, 
+                                                   nProtocolo, dProtocolo, msgDados, msgRetWS, 
+                                                   cStat, msgResultado, proxy, usuario, senha, 
+                                                   licenca);
+end;
+
+function TUtil.ev212120_transCredCBS(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                     const nomeCertificado: WideString; const Versao: WideString; 
+                                     tpAutor: Integer; const CNPJAutor: WideString; 
+                                     const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                     const dhEvento: WideString; nSeqEvento: Integer; 
+                                     const verAplic: WideString; const indAceitacao: WideString; 
+                                     out nProtocolo: WideString; out dProtocolo: WideString; 
+                                     out msgDados: WideString; out msgRetWS: WideString; 
+                                     out cStat: Integer; out msgResultado: WideString; 
+                                     const proxy: WideString; const usuario: WideString; 
+                                     const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev212120_transCredCBS(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                   tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                   dhEvento, nSeqEvento, verAplic, indAceitacao, 
+                                                   nProtocolo, dProtocolo, msgDados, msgRetWS, 
+                                                   cStat, msgResultado, proxy, usuario, senha, 
+                                                   licenca);
+end;
+
+function TUtil.ev110001_cancEvento(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                   const nomeCertificado: WideString; const Versao: WideString; 
+                                   tpAutor: Integer; const CNPJAutor: WideString; 
+                                   const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                   const dhEvento: WideString; nSeqEvento: Integer; 
+                                   const verAplic: WideString; const tpEventoAut: WideString; 
+                                   const nProtEvento: WideString; out nProtocolo: WideString; 
+                                   out dProtocolo: WideString; out msgDados: WideString; 
+                                   out msgRetWS: WideString; out cStat: Integer; 
+                                   out msgResultado: WideString; const proxy: WideString; 
+                                   const usuario: WideString; const senha: WideString; 
+                                   const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev110001_cancEvento(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                 tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                 dhEvento, nSeqEvento, verAplic, tpEventoAut, 
+                                                 nProtEvento, nProtocolo, dProtocolo, msgDados, 
+                                                 msgRetWS, cStat, msgResultado, proxy, usuario, 
+                                                 senha, licenca);
+end;
+
+function TUtil.refNFe(const chaveNFe: WideString): WideString;
+begin
+  Result := DefaultInterface.refNFe(chaveNFe);
+end;
+
+function TUtil.gTransfCred(vIBS: Double; vCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gTransfCred(vIBS, vCBS);
+end;
+
+function TUtil.gTribCompraGov(pAliqIBSUF: Double; vTribIBSUF: Double; pAliqIBSMun: Double; 
+                              vTribIBSMun: Double; pAliqCBS: Double; vTribCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gTribCompraGov(pAliqIBSUF, vTribIBSUF, pAliqIBSMun, vTribIBSMun, 
+                                            pAliqCBS, vTribCBS);
+end;
+
+function TUtil.gCredPresIBSZFM(tpCredPresIBSZFM: Integer; vCredPresIBSZFM: Double): WideString;
+begin
+  Result := DefaultInterface.gCredPresIBSZFM(tpCredPresIBSZFM, vCredPresIBSZFM);
+end;
+
+function TUtil.ev112130_perdaCIF(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                 const nomeCertificado: WideString; const Versao: WideString; 
+                                 tpAutor: Integer; const CNPJAutor: WideString; 
+                                 const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                 const dhEvento: WideString; nSeqEvento: Integer; 
+                                 const verAplic: WideString; const gPerecimento: WideString; 
+                                 out nProtocolo: WideString; out dProtocolo: WideString; 
+                                 out msgDados: WideString; out msgRetWS: WideString; 
+                                 out cStat: Integer; out msgResultado: WideString; 
+                                 const proxy: WideString; const usuario: WideString; 
+                                 const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev112130_perdaCIF(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                               tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, dhEvento, 
+                                               nSeqEvento, verAplic, gPerecimento, nProtocolo, 
+                                               dProtocolo, msgDados, msgRetWS, cStat, msgResultado, 
+                                               proxy, usuario, senha, licenca);
+end;
+
+function TUtil.ev112120_ImpALCZFM(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                  const nomeCertificado: WideString; const Versao: WideString; 
+                                  tpAutor: Integer; const CNPJAutor: WideString; 
+                                  const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                  const dhEvento: WideString; nSeqEvento: Integer; 
+                                  const verAplic: WideString; const gPerecimento: WideString; 
+                                  out nProtocolo: WideString; out dProtocolo: WideString; 
+                                  out msgDados: WideString; out msgRetWS: WideString; 
+                                  out cStat: Integer; out msgResultado: WideString; 
+                                  const proxy: WideString; const usuario: WideString; 
+                                  const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev112120_ImpALCZFM(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                dhEvento, nSeqEvento, verAplic, gPerecimento, 
+                                                nProtocolo, dProtocolo, msgDados, msgRetWS, cStat, 
+                                                msgResultado, proxy, usuario, senha, licenca);
+end;
+
+function TUtil.ev112140_naoOcFornPagAnt(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                        const nomeCertificado: WideString; 
+                                        const Versao: WideString; tpAutor: Integer; 
+                                        const CNPJAutor: WideString; const cOrgaoAutor: WideString; 
+                                        const chaveNFe: WideString; const dhEvento: WideString; 
+                                        nSeqEvento: Integer; const verAplic: WideString; 
+                                        const gPerecimento: WideString; out nProtocolo: WideString; 
+                                        out dProtocolo: WideString; out msgDados: WideString; 
+                                        out msgRetWS: WideString; out cStat: Integer; 
+                                        out msgResultado: WideString; const proxy: WideString; 
+                                        const usuario: WideString; const senha: WideString; 
+                                        const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev112140_naoOcFornPagAnt(siglaWS, tipoAmbiente, nomeCertificado, 
+                                                      Versao, tpAutor, CNPJAutor, cOrgaoAutor, 
+                                                      chaveNFe, dhEvento, nSeqEvento, verAplic, 
+                                                      gPerecimento, nProtocolo, dProtocolo, 
+                                                      msgDados, msgRetWS, cStat, msgResultado, 
+                                                      proxy, usuario, senha, licenca);
+end;
+
+function TUtil.gItemNaoFornecido(nItem: Integer; vIBS: Double; vCBS: Double; qNaoFornecida: Double; 
+                                 const uNaoFornecida: WideString): WideString;
+begin
+  Result := DefaultInterface.gItemNaoFornecido(nItem, vIBS, vCBS, qNaoFornecida, uNaoFornecida);
+end;
+
+function TUtil.gConsumoZFM(nItem: Integer; vIBS: Double; vCBS: Double; qtde: Double; 
+                           const unidade: WideString): WideString;
+begin
+  Result := DefaultInterface.gConsumoZFM(nItem, vIBS, vCBS, qtde, unidade);
+end;
+
+function TUtil.produtoRTC(const cProd: WideString; const cEAN: WideString; const xProd: WideString; 
+                          const NCM: WideString; const NVE_Opc: WideString; 
+                          const CEST_Opc: WideString; const indEscala_Opc: WideString; 
+                          const CNPJFab_Opc: WideString; const cBenef_Opc: WideString; 
+                          const EXTIPI_Opc: WideString; CFOP: Integer; const uCom: WideString; 
+                          const qCom: WideString; const vUnCom: WideString; vProd: Double; 
+                          const cEANTrib: WideString; const uTrib: WideString; 
+                          const qTrib: WideString; const vUnTrib: WideString; vFrete: Double; 
+                          vSeg: Double; vDesc: Double; vOutro: Double; indTot: Integer; 
+                          const DI_Opc: WideString; const detExport_Opc: WideString; 
+                          const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                          const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                          const rastro_Opc: WideString; const credPresumido_Opc: WideString; 
+                          indBemMovelUsado_Opc: Integer): WideString;
+begin
+  Result := DefaultInterface.produtoRTC(cProd, cEAN, xProd, NCM, NVE_Opc, CEST_Opc, indEscala_Opc, 
+                                        CNPJFab_Opc, cBenef_Opc, EXTIPI_Opc, CFOP, uCom, qCom, 
+                                        vUnCom, vProd, cEANTrib, uTrib, qTrib, vUnTrib, vFrete, 
+                                        vSeg, vDesc, vOutro, indTot, DI_Opc, detExport_Opc, 
+                                        DetEspecifico_Opc, xPed_Opc, nItemPed_Opc, nFCI_Opc, 
+                                        rastro_Opc, credPresumido_Opc, indBemMovelUsado_Opc);
+end;
+
+function TUtil.identificadorRTCVFP(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                   mod_: Integer; serie: Integer; nNF: Integer; 
+                                   const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                   tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                   const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                   cDV: Integer; tpAmb: Integer; finNFe: Integer; 
+                                   indFinal: Integer; indPres: Integer; procEmi: Integer; 
+                                   const verProc: WideString; const dhCont_Opc: WideString; 
+                                   const xJust_Opc: WideString; indIntermed_Opc: Integer; 
+                                   const camposRTC_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.identificadorRTCVFP(cUF, cNF, natOp, mod_, serie, nNF, dhEmi, 
+                                                 dhSaiEnt, tpNF, idDest, cMunFG, NFref_Opc, tpImp, 
+                                                 tpEmis, cDV, tpAmb, finNFe, indFinal, indPres, 
+                                                 procEmi, verProc, dhCont_Opc, xJust_Opc, 
+                                                 indIntermed_Opc, camposRTC_Opc);
+end;
+
+function TUtil.gPerecimentoCIF(nItem: Integer; vIBS: Double; vCBS: Double; qPerecimento: Double; 
+                               const uPerecimento: WideString; vEstornoIBS: Double; 
+                               vEstornoCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gPerecimentoCIF(nItem, vIBS, vCBS, qPerecimento, uPerecimento, 
+                                             vEstornoIBS, vEstornoCBS);
+end;
+
+function TUtil.identificadorRTCv130(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                    mod_: Integer; serie: Integer; nNF: Integer; 
+                                    const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                    tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                    const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                    cDV: Integer; tpAmb: Integer; finNFe: Integer; 
+                                    indFinal: Integer; indPres: Integer; procEmi: Integer; 
+                                    const verProc: WideString; const dhCont: WideString; 
+                                    const xJust: WideString; indIntermed_Opc: Integer; 
+                                    const cMunFGIBS_Opc: WideString; 
+                                    const tpNFDebito_Opc: WideString; 
+                                    const tpNFCredito_Opc: WideString; 
+                                    const gCompraGov_Opc: WideString; 
+                                    const NFePagAntecipado_Opc: WideString; 
+                                    const dPrevEntrega_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.identificadorRTCv130(cUF, cNF, natOp, mod_, serie, nNF, dhEmi, 
+                                                  dhSaiEnt, tpNF, idDest, cMunFG, NFref_Opc, tpImp, 
+                                                  tpEmis, cDV, tpAmb, finNFe, indFinal, indPres, 
+                                                  procEmi, verProc, dhCont, xJust, indIntermed_Opc, 
+                                                  cMunFGIBS_Opc, tpNFDebito_Opc, tpNFCredito_Opc, 
+                                                  gCompraGov_Opc, NFePagAntecipado_Opc, 
+                                                  dPrevEntrega_Opc);
+end;
+
+function TUtil.produtoRTCv130(const cProd: WideString; const cEAN: WideString; 
+                              const xProd: WideString; const NCM: WideString; 
+                              const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                              const indEscala_Opc: WideString; const CNPJFab_Opc: WideString; 
+                              const cBenef_Opc: WideString; const EXTIPI_Opc: WideString; 
+                              CFOP: Integer; const uCom: WideString; const qCom: WideString; 
+                              const vUnCom: WideString; vProd: Double; const cEANTrib: WideString; 
+                              const uTrib: WideString; const qTrib: WideString; 
+                              const vUnTrib: WideString; vFrete: Double; vSeg: Double; 
+                              vDesc: Double; vOutro: Double; indTot: Integer; 
+                              const DI_Opc: WideString; const detExport_Opc: WideString; 
+                              const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                              const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                              const rastro_Opc: WideString; const credPresumido_Opc: WideString; 
+                              indBemMovelUsado_Opc: Integer; const tpCredPresIBSZFM_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.produtoRTCv130(cProd, cEAN, xProd, NCM, NVE_Opc, CEST_Opc, 
+                                            indEscala_Opc, CNPJFab_Opc, cBenef_Opc, EXTIPI_Opc, 
+                                            CFOP, uCom, qCom, vUnCom, vProd, cEANTrib, uTrib, 
+                                            qTrib, vUnTrib, vFrete, vSeg, vDesc, vOutro, indTot, 
+                                            DI_Opc, detExport_Opc, DetEspecifico_Opc, xPed_Opc, 
+                                            nItemPed_Opc, nFCI_Opc, rastro_Opc, credPresumido_Opc, 
+                                            indBemMovelUsado_Opc, tpCredPresIBSZFM_Opc);
+end;
+
+function TUtil.IBSCBSv130(const CST: WideString; const cClassTrib: WideString; 
+                          const indDoacao_Opc: WideString; const gTributo: WideString; 
+                          const gEstornoCred_Opc: WideString; const gCredPresumido_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.IBSCBSv130(CST, cClassTrib, indDoacao_Opc, gTributo, gEstornoCred_Opc, 
+                                        gCredPresumido_Opc);
+end;
+
+function TUtil.gAjusteCompet(const competApur: WideString; vIBS: Double; vCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gAjusteCompet(competApur, vIBS, vCBS);
+end;
+
+function TUtil.gEstornoCred(vIBSEstCred: Double; vCBSEstCred: Double): WideString;
+begin
+  Result := DefaultInterface.gEstornoCred(vIBSEstCred, vCBSEstCred);
+end;
+
+function TUtil.gCredPresOper(vBCCredPres: Double; const cCredPres: WideString; 
+                             pIBSCredPres_Opc: Double; vIBSCredPres_Opc: Double; 
+                             vIBSCredPresCondSus_Opc: Double; pCBSCredPres_Opc: Double; 
+                             vCBSCredPres_Opc: Double; vCBSCredPresCondSus_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.gCredPresOper(vBCCredPres, cCredPres, pIBSCredPres_Opc, 
+                                           vIBSCredPres_Opc, vIBSCredPresCondSus_Opc, 
+                                           pCBSCredPres_Opc, vCBSCredPres_Opc, 
+                                           vCBSCredPresCondSus_Opc);
+end;
+
+function TUtil.gCredPresIBSZFMv130(const competApur: WideString; tpCredPresIBSZFM: Integer; 
+                                   vCredPresIBSZFM: Double): WideString;
+begin
+  Result := DefaultInterface.gCredPresIBSZFMv130(competApur, tpCredPresIBSZFM, vCredPresIBSZFM);
+end;
+
+function TUtil.IBSCBSTotv130(vBCIBSCBS: Double; const gIBS_Opc: WideString; 
+                             const gCBS_Opc: WideString; const gMono_Opc: WideString; 
+                             const gEstornoCred_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.IBSCBSTotv130(vBCIBSCBS, gIBS_Opc, gCBS_Opc, gMono_Opc, 
+                                           gEstornoCred_Opc);
+end;
+
+function TUtil.ev112150_atualizaDataPrevEntrega(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                                const nomeCertificado: WideString; 
+                                                const Versao: WideString; tpAutor: Integer; 
+                                                const CNPJAutor: WideString; 
+                                                const cOrgaoAutor: WideString; 
+                                                const chaveNFe: WideString; 
+                                                const dhEvento: WideString; nSeqEvento: Integer; 
+                                                const verAplic: WideString; 
+                                                const dPrevEntrega: WideString; 
+                                                out nProtocolo: WideString; 
+                                                out dProtocolo: WideString; 
+                                                out msgDados: WideString; out msgRetWS: WideString; 
+                                                out cStat: Integer; out msgResultado: WideString; 
+                                                const proxy: WideString; const usuario: WideString; 
+                                                const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev112150_atualizaDataPrevEntrega(siglaWS, tipoAmbiente, 
+                                                              nomeCertificado, Versao, tpAutor, 
+                                                              CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                              dhEvento, nSeqEvento, verAplic, 
+                                                              dPrevEntrega, nProtocolo, dProtocolo, 
+                                                              msgDados, msgRetWS, cStat, 
+                                                              msgResultado, proxy, usuario, senha, 
+                                                              licenca);
+end;
+
+function TUtil.gIBSCBSv130(vBC: Double; const gIBSUF: WideString; const gIBSMun: WideString; 
+                           vIBS: Double; const gCBS: WideString; 
+                           const gTribRegular_Opc: WideString; const gTribCompraGov_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.gIBSCBSv130(vBC, gIBSUF, gIBSMun, vIBS, gCBS, gTribRegular_Opc, 
+                                         gTribCompraGov_Opc);
+end;
+
+function TUtil.identificadorRTCv140(cUF: Integer; cNF: Integer; const natOp: WideString; 
+                                    mod_: Integer; serie: Integer; nNF: Integer; 
+                                    const dhEmi: WideString; const dhSaiEnt: WideString; 
+                                    tpNF: Integer; idDest: Integer; const cMunFG: WideString; 
+                                    const NFref_Opc: WideString; tpImp: Integer; tpEmis: Integer; 
+                                    cDV: Integer; tpAmb: Integer; finNFe: Integer; 
+                                    indFinal: Integer; indPres: Integer; procEmi: Integer; 
+                                    const verProc: WideString; const dhCont: WideString; 
+                                    const xJust: WideString; indIntermed_Opc: Integer; 
+                                    const cMunFGIBS_Opc: WideString; 
+                                    const tpNFDebito_Opc: WideString; 
+                                    const tpNFCredito_Opc: WideString; 
+                                    const gCompraGov_Opc: WideString; 
+                                    const NFePagAntecipado_Opc: WideString; 
+                                    const dPrevEntrega_Opc: WideString; const cIndOp_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.identificadorRTCv140(cUF, cNF, natOp, mod_, serie, nNF, dhEmi, 
+                                                  dhSaiEnt, tpNF, idDest, cMunFG, NFref_Opc, tpImp, 
+                                                  tpEmis, cDV, tpAmb, finNFe, indFinal, indPres, 
+                                                  procEmi, verProc, dhCont, xJust, indIntermed_Opc, 
+                                                  cMunFGIBS_Opc, tpNFDebito_Opc, tpNFCredito_Opc, 
+                                                  gCompraGov_Opc, NFePagAntecipado_Opc, 
+                                                  dPrevEntrega_Opc, cIndOp_Opc);
+end;
+
+function TUtil.gCompraGovv140(tpEnteGov: Integer; pRedutor: Double; tpOperGov: Integer; 
+                              const refDFeAnt_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.gCompraGovv140(tpEnteGov, pRedutor, tpOperGov, refDFeAnt_Opc);
+end;
+
+function TUtil.refDFeAnt(const chaveDFe: WideString): WideString;
+begin
+  Result := DefaultInterface.refDFeAnt(chaveDFe);
+end;
+
+function TUtil.emitenteRTC(const CNPJ: WideString; const CPF: WideString; const xNome: WideString; 
+                           const xFant: WideString; const xLgr: WideString; const nro: WideString; 
+                           const xCpl: WideString; const xBairro: WideString; 
+                           const cMun: WideString; const xMun: WideString; const UF: WideString; 
+                           const CEP: WideString; const cPais: WideString; const xPais: WideString; 
+                           const fone: WideString; const IE: WideString; const IEST: WideString; 
+                           const IM: WideString; const CNAE: WideString; const CRT: WideString; 
+                           const ISUFEmit: WideString): WideString;
+begin
+  Result := DefaultInterface.emitenteRTC(CNPJ, CPF, xNome, xFant, xLgr, nro, xCpl, xBairro, cMun, 
+                                         xMun, UF, CEP, cPais, xPais, fone, IE, IEST, IM, CNAE, 
+                                         CRT, ISUFEmit);
+end;
+
+function TUtil.gIBSUFv140(pIBSUF: Double; pDif_Opc: Double; vDif_Opc: Double; pDevTrib_Opc: Double; 
+                          vDevTrib_Opc: Double; pRedAliq_Opc: Double; pAliqEfet_Opc: Double; 
+                          vIBSUF: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSUFv140(pIBSUF, pDif_Opc, vDif_Opc, pDevTrib_Opc, vDevTrib_Opc, 
+                                        pRedAliq_Opc, pAliqEfet_Opc, vIBSUF);
+end;
+
+function TUtil.gIBSMunv140(pIBSMun: Double; pDif_Opc: Double; vDif_Opc: Double; 
+                           pDevTrib_Opc: Double; vDevTrib_Opc: Double; pRedAliq_Opc: Double; 
+                           pAliqEfet_Opc: Double; vIBSMun: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSMunv140(pIBSMun, pDif_Opc, vDif_Opc, pDevTrib_Opc, vDevTrib_Opc, 
+                                         pRedAliq_Opc, pAliqEfet_Opc, vIBSMun);
+end;
+
+function TUtil.gCBSv140(pCBS: Double; pDif_Opc: Double; vDif_Opc: Double; pDevTrib_Opc: Double; 
+                        vDevTrib_Opc: Double; pRedAliq_Opc: Double; pAliqEfet_Opc: Double; 
+                        const gALCZFMCBS_Opc: WideString; vCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gCBSv140(pCBS, pDif_Opc, vDif_Opc, pDevTrib_Opc, vDevTrib_Opc, 
+                                      pRedAliq_Opc, pAliqEfet_Opc, gALCZFMCBS_Opc, vCBS);
+end;
+
+function TUtil.gALCZFMCBS(tpALCZFMCBS: Integer; const nProcSuframa_Opc: WideString; 
+                          pAliqEfetRegCBS: Double; vTribRegCBS: Double): WideString;
+begin
+  Result := DefaultInterface.gALCZFMCBS(tpALCZFMCBS, nProcSuframa_Opc, pAliqEfetRegCBS, vTribRegCBS);
+end;
+
+function TUtil.gCredPresOperv140(nItem: Integer; vBCCredPres: Double; const cCredPres: WideString; 
+                                 pIBSCredPres_Opc: Double; vIBSCredPres_Opc: Double; 
+                                 pCBSCredPres_Opc: Double; vCBSCredPres_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.gCredPresOperv140(nItem, vBCCredPres, cCredPres, pIBSCredPres_Opc, 
+                                               vIBSCredPres_Opc, pCBSCredPres_Opc, vCBSCredPres_Opc);
+end;
+
+function TUtil.gIBSCBSMonov150(const gIBSMonoAdRem_Opc: WideString; 
+                               const gIBSMonoAdValorem_Opc: WideString; 
+                               const gCBSMonoAdRem_Opc: WideString; 
+                               const gCBSMonoAdValorem_Opc: WideString; vTotIBSMonoItem: Double; 
+                               vTotCBSMonoItem: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSCBSMonov150(gIBSMonoAdRem_Opc, gIBSMonoAdValorem_Opc, 
+                                             gCBSMonoAdRem_Opc, gCBSMonoAdValorem_Opc, 
+                                             vTotIBSMonoItem, vTotCBSMonoItem);
+end;
+
+function TUtil.gIBSMonoAdRem(qBCMono_Opc: Double; adRemIBS_Opc: Double; vIBSMono_Opc: Double; 
+                             qBCMonoReten_Opc: Double; adRemIBSReten_Opc: Double; 
+                             vIBSMonoReten_Opc: Double; vIBSMonoRet_Opc: Double; 
+                             qBCBioComb_Opc: Double; vIBSDiferenca_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSMonoAdRem(qBCMono_Opc, adRemIBS_Opc, vIBSMono_Opc, 
+                                           qBCMonoReten_Opc, adRemIBSReten_Opc, vIBSMonoReten_Opc, 
+                                           vIBSMonoRet_Opc, qBCBioComb_Opc, vIBSDiferenca_Opc);
+end;
+
+function TUtil.gIBSMonoAdValorem(vBCMono_Opc: Double; pAliqMonoUF_Opc: Double; 
+                                 vIBSMonoUF_Opc: Double; pAliqMonoMun_Opc: Double; 
+                                 vIBSMonoMun_Opc: Double; vIBSMono_Opc: Double; 
+                                 vBCMonoReten_Opc: Double; pAliqMonoReten_Opc: Double; 
+                                 vIBSMonoReten_Opc: Double; vIBSMonoRet_Opc: Double; 
+                                 qBCBioComb_Opc: Double; vIBSDiferenca_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.gIBSMonoAdValorem(vBCMono_Opc, pAliqMonoUF_Opc, vIBSMonoUF_Opc, 
+                                               pAliqMonoMun_Opc, vIBSMonoMun_Opc, vIBSMono_Opc, 
+                                               vBCMonoReten_Opc, pAliqMonoReten_Opc, 
+                                               vIBSMonoReten_Opc, vIBSMonoRet_Opc, qBCBioComb_Opc, 
+                                               vIBSDiferenca_Opc);
+end;
+
+function TUtil.gCBSMonoAdRem(qBCMono_Opc: Double; adRemCBS_Opc: Double; vCBSMono_Opc: Double; 
+                             qBCMonoReten_Opc: Double; adRemCBSReten_Opc: Double; 
+                             vCBSMonoReten_Opc: Double; vCBSMonoRet_Opc: Double; 
+                             qBCBioComb_Opc: Double; vCBSDiferenca_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.gCBSMonoAdRem(qBCMono_Opc, adRemCBS_Opc, vCBSMono_Opc, 
+                                           qBCMonoReten_Opc, adRemCBSReten_Opc, vCBSMonoReten_Opc, 
+                                           vCBSMonoRet_Opc, qBCBioComb_Opc, vCBSDiferenca_Opc);
+end;
+
+function TUtil.gCBSMonoAdValorem(vBCMono_Opc: Double; pAliqMonoCBS_Opc: Double; 
+                                 vCBSMono_Opc: Double; vBCMonoReten_Opc: Double; 
+                                 pAliqMonoReten_Opc: Double; vCBSMonoReten_Opc: Double; 
+                                 vCBSMonoRet_Opc: Double; qBCBioComb_Opc: Double; 
+                                 vCBSDiferenca_Opc: Double): WideString;
+begin
+  Result := DefaultInterface.gCBSMonoAdValorem(vBCMono_Opc, pAliqMonoCBS_Opc, vCBSMono_Opc, 
+                                               vBCMonoReten_Opc, pAliqMonoReten_Opc, 
+                                               vCBSMonoReten_Opc, vCBSMonoRet_Opc, qBCBioComb_Opc, 
+                                               vCBSDiferenca_Opc);
+end;
+
+function TUtil.produtoRTCvProdLiq(const cProd: WideString; const cEAN: WideString; 
+                                  const xProd: WideString; const NCM: WideString; 
+                                  const NVE_Opc: WideString; const CEST_Opc: WideString; 
+                                  const indEscala_Opc: WideString; const CNPJFab_Opc: WideString; 
+                                  const cBenef_Opc: WideString; const EXTIPI_Opc: WideString; 
+                                  CFOP: Integer; const uCom: WideString; const qCom: WideString; 
+                                  const vUnCom: WideString; vProd: Double; 
+                                  const cEANTrib: WideString; const uTrib: WideString; 
+                                  const qTrib: WideString; const vUnTrib: WideString; 
+                                  vFrete: Double; vSeg: Double; vDesc: Double; vOutro: Double; 
+                                  indTot: Integer; const DI_Opc: WideString; 
+                                  const detExport_Opc: WideString; 
+                                  const DetEspecifico_Opc: WideString; const xPed_Opc: WideString; 
+                                  const nItemPed_Opc: WideString; const nFCI_Opc: WideString; 
+                                  const rastro_Opc: WideString; 
+                                  const credPresumido_Opc: WideString; 
+                                  indBemMovelUsado_Opc: Integer; 
+                                  const tpCredPresIBSZFM_Opc: WideString; 
+                                  const vUnComLiq: WideString; vProdLiq: Double): WideString;
+begin
+  Result := DefaultInterface.produtoRTCvProdLiq(cProd, cEAN, xProd, NCM, NVE_Opc, CEST_Opc, 
+                                                indEscala_Opc, CNPJFab_Opc, cBenef_Opc, EXTIPI_Opc, 
+                                                CFOP, uCom, qCom, vUnCom, vProd, cEANTrib, uTrib, 
+                                                qTrib, vUnTrib, vFrete, vSeg, vDesc, vOutro, 
+                                                indTot, DI_Opc, detExport_Opc, DetEspecifico_Opc, 
+                                                xPed_Opc, nItemPed_Opc, nFCI_Opc, rastro_Opc, 
+                                                credPresumido_Opc, indBemMovelUsado_Opc, 
+                                                tpCredPresIBSZFM_Opc, vUnComLiq, vProdLiq);
+end;
+
+function TUtil.ICMSPrevistoPagAnt(vICMSPrevisto: Double): WideString;
+begin
+  Result := DefaultInterface.ICMSPrevistoPagAnt(vICMSPrevisto);
+end;
+
+function TUtil.totalRTCvProdLiqTot(const ICMSTot: WideString; const ISSQNtot: WideString; 
+                                   const retTrib: WideString; vIS: Double; 
+                                   const IBSCBSTot: WideString; vNFTot: Double; vProdLiqTot: Double): WideString;
+begin
+  Result := DefaultInterface.totalRTCvProdLiqTot(ICMSTot, ISSQNtot, retTrib, vIS, IBSCBSTot, 
+                                                 vNFTot, vProdLiqTot);
+end;
+
+function TUtil.gPgto(nPag: Integer; const idTransacao: WideString; const tpMeioPgto: WideString; 
+                     const CNPJReceb: WideString; const CNPJBasePSP: WideString): WideString;
+begin
+  Result := DefaultInterface.gPgto(nPag, idTransacao, tpMeioPgto, CNPJReceb, CNPJBasePSP);
+end;
+
+function TUtil.NFeRTC(const Versao: WideString; const Id: WideString; const ide: WideString; 
+                      const emit: WideString; const avulsa_Opc: WideString; 
+                      const dest_Opc: WideString; const retirada_Opc: WideString; 
+                      const entrega_Opc: WideString; const detalhes: WideString; 
+                      const total: WideString; const transp: WideString; 
+                      const cobr_Opc: WideString; const pag_Opc: WideString; 
+                      const infAdic_Opc: WideString; const exporta_Opc: WideString; 
+                      const compra_Opc: WideString; const cana_Opc: WideString; 
+                      const autXML_Opc: WideString; const infRespTec_Opc: WideString; 
+                      const infIntermed_Opc: WideString; const agropecuario_Opc: WideString; 
+                      const gPgtoVinc_Opc: WideString): WideString;
+begin
+  Result := DefaultInterface.NFeRTC(Versao, Id, ide, emit, avulsa_Opc, dest_Opc, retirada_Opc, 
+                                    entrega_Opc, detalhes, total, transp, cobr_Opc, pag_Opc, 
+                                    infAdic_Opc, exporta_Opc, compra_Opc, cana_Opc, autXML_Opc, 
+                                    infRespTec_Opc, infIntermed_Opc, agropecuario_Opc, gPgtoVinc_Opc);
+end;
+
+function TUtil.ev110300_vinculaPagto(const siglaWS: WideString; tipoAmbiente: Integer; 
+                                     const nomeCertificado: WideString; const Versao: WideString; 
+                                     tpAutor: Integer; const CNPJAutor: WideString; 
+                                     const cOrgaoAutor: WideString; const chaveNFe: WideString; 
+                                     const dhEvento: WideString; nSeqEvento: Integer; 
+                                     const verAplic: WideString; const nProt: WideString; 
+                                     const idTransacao: WideString; const tpMeioPgto: WideString; 
+                                     const CNPJReceb: WideString; const CNPJBasePSP: WideString; 
+                                     out nProtocolo: WideString; out dProtocolo: WideString; 
+                                     out msgDados: WideString; out msgRetWS: WideString; 
+                                     out cStat: Integer; out msgResultado: WideString; 
+                                     const proxy: WideString; const usuario: WideString; 
+                                     const senha: WideString; const licenca: WideString): WideString;
+begin
+  Result := DefaultInterface.ev110300_vinculaPagto(siglaWS, tipoAmbiente, nomeCertificado, Versao, 
+                                                   tpAutor, CNPJAutor, cOrgaoAutor, chaveNFe, 
+                                                   dhEvento, nSeqEvento, verAplic, nProt, 
+                                                   idTransacao, tpMeioPgto, CNPJReceb, CNPJBasePSP, 
+                                                   nProtocolo, dProtocolo, msgDados, msgRetWS, 
+                                                   cStat, msgResultado, proxy, usuario, senha, 
+                                                   licenca);
+end;
+
 class function CoSCERecepcaoRFB.Create: _SCERecepcaoRFB;
 begin
   Result := CreateComObject(CLASS_SCERecepcaoRFB) as _SCERecepcaoRFB;
@@ -7952,6 +16648,61 @@ end;
 class function CoSCERecepcaoRFB.CreateRemote(const MachineName: string): _SCERecepcaoRFB;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_SCERecepcaoRFB) as _SCERecepcaoRFB;
+end;
+
+procedure TSCERecepcaoRFB.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{32934214-47AF-339B-99C6-5BB0E6EB43EB}';
+    IntfIID:   '{FD6C7892-52AE-38EE-B650-F59BD3D2D24A}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TSCERecepcaoRFB.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _SCERecepcaoRFB;
+  end;
+end;
+
+procedure TSCERecepcaoRFB.ConnectTo(svrIntf: _SCERecepcaoRFB);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TSCERecepcaoRFB.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TSCERecepcaoRFB.GetDefaultInterface: _SCERecepcaoRFB;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TSCERecepcaoRFB.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TSCERecepcaoRFB.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.Create: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg;
@@ -7964,6 +16715,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg) as _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg;
 end;
 
+procedure TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{EA1656FF-BA60-3968-AD58-8FA357199B5D}';
+    IntfIID:   '{DFC00C13-A341-3B29-9E3D-00EE1EFCF23B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.GetDefaultInterface: _NFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CosceRecepcaoDPECCompletedEventHandler.Create: _sceRecepcaoDPECCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_sceRecepcaoDPECCompletedEventHandler) as _sceRecepcaoDPECCompletedEventHandler;
@@ -7972,6 +16778,61 @@ end;
 class function CosceRecepcaoDPECCompletedEventHandler.CreateRemote(const MachineName: string): _sceRecepcaoDPECCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_sceRecepcaoDPECCompletedEventHandler) as _sceRecepcaoDPECCompletedEventHandler;
+end;
+
+procedure TsceRecepcaoDPECCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{823F5294-3DF2-3A93-9A42-FC2D9FFA0F0E}';
+    IntfIID:   '{F86C6F91-55E8-3901-869E-FC5BDE3602A1}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TsceRecepcaoDPECCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _sceRecepcaoDPECCompletedEventHandler;
+  end;
+end;
+
+procedure TsceRecepcaoDPECCompletedEventHandler.ConnectTo(svrIntf: _sceRecepcaoDPECCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TsceRecepcaoDPECCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TsceRecepcaoDPECCompletedEventHandler.GetDefaultInterface: _sceRecepcaoDPECCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TsceRecepcaoDPECCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TsceRecepcaoDPECCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CosceRecepcaoDPECCompletedEventArgs.Create: _sceRecepcaoDPECCompletedEventArgs;
@@ -7984,6 +16845,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_sceRecepcaoDPECCompletedEventArgs) as _sceRecepcaoDPECCompletedEventArgs;
 end;
 
+procedure TsceRecepcaoDPECCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{5A38A134-297C-34B3-BA56-C264EF2BCC1C}';
+    IntfIID:   '{205C438F-71B9-3CC7-A584-469A82285046}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TsceRecepcaoDPECCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _sceRecepcaoDPECCompletedEventArgs;
+  end;
+end;
+
+procedure TsceRecepcaoDPECCompletedEventArgs.ConnectTo(svrIntf: _sceRecepcaoDPECCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TsceRecepcaoDPECCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TsceRecepcaoDPECCompletedEventArgs.GetDefaultInterface: _sceRecepcaoDPECCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TsceRecepcaoDPECCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TsceRecepcaoDPECCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoSCEConsultaRFB.Create: _SCEConsultaRFB;
 begin
   Result := CreateComObject(CLASS_SCEConsultaRFB) as _SCEConsultaRFB;
@@ -7992,6 +16908,61 @@ end;
 class function CoSCEConsultaRFB.CreateRemote(const MachineName: string): _SCEConsultaRFB;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_SCEConsultaRFB) as _SCEConsultaRFB;
+end;
+
+procedure TSCEConsultaRFB.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{2A24C2AE-6E0F-3BF7-9B80-06B4C0143B0C}';
+    IntfIID:   '{D8BEA96A-94BB-30D0-A2A0-45826A6CF55F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TSCEConsultaRFB.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _SCEConsultaRFB;
+  end;
+end;
+
+procedure TSCEConsultaRFB.ConnectTo(svrIntf: _SCEConsultaRFB);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TSCEConsultaRFB.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TSCEConsultaRFB.GetDefaultInterface: _SCEConsultaRFB;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TSCEConsultaRFB.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TSCEConsultaRFB.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.Create: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg;
@@ -8004,6 +16975,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_sceConsultaDPEC_sceCabecMsg) as _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg;
 end;
 
+procedure TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{7D45459C-3D1D-308C-8BC7-4E463DB8CBCA}';
+    IntfIID:   '{056E4A43-2CB8-3212-90BE-D0ADAB5C7996}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.GetDefaultInterface: _NFe_Util_2G_sceConsultaDPEC_sceCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CosceConsultaDPECCompletedEventHandler.Create: _sceConsultaDPECCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_sceConsultaDPECCompletedEventHandler) as _sceConsultaDPECCompletedEventHandler;
@@ -8012,6 +17038,61 @@ end;
 class function CosceConsultaDPECCompletedEventHandler.CreateRemote(const MachineName: string): _sceConsultaDPECCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_sceConsultaDPECCompletedEventHandler) as _sceConsultaDPECCompletedEventHandler;
+end;
+
+procedure TsceConsultaDPECCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{FB23EA39-9587-323F-85B5-C561A0E09174}';
+    IntfIID:   '{D34923C2-D536-3756-9353-9041CF67FCDF}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TsceConsultaDPECCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _sceConsultaDPECCompletedEventHandler;
+  end;
+end;
+
+procedure TsceConsultaDPECCompletedEventHandler.ConnectTo(svrIntf: _sceConsultaDPECCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TsceConsultaDPECCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TsceConsultaDPECCompletedEventHandler.GetDefaultInterface: _sceConsultaDPECCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TsceConsultaDPECCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TsceConsultaDPECCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CosceConsultaDPECCompletedEventArgs.Create: _sceConsultaDPECCompletedEventArgs;
@@ -8024,6 +17105,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_sceConsultaDPECCompletedEventArgs) as _sceConsultaDPECCompletedEventArgs;
 end;
 
+procedure TsceConsultaDPECCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{5B9AA9E0-1779-3CA5-B84A-D55882F22F98}';
+    IntfIID:   '{AA0C03C4-0238-3F7B-A452-E62BDF42F9CA}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TsceConsultaDPECCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _sceConsultaDPECCompletedEventArgs;
+  end;
+end;
+
+procedure TsceConsultaDPECCompletedEventArgs.ConnectTo(svrIntf: _sceConsultaDPECCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TsceConsultaDPECCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TsceConsultaDPECCompletedEventArgs.GetDefaultInterface: _sceConsultaDPECCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TsceConsultaDPECCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TsceConsultaDPECCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoRecepcaoEvento.Create: _RecepcaoEvento;
 begin
   Result := CreateComObject(CLASS_RecepcaoEvento) as _RecepcaoEvento;
@@ -8032,6 +17168,61 @@ end;
 class function CoRecepcaoEvento.CreateRemote(const MachineName: string): _RecepcaoEvento;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_RecepcaoEvento) as _RecepcaoEvento;
+end;
+
+procedure TRecepcaoEvento.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E99CDB53-C7BB-3A0A-9C9C-726975C6001A}';
+    IntfIID:   '{C073B1BE-3AFD-3A36-8A70-E6F522DEDC19}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TRecepcaoEvento.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _RecepcaoEvento;
+  end;
+end;
+
+procedure TRecepcaoEvento.ConnectTo(svrIntf: _RecepcaoEvento);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TRecepcaoEvento.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TRecepcaoEvento.GetDefaultInterface: _RecepcaoEvento;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TRecepcaoEvento.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TRecepcaoEvento.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.Create: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg;
@@ -8044,6 +17235,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_RecepcaoEvento_nfeCabecMsg) as _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg;
 end;
 
+procedure TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E4E11E1B-3542-3287-B763-AB9B2FE1BFDE}';
+    IntfIID:   '{BF888721-18D5-3C87-8C31-C914F2E6DE67}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Create: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler) as _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
@@ -8052,6 +17298,61 @@ end;
 class function CoNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler) as _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{C82D952B-1C58-38C5-BEC5-BA78D4363F07}';
+    IntfIID:   '{FFF02B13-950A-3BFF-AC4B-23D74ABFA634}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Create: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
@@ -8064,6 +17365,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs) as _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{59B64D16-353C-32C6-8294-57A404090CD2}';
+    IntfIID:   '{4216F38A-43B7-3F62-A945-6F6B242E43F9}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeAutorizacao.Create: _NfeAutorizacao;
 begin
   Result := CreateComObject(CLASS_NfeAutorizacao) as _NfeAutorizacao;
@@ -8072,6 +17428,61 @@ end;
 class function CoNfeAutorizacao.CreateRemote(const MachineName: string): _NfeAutorizacao;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeAutorizacao) as _NfeAutorizacao;
+end;
+
+procedure TNfeAutorizacao.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{2498D135-25AE-35FD-B13F-AEC18131B659}';
+    IntfIID:   '{37B87D59-5242-3CEA-A6C2-E8FC801F05C7}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeAutorizacao.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeAutorizacao;
+  end;
+end;
+
+procedure TNfeAutorizacao.ConnectTo(svrIntf: _NfeAutorizacao);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeAutorizacao.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeAutorizacao.GetDefaultInterface: _NfeAutorizacao;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeAutorizacao.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeAutorizacao.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.Create: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg;
@@ -8084,6 +17495,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeAutorizacao_nfeCabecMsg) as _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg;
 end;
 
+procedure TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{CF35A8EB-F80D-3433-B914-A81277FE0379}';
+    IntfIID:   '{2A443D17-AC4D-39FA-A5B1-A38EFDF25D63}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.Create: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler) as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
@@ -8092,6 +17558,61 @@ end;
 class function CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler) as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{0947F853-0781-310A-9427-161213529475}';
+    IntfIID:   '{2FF80289-5E97-3F62-B997-849F40B06339}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.Create: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs;
@@ -8104,6 +17625,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs) as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{89683036-34DA-3BE0-B5A9-19201535DFA0}';
+    IntfIID:   '{E8F19178-062C-365F-BEB4-F7E1CC81EC04}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.Create: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler) as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
@@ -8112,6 +17688,61 @@ end;
 class function CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler) as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{99B97D97-CE10-3961-863A-F9C4E3533702}';
+    IntfIID:   '{5B6CCF69-7A72-3C1A-9F51-175D5F44E95A}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.Create: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs;
@@ -8124,6 +17755,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs) as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{B39A6148-D2EF-3FF2-9334-E48DA8EF965D}';
+    IntfIID:   '{C6EA553D-2E1C-38F4-A1A9-C60A41170AB6}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeStatusServico.Create: _NfeStatusServico;
 begin
   Result := CreateComObject(CLASS_NfeStatusServico) as _NfeStatusServico;
@@ -8132,6 +17818,61 @@ end;
 class function CoNfeStatusServico.CreateRemote(const MachineName: string): _NfeStatusServico;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeStatusServico) as _NfeStatusServico;
+end;
+
+procedure TNfeStatusServico.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{D38FE026-E3A7-3960-8167-E40265DA6D9E}';
+    IntfIID:   '{62691514-2665-38CD-8A63-AF0C8BE98579}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeStatusServico.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeStatusServico;
+  end;
+end;
+
+procedure TNfeStatusServico.ConnectTo(svrIntf: _NfeStatusServico);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeStatusServico.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeStatusServico.GetDefaultInterface: _NfeStatusServico;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeStatusServico.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeStatusServico.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.Create: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler;
@@ -8144,6 +17885,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler) as _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{3490061B-9272-3236-A0A9-A70B30AB04DE}';
+    IntfIID:   '{C5521595-CFD8-3542-A676-3C475AE6A68B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.Create: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs) as _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
@@ -8152,6 +17948,61 @@ end;
 class function CoNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs) as _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{45E1AE15-9DE7-3C07-A735-5DB7F81A87ED}';
+    IntfIID:   '{F4AFEFDA-23F6-32CA-9A28-EC46F0F8CD9F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeStatusServico2.Create: _NfeStatusServico2;
@@ -8164,6 +18015,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeStatusServico2) as _NfeStatusServico2;
 end;
 
+procedure TNfeStatusServico2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{369321C1-CB5F-3872-A447-EA1849691844}';
+    IntfIID:   '{035F023B-4175-317D-9122-0016EEB3E672}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeStatusServico2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeStatusServico2;
+  end;
+end;
+
+procedure TNfeStatusServico2.ConnectTo(svrIntf: _NfeStatusServico2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeStatusServico2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeStatusServico2.GetDefaultInterface: _NfeStatusServico2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeStatusServico2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeStatusServico2.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.Create: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_NfeStatusServico2_nfeCabecMsg) as _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
@@ -8172,6 +18078,61 @@ end;
 class function CoNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_NfeStatusServico2_nfeCabecMsg) as _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
+end;
+
+procedure TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{AC611412-3227-3DB5-A8AA-D2D90ECC7854}';
+    IntfIID:   '{6B4A35F9-18D4-3988-AE27-D1BF8901CB7F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_NfeStatusServico2_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeStatusServicoNF2CompletedEventHandler.Create: _nfeStatusServicoNF2CompletedEventHandler;
@@ -8184,6 +18145,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeStatusServicoNF2CompletedEventHandler) as _nfeStatusServicoNF2CompletedEventHandler;
 end;
 
+procedure TnfeStatusServicoNF2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{8132A150-6643-3F9B-8CE6-AFC0DEACC65E}';
+    IntfIID:   '{9618B41F-2613-31EC-93D6-68D3FFD06782}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeStatusServicoNF2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeStatusServicoNF2CompletedEventHandler;
+  end;
+end;
+
+procedure TnfeStatusServicoNF2CompletedEventHandler.ConnectTo(svrIntf: _nfeStatusServicoNF2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeStatusServicoNF2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeStatusServicoNF2CompletedEventHandler.GetDefaultInterface: _nfeStatusServicoNF2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeStatusServicoNF2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeStatusServicoNF2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeStatusServicoNF2CompletedEventArgs.Create: _nfeStatusServicoNF2CompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_nfeStatusServicoNF2CompletedEventArgs) as _nfeStatusServicoNF2CompletedEventArgs;
@@ -8192,6 +18208,61 @@ end;
 class function ConfeStatusServicoNF2CompletedEventArgs.CreateRemote(const MachineName: string): _nfeStatusServicoNF2CompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeStatusServicoNF2CompletedEventArgs) as _nfeStatusServicoNF2CompletedEventArgs;
+end;
+
+procedure TnfeStatusServicoNF2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{8DBD9E55-011B-31BC-91BF-5FDC15E4579C}';
+    IntfIID:   '{21E68297-62F4-35AC-9606-4C017785907C}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeStatusServicoNF2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeStatusServicoNF2CompletedEventArgs;
+  end;
+end;
+
+procedure TnfeStatusServicoNF2CompletedEventArgs.ConnectTo(svrIntf: _nfeStatusServicoNF2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeStatusServicoNF2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeStatusServicoNF2CompletedEventArgs.GetDefaultInterface: _nfeStatusServicoNF2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeStatusServicoNF2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeStatusServicoNF2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeRetRecepcao.Create: _NfeRetRecepcao;
@@ -8204,6 +18275,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeRetRecepcao) as _NfeRetRecepcao;
 end;
 
+procedure TNfeRetRecepcao.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{DC488BD2-E12E-38EC-9252-868F6702A783}';
+    IntfIID:   '{29C1714D-E041-3124-976C-10AADBDD15DB}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeRetRecepcao.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeRetRecepcao;
+  end;
+end;
+
+procedure TNfeRetRecepcao.ConnectTo(svrIntf: _NfeRetRecepcao);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeRetRecepcao.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeRetRecepcao.GetDefaultInterface: _NfeRetRecepcao;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeRetRecepcao.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeRetRecepcao.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeRetRecepcaoCompletedEventHandler.Create: _nfeRetRecepcaoCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_nfeRetRecepcaoCompletedEventHandler) as _nfeRetRecepcaoCompletedEventHandler;
@@ -8212,6 +18338,61 @@ end;
 class function ConfeRetRecepcaoCompletedEventHandler.CreateRemote(const MachineName: string): _nfeRetRecepcaoCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRetRecepcaoCompletedEventHandler) as _nfeRetRecepcaoCompletedEventHandler;
+end;
+
+procedure TnfeRetRecepcaoCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{408B45F6-64BA-39F7-AE6B-C6462117B9DC}';
+    IntfIID:   '{5EE325D1-1D19-3AF5-83D1-9DA952D234D6}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRetRecepcaoCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRetRecepcaoCompletedEventHandler;
+  end;
+end;
+
+procedure TnfeRetRecepcaoCompletedEventHandler.ConnectTo(svrIntf: _nfeRetRecepcaoCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRetRecepcaoCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRetRecepcaoCompletedEventHandler.GetDefaultInterface: _nfeRetRecepcaoCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRetRecepcaoCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRetRecepcaoCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeRetRecepcaoCompletedEventArgs.Create: _nfeRetRecepcaoCompletedEventArgs;
@@ -8224,6 +18405,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRetRecepcaoCompletedEventArgs) as _nfeRetRecepcaoCompletedEventArgs;
 end;
 
+procedure TnfeRetRecepcaoCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{D484361D-D384-306A-BB70-5FBF9225711F}';
+    IntfIID:   '{52638EF0-89F6-311D-9640-408815234E6D}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRetRecepcaoCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRetRecepcaoCompletedEventArgs;
+  end;
+end;
+
+procedure TnfeRetRecepcaoCompletedEventArgs.ConnectTo(svrIntf: _nfeRetRecepcaoCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRetRecepcaoCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRetRecepcaoCompletedEventArgs.GetDefaultInterface: _nfeRetRecepcaoCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRetRecepcaoCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRetRecepcaoCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeRetAutorizacao4.Create: _NfeRetAutorizacao4;
 begin
   Result := CreateComObject(CLASS_NfeRetAutorizacao4) as _NfeRetAutorizacao4;
@@ -8232,6 +18468,61 @@ end;
 class function CoNfeRetAutorizacao4.CreateRemote(const MachineName: string): _NfeRetAutorizacao4;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeRetAutorizacao4) as _NfeRetAutorizacao4;
+end;
+
+procedure TNfeRetAutorizacao4.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{C741741E-D5A7-37C0-92C0-0659B6206CEE}';
+    IntfIID:   '{4C79F101-A3CD-376E-BEA9-7C53F8C68661}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeRetAutorizacao4.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeRetAutorizacao4;
+  end;
+end;
+
+procedure TNfeRetAutorizacao4.ConnectTo(svrIntf: _NfeRetAutorizacao4);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeRetAutorizacao4.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeRetAutorizacao4.GetDefaultInterface: _NfeRetAutorizacao4;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeRetAutorizacao4.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeRetAutorizacao4.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.Create: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler;
@@ -8244,6 +18535,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler) as _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{1D2976BB-778B-3712-9D13-F84E8A5AB8FF}';
+    IntfIID:   '{079D1A09-D8C7-3D06-A8D9-A154C80EC8EE}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.Create: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs) as _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
@@ -8252,6 +18598,61 @@ end;
 class function CoNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs) as _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{AFCA6393-FCB9-3BE7-BB5D-0B02FA1F3AD5}';
+    IntfIID:   '{71D9CA06-9DBA-34CD-AA77-3ABCD217193D}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeRetRecepcao2.Create: _NfeRetRecepcao2;
@@ -8264,6 +18665,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeRetRecepcao2) as _NfeRetRecepcao2;
 end;
 
+procedure TNfeRetRecepcao2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{8A12913B-1D1E-3558-85AA-C82CB5823B27}';
+    IntfIID:   '{AEABD164-AA45-318C-B800-6D5FA595B2F0}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeRetRecepcao2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeRetRecepcao2;
+  end;
+end;
+
+procedure TNfeRetRecepcao2.ConnectTo(svrIntf: _NfeRetRecepcao2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeRetRecepcao2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeRetRecepcao2.GetDefaultInterface: _NfeRetRecepcao2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeRetRecepcao2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeRetRecepcao2.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.Create: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg) as _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
@@ -8272,6 +18728,61 @@ end;
 class function CoNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg) as _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
+end;
+
+procedure TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{14BC910F-7D57-3801-90C7-75E39530F5E7}';
+    IntfIID:   '{76ED1DB5-F83C-36E7-9331-B0008F4BE085}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeRetRecepcao2CompletedEventHandler.Create: _nfeRetRecepcao2CompletedEventHandler;
@@ -8284,6 +18795,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRetRecepcao2CompletedEventHandler) as _nfeRetRecepcao2CompletedEventHandler;
 end;
 
+procedure TnfeRetRecepcao2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E1BDAA6D-1A77-366C-9FAD-671BA0C9ADCF}';
+    IntfIID:   '{69DC057F-8959-3CA1-A104-5683819A6829}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRetRecepcao2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRetRecepcao2CompletedEventHandler;
+  end;
+end;
+
+procedure TnfeRetRecepcao2CompletedEventHandler.ConnectTo(svrIntf: _nfeRetRecepcao2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRetRecepcao2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRetRecepcao2CompletedEventHandler.GetDefaultInterface: _nfeRetRecepcao2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRetRecepcao2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRetRecepcao2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeRetRecepcao2CompletedEventArgs.Create: _nfeRetRecepcao2CompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_nfeRetRecepcao2CompletedEventArgs) as _nfeRetRecepcao2CompletedEventArgs;
@@ -8292,6 +18858,61 @@ end;
 class function ConfeRetRecepcao2CompletedEventArgs.CreateRemote(const MachineName: string): _nfeRetRecepcao2CompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRetRecepcao2CompletedEventArgs) as _nfeRetRecepcao2CompletedEventArgs;
+end;
+
+procedure TnfeRetRecepcao2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{8FF06D7B-1053-3347-8068-13BCC24B335A}';
+    IntfIID:   '{53A5D7DF-B1D2-32FF-AEB9-3CC89F81055B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRetRecepcao2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRetRecepcao2CompletedEventArgs;
+  end;
+end;
+
+procedure TnfeRetRecepcao2CompletedEventArgs.ConnectTo(svrIntf: _nfeRetRecepcao2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRetRecepcao2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRetRecepcao2CompletedEventArgs.GetDefaultInterface: _nfeRetRecepcao2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRetRecepcao2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRetRecepcao2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeRetAutorizacao.Create: _NfeRetAutorizacao;
@@ -8304,6 +18925,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeRetAutorizacao) as _NfeRetAutorizacao;
 end;
 
+procedure TNfeRetAutorizacao.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{6BB14362-88FF-3ECF-B80F-3440618A3FA6}';
+    IntfIID:   '{74F18FC4-37E4-3FBA-90BF-6243C0543891}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeRetAutorizacao.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeRetAutorizacao;
+  end;
+end;
+
+procedure TNfeRetAutorizacao.ConnectTo(svrIntf: _NfeRetAutorizacao);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeRetAutorizacao.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeRetAutorizacao.GetDefaultInterface: _NfeRetAutorizacao;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeRetAutorizacao.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeRetAutorizacao.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.Create: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg) as _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
@@ -8312,6 +18988,61 @@ end;
 class function CoNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg) as _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{55EAD601-5A89-37CA-8417-A68CF8D073C3}';
+    IntfIID:   '{5CFDFC31-3B2A-3962-9F2C-A68D5C76AF49}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.Create: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler;
@@ -8324,6 +19055,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler) as _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{C6C2E048-909C-3F61-B86C-198F31A6F73A}';
+    IntfIID:   '{746B546D-1D5F-31E1-BC46-BC9B872AB647}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.Create: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs) as _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
@@ -8332,6 +19118,61 @@ end;
 class function CoNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs) as _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{5BD815C9-7C8F-38F5-A58C-1BA1AA1573D1}';
+    IntfIID:   '{48F98F3E-782F-3FB3-B138-9A12EA525D2D}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeRecepcao.Create: _NfeRecepcao;
@@ -8344,6 +19185,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeRecepcao) as _NfeRecepcao;
 end;
 
+procedure TNfeRecepcao.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{855F5A48-E6C9-38FA-9E18-C8111B396197}';
+    IntfIID:   '{DE538643-5E8D-3332-B9B9-904DAAC618D7}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeRecepcao.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeRecepcao;
+  end;
+end;
+
+procedure TNfeRecepcao.ConnectTo(svrIntf: _NfeRecepcao);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeRecepcao.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeRecepcao.GetDefaultInterface: _NfeRecepcao;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeRecepcao.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeRecepcao.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeRecepcaoLoteCompletedEventHandler.Create: _nfeRecepcaoLoteCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_nfeRecepcaoLoteCompletedEventHandler) as _nfeRecepcaoLoteCompletedEventHandler;
@@ -8352,6 +19248,61 @@ end;
 class function ConfeRecepcaoLoteCompletedEventHandler.CreateRemote(const MachineName: string): _nfeRecepcaoLoteCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRecepcaoLoteCompletedEventHandler) as _nfeRecepcaoLoteCompletedEventHandler;
+end;
+
+procedure TnfeRecepcaoLoteCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{48E35B64-68A2-33A9-AFF6-B2A6244C411B}';
+    IntfIID:   '{F1D5B1D8-1419-3114-AA14-0F971991EC2B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRecepcaoLoteCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRecepcaoLoteCompletedEventHandler;
+  end;
+end;
+
+procedure TnfeRecepcaoLoteCompletedEventHandler.ConnectTo(svrIntf: _nfeRecepcaoLoteCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRecepcaoLoteCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRecepcaoLoteCompletedEventHandler.GetDefaultInterface: _nfeRecepcaoLoteCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRecepcaoLoteCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRecepcaoLoteCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeRecepcaoLoteCompletedEventArgs.Create: _nfeRecepcaoLoteCompletedEventArgs;
@@ -8364,6 +19315,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRecepcaoLoteCompletedEventArgs) as _nfeRecepcaoLoteCompletedEventArgs;
 end;
 
+procedure TnfeRecepcaoLoteCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{82F0CDBC-89B5-3ED2-AC2B-71ECD2810CB1}';
+    IntfIID:   '{31C5B9C1-42B3-377D-8471-A5FF29B3C7CA}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRecepcaoLoteCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRecepcaoLoteCompletedEventArgs;
+  end;
+end;
+
+procedure TnfeRecepcaoLoteCompletedEventArgs.ConnectTo(svrIntf: _nfeRecepcaoLoteCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRecepcaoLoteCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRecepcaoLoteCompletedEventArgs.GetDefaultInterface: _nfeRecepcaoLoteCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRecepcaoLoteCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRecepcaoLoteCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoRecepcaoEvento4.Create: _RecepcaoEvento4;
 begin
   Result := CreateComObject(CLASS_RecepcaoEvento4) as _RecepcaoEvento4;
@@ -8372,6 +19378,61 @@ end;
 class function CoRecepcaoEvento4.CreateRemote(const MachineName: string): _RecepcaoEvento4;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_RecepcaoEvento4) as _RecepcaoEvento4;
+end;
+
+procedure TRecepcaoEvento4.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{DB472EBE-9E5A-3330-9CF5-A4F9DF2787C2}';
+    IntfIID:   '{F4F5B4D3-481B-30D5-8EEA-C3AB9A7CDF58}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TRecepcaoEvento4.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _RecepcaoEvento4;
+  end;
+end;
+
+procedure TRecepcaoEvento4.ConnectTo(svrIntf: _RecepcaoEvento4);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TRecepcaoEvento4.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TRecepcaoEvento4.GetDefaultInterface: _RecepcaoEvento4;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TRecepcaoEvento4.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TRecepcaoEvento4.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Create: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
@@ -8384,6 +19445,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler) as _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{004A9332-E728-33FF-B3F8-0AA9DAF3C557}';
+    IntfIID:   '{C1F6C8F0-E495-34FD-A4C8-5D68469DA6C1}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Create: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs) as _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
@@ -8392,6 +19508,61 @@ end;
 class function CoNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs) as _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{4E5A4256-AF01-3EC8-BE78-28FD03752E4E}';
+    IntfIID:   '{E37A39D1-924C-32BB-9AFC-5DE8F2B807D6}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeAutorizacao4.Create: _NfeAutorizacao4;
@@ -8404,6 +19575,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeAutorizacao4) as _NfeAutorizacao4;
 end;
 
+procedure TNfeAutorizacao4.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{78BA8740-2F86-31AB-9059-1AAD3F4034FE}';
+    IntfIID:   '{2C803B47-1F06-3066-825D-AF0AD6D766C7}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeAutorizacao4.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeAutorizacao4;
+  end;
+end;
+
+procedure TNfeAutorizacao4.ConnectTo(svrIntf: _NfeAutorizacao4);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeAutorizacao4.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeAutorizacao4.GetDefaultInterface: _NfeAutorizacao4;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeAutorizacao4.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeAutorizacao4.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.Create: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler) as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
@@ -8412,6 +19638,61 @@ end;
 class function CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler) as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{894F0677-E01D-3D4D-9F44-6D81FDBB9449}';
+    IntfIID:   '{8E6348E8-97A6-3920-B2F3-2BB367C209EF}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.Create: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs;
@@ -8424,6 +19705,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs) as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{74DF6B1C-248E-3EE2-9596-9977A2B437B2}';
+    IntfIID:   '{685D7126-E14B-3CA2-9183-8E17B7592B66}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.Create: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler) as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
@@ -8432,6 +19768,61 @@ end;
 class function CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler) as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{7E24F1CD-D14A-39BB-A105-F04927C32BFE}';
+    IntfIID:   '{87D24EC0-C114-3AAB-BB7E-A9A1C95E24E1}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.Create: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs;
@@ -8444,6 +19835,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs) as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{8DB2048B-8E34-3247-B43D-7553AB6E407D}';
+    IntfIID:   '{58AB6DF1-62DC-3A71-B916-8140B827F199}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeRecepcao2.Create: _NfeRecepcao2;
 begin
   Result := CreateComObject(CLASS_NfeRecepcao2) as _NfeRecepcao2;
@@ -8452,6 +19898,61 @@ end;
 class function CoNfeRecepcao2.CreateRemote(const MachineName: string): _NfeRecepcao2;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeRecepcao2) as _NfeRecepcao2;
+end;
+
+procedure TNfeRecepcao2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{FC677C30-5F28-3D7C-8A87-7BA5A403B297}';
+    IntfIID:   '{D3C36D40-3C5B-347C-A021-71EE970E29B8}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeRecepcao2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeRecepcao2;
+  end;
+end;
+
+procedure TNfeRecepcao2.ConnectTo(svrIntf: _NfeRecepcao2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeRecepcao2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeRecepcao2.GetDefaultInterface: _NfeRecepcao2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeRecepcao2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeRecepcao2.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.Create: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg;
@@ -8464,6 +19965,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_NFeRecepcao2_nfeCabecMsg) as _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg;
 end;
 
+procedure TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{FA57521D-874A-3B7C-94FB-A757D7C799CB}';
+    IntfIID:   '{6E1B37DC-096C-3AC9-9E86-87BEFAFFD0D1}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_NFeRecepcao2_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeRecepcaoLote2CompletedEventHandler.Create: _nfeRecepcaoLote2CompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_nfeRecepcaoLote2CompletedEventHandler) as _nfeRecepcaoLote2CompletedEventHandler;
@@ -8472,6 +20028,61 @@ end;
 class function ConfeRecepcaoLote2CompletedEventHandler.CreateRemote(const MachineName: string): _nfeRecepcaoLote2CompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRecepcaoLote2CompletedEventHandler) as _nfeRecepcaoLote2CompletedEventHandler;
+end;
+
+procedure TnfeRecepcaoLote2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{2619F107-EEDB-3E2F-AE85-810DDC63CB29}';
+    IntfIID:   '{7327A3A5-DFD2-3C02-8D8D-F039C8B50C8B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRecepcaoLote2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRecepcaoLote2CompletedEventHandler;
+  end;
+end;
+
+procedure TnfeRecepcaoLote2CompletedEventHandler.ConnectTo(svrIntf: _nfeRecepcaoLote2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRecepcaoLote2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRecepcaoLote2CompletedEventHandler.GetDefaultInterface: _nfeRecepcaoLote2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRecepcaoLote2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRecepcaoLote2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeRecepcaoLote2CompletedEventArgs.Create: _nfeRecepcaoLote2CompletedEventArgs;
@@ -8484,6 +20095,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeRecepcaoLote2CompletedEventArgs) as _nfeRecepcaoLote2CompletedEventArgs;
 end;
 
+procedure TnfeRecepcaoLote2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{961817A9-402C-337A-B604-E25F49E15BD2}';
+    IntfIID:   '{E239ACD2-F686-34DE-A7A9-76422F5C5ADD}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeRecepcaoLote2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeRecepcaoLote2CompletedEventArgs;
+  end;
+end;
+
+procedure TnfeRecepcaoLote2CompletedEventArgs.ConnectTo(svrIntf: _nfeRecepcaoLote2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeRecepcaoLote2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeRecepcaoLote2CompletedEventArgs.GetDefaultInterface: _nfeRecepcaoLote2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeRecepcaoLote2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeRecepcaoLote2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeInutilizacao.Create: _NfeInutilizacao;
 begin
   Result := CreateComObject(CLASS_NfeInutilizacao) as _NfeInutilizacao;
@@ -8492,6 +20158,61 @@ end;
 class function CoNfeInutilizacao.CreateRemote(const MachineName: string): _NfeInutilizacao;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeInutilizacao) as _NfeInutilizacao;
+end;
+
+procedure TNfeInutilizacao.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{8B7133C0-69CF-3B0A-AC33-E507E985E874}';
+    IntfIID:   '{35517E9C-12EA-3111-A76E-E218DF6D935B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeInutilizacao.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeInutilizacao;
+  end;
+end;
+
+procedure TNfeInutilizacao.ConnectTo(svrIntf: _NfeInutilizacao);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeInutilizacao.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeInutilizacao.GetDefaultInterface: _NfeInutilizacao;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeInutilizacao.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeInutilizacao.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.Create: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler;
@@ -8504,6 +20225,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler) as _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{B7286375-2CF8-3B31-B1D5-1EF2E9260675}';
+    IntfIID:   '{942DD408-D3BC-3FBC-BEA1-678E60183CF1}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.Create: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs) as _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
@@ -8512,6 +20288,61 @@ end;
 class function CoNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs) as _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{B004706C-D3D8-342F-9F7F-BBFD56DDC762}';
+    IntfIID:   '{40048553-A84E-3881-8475-6C4559CC6A63}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeInutilizacao4.Create: _NfeInutilizacao4;
@@ -8524,6 +20355,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeInutilizacao4) as _NfeInutilizacao4;
 end;
 
+procedure TNfeInutilizacao4.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{23D51D09-B159-37F4-9C3B-7133987909B5}';
+    IntfIID:   '{64CAD185-EF36-32AC-842A-9DBCF4BC25E0}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeInutilizacao4.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeInutilizacao4;
+  end;
+end;
+
+procedure TNfeInutilizacao4.ConnectTo(svrIntf: _NfeInutilizacao4);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeInutilizacao4.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeInutilizacao4.GetDefaultInterface: _NfeInutilizacao4;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeInutilizacao4.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeInutilizacao4.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.Create: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler) as _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
@@ -8532,6 +20418,61 @@ end;
 class function CoNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler) as _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{7809EF11-94A1-385E-9215-9193FA17C386}';
+    IntfIID:   '{ECAFF543-D409-3609-9BE2-7F1A98EAB614}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.Create: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs;
@@ -8544,6 +20485,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs) as _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{11BB3EF5-6696-3737-8E89-DF71C61BB9A9}';
+    IntfIID:   '{A897C0AD-FF7C-3CE1-AA50-F54B436A20DF}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeInutilizacao2.Create: _NfeInutilizacao2;
 begin
   Result := CreateComObject(CLASS_NfeInutilizacao2) as _NfeInutilizacao2;
@@ -8552,6 +20548,61 @@ end;
 class function CoNfeInutilizacao2.CreateRemote(const MachineName: string): _NfeInutilizacao2;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeInutilizacao2) as _NfeInutilizacao2;
+end;
+
+procedure TNfeInutilizacao2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E0644064-138C-319A-84C7-AFF2DCC99F92}';
+    IntfIID:   '{3878A73C-3F08-38CA-8925-DC471E67E388}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeInutilizacao2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeInutilizacao2;
+  end;
+end;
+
+procedure TNfeInutilizacao2.ConnectTo(svrIntf: _NfeInutilizacao2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeInutilizacao2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeInutilizacao2.GetDefaultInterface: _NfeInutilizacao2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeInutilizacao2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeInutilizacao2.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.Create: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg;
@@ -8564,6 +20615,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg) as _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg;
 end;
 
+procedure TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{B5A55B3B-5931-3A57-80DE-37002C7545DE}';
+    IntfIID:   '{60C0C3D6-0A6D-3744-99A5-FEC32FEF6FE8}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_nfeinutilizacao2_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeInutilizacaoNF2CompletedEventHandler.Create: _nfeInutilizacaoNF2CompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_nfeInutilizacaoNF2CompletedEventHandler) as _nfeInutilizacaoNF2CompletedEventHandler;
@@ -8572,6 +20678,61 @@ end;
 class function ConfeInutilizacaoNF2CompletedEventHandler.CreateRemote(const MachineName: string): _nfeInutilizacaoNF2CompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeInutilizacaoNF2CompletedEventHandler) as _nfeInutilizacaoNF2CompletedEventHandler;
+end;
+
+procedure TnfeInutilizacaoNF2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{9D46AE51-ECC3-3D1A-8974-45DE1E39F933}';
+    IntfIID:   '{6CC16DF9-D142-3334-B7A8-8DCEEE9A0D34}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeInutilizacaoNF2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeInutilizacaoNF2CompletedEventHandler;
+  end;
+end;
+
+procedure TnfeInutilizacaoNF2CompletedEventHandler.ConnectTo(svrIntf: _nfeInutilizacaoNF2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeInutilizacaoNF2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeInutilizacaoNF2CompletedEventHandler.GetDefaultInterface: _nfeInutilizacaoNF2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeInutilizacaoNF2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeInutilizacaoNF2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeInutilizacaoNF2CompletedEventArgs.Create: _nfeInutilizacaoNF2CompletedEventArgs;
@@ -8584,6 +20745,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeInutilizacaoNF2CompletedEventArgs) as _nfeInutilizacaoNF2CompletedEventArgs;
 end;
 
+procedure TnfeInutilizacaoNF2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{A27CEF32-50C9-3D44-8116-C040B8ED136C}';
+    IntfIID:   '{EA931493-D22B-322B-B53C-ECA07F22E259}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeInutilizacaoNF2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeInutilizacaoNF2CompletedEventArgs;
+  end;
+end;
+
+procedure TnfeInutilizacaoNF2CompletedEventArgs.ConnectTo(svrIntf: _nfeInutilizacaoNF2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeInutilizacaoNF2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeInutilizacaoNF2CompletedEventArgs.GetDefaultInterface: _nfeInutilizacaoNF2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeInutilizacaoNF2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeInutilizacaoNF2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeConsulta.Create: _NfeConsulta;
 begin
   Result := CreateComObject(CLASS_NfeConsulta) as _NfeConsulta;
@@ -8592,6 +20808,61 @@ end;
 class function CoNfeConsulta.CreateRemote(const MachineName: string): _NfeConsulta;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeConsulta) as _NfeConsulta;
+end;
+
+procedure TNfeConsulta.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{19629518-F378-30C1-9BC9-99927C3BD312}';
+    IntfIID:   '{AD546630-2D62-31A7-B88C-8F24B3751AFB}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeConsulta.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeConsulta;
+  end;
+end;
+
+procedure TNfeConsulta.ConnectTo(svrIntf: _NfeConsulta);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeConsulta.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeConsulta.GetDefaultInterface: _NfeConsulta;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeConsulta.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeConsulta.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.Create: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler;
@@ -8604,6 +20875,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler) as _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{FD476B2C-483F-34E6-9A17-7C4115C064E9}';
+    IntfIID:   '{590B4993-8FA7-3753-8137-1AB99107BF66}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.Create: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs) as _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
@@ -8612,6 +20938,61 @@ end;
 class function CoNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs) as _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{286ADB41-627D-387F-A41D-3D9A3B3021FF}';
+    IntfIID:   '{9880F2F5-7706-3B17-9BED-7A42256F2DF4}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeConsultaDest.Create: _NfeConsultaDest;
@@ -8624,6 +21005,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeConsultaDest) as _NfeConsultaDest;
 end;
 
+procedure TNfeConsultaDest.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{DBD46AFB-7913-3084-A6C1-CC5CA0E2403D}';
+    IntfIID:   '{7F20D4C6-938B-33D7-A4CF-82117BB0CBFF}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeConsultaDest.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeConsultaDest;
+  end;
+end;
+
+procedure TNfeConsultaDest.ConnectTo(svrIntf: _NfeConsultaDest);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeConsultaDest.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeConsultaDest.GetDefaultInterface: _NfeConsultaDest;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeConsultaDest.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeConsultaDest.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.Create: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfeConsultaDest_nfeCabecMsg) as _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
@@ -8632,6 +21068,61 @@ end;
 class function CoNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeConsultaDest_nfeCabecMsg) as _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{11A7545F-5EEE-321E-835A-FEAD12B24944}';
+    IntfIID:   '{A72E499E-5C3C-375D-BA03-1BD21D247415}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_nfeConsultaDest_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeConsultaNFDestCompletedEventHandler.Create: _nfeConsultaNFDestCompletedEventHandler;
@@ -8644,6 +21135,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeConsultaNFDestCompletedEventHandler) as _nfeConsultaNFDestCompletedEventHandler;
 end;
 
+procedure TnfeConsultaNFDestCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{071A9347-9C18-3651-89C3-2792C410B1FA}';
+    IntfIID:   '{5D25EC27-0289-3F8F-8272-4DDA64900EC5}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeConsultaNFDestCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeConsultaNFDestCompletedEventHandler;
+  end;
+end;
+
+procedure TnfeConsultaNFDestCompletedEventHandler.ConnectTo(svrIntf: _nfeConsultaNFDestCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeConsultaNFDestCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeConsultaNFDestCompletedEventHandler.GetDefaultInterface: _nfeConsultaNFDestCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeConsultaNFDestCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeConsultaNFDestCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeConsultaNFDestCompletedEventArgs.Create: _nfeConsultaNFDestCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_nfeConsultaNFDestCompletedEventArgs) as _nfeConsultaNFDestCompletedEventArgs;
@@ -8652,6 +21198,61 @@ end;
 class function ConfeConsultaNFDestCompletedEventArgs.CreateRemote(const MachineName: string): _nfeConsultaNFDestCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeConsultaNFDestCompletedEventArgs) as _nfeConsultaNFDestCompletedEventArgs;
+end;
+
+procedure TnfeConsultaNFDestCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{10C71B39-4276-301E-B178-07545F687565}';
+    IntfIID:   '{BA1F1EA0-DEE6-37B4-8275-C09596C02A5F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeConsultaNFDestCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeConsultaNFDestCompletedEventArgs;
+  end;
+end;
+
+procedure TnfeConsultaNFDestCompletedEventArgs.ConnectTo(svrIntf: _nfeConsultaNFDestCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeConsultaNFDestCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeConsultaNFDestCompletedEventArgs.GetDefaultInterface: _nfeConsultaNFDestCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeConsultaNFDestCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeConsultaNFDestCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeConsulta2.Create: _NfeConsulta2;
@@ -8664,6 +21265,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeConsulta2) as _NfeConsulta2;
 end;
 
+procedure TNfeConsulta2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{A5976F22-2A03-3471-8E0E-E4E3951BF446}';
+    IntfIID:   '{2C3E37E8-7C01-3D56-86F2-9A0805E612CD}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeConsulta2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeConsulta2;
+  end;
+end;
+
+procedure TNfeConsulta2.ConnectTo(svrIntf: _NfeConsulta2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeConsulta2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeConsulta2.GetDefaultInterface: _NfeConsulta2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeConsulta2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeConsulta2.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_NfeConsulta2_nfeCabecMsg.Create: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_NfeConsulta2_nfeCabecMsg) as _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
@@ -8672,6 +21328,61 @@ end;
 class function CoNFe_Util_2G_NfeConsulta2_nfeCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_NfeConsulta2_nfeCabecMsg) as _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
+end;
+
+procedure TNFe_Util_2G_NfeConsulta2_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{4019E0C7-65C3-3313-A8A7-D43DC637C292}';
+    IntfIID:   '{17B323C3-4AD6-3BB4-97E7-4776AF6DD546}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_NfeConsulta2_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_NfeConsulta2_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_NfeConsulta2_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_NfeConsulta2_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_NfeConsulta2_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_NfeConsulta2_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_NfeConsulta2_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeConsultaNF2CompletedEventHandler.Create: _nfeConsultaNF2CompletedEventHandler;
@@ -8684,6 +21395,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeConsultaNF2CompletedEventHandler) as _nfeConsultaNF2CompletedEventHandler;
 end;
 
+procedure TnfeConsultaNF2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{70BB947B-13E7-31E8-9659-F944F6A88B37}';
+    IntfIID:   '{67CA954D-142D-372A-9543-1F8E7555F6E8}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeConsultaNF2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeConsultaNF2CompletedEventHandler;
+  end;
+end;
+
+procedure TnfeConsultaNF2CompletedEventHandler.ConnectTo(svrIntf: _nfeConsultaNF2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeConsultaNF2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeConsultaNF2CompletedEventHandler.GetDefaultInterface: _nfeConsultaNF2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeConsultaNF2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeConsultaNF2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeConsultaNF2CompletedEventArgs.Create: _nfeConsultaNF2CompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_nfeConsultaNF2CompletedEventArgs) as _nfeConsultaNF2CompletedEventArgs;
@@ -8692,6 +21458,61 @@ end;
 class function ConfeConsultaNF2CompletedEventArgs.CreateRemote(const MachineName: string): _nfeConsultaNF2CompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeConsultaNF2CompletedEventArgs) as _nfeConsultaNF2CompletedEventArgs;
+end;
+
+procedure TnfeConsultaNF2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E819489E-5F63-36EB-98EB-9DC1C894FA56}';
+    IntfIID:   '{6041F2A3-BF4A-3454-99D1-A3D4F74ACBD6}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeConsultaNF2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeConsultaNF2CompletedEventArgs;
+  end;
+end;
+
+procedure TnfeConsultaNF2CompletedEventArgs.ConnectTo(svrIntf: _nfeConsultaNF2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeConsultaNF2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeConsultaNF2CompletedEventArgs.GetDefaultInterface: _nfeConsultaNF2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeConsultaNF2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeConsultaNF2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeCancelamento.Create: _NfeCancelamento;
@@ -8704,6 +21525,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeCancelamento) as _NfeCancelamento;
 end;
 
+procedure TNfeCancelamento.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{94FA1C52-3611-38B7-B6AD-7AB356F8FBF5}';
+    IntfIID:   '{35774BEA-D9A9-34CD-9F41-23B6ADA5C2D4}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeCancelamento.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeCancelamento;
+  end;
+end;
+
+procedure TNfeCancelamento.ConnectTo(svrIntf: _NfeCancelamento);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeCancelamento.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeCancelamento.GetDefaultInterface: _NfeCancelamento;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeCancelamento.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeCancelamento.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeCancelamentoNFCompletedEventHandler.Create: _nfeCancelamentoNFCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_nfeCancelamentoNFCompletedEventHandler) as _nfeCancelamentoNFCompletedEventHandler;
@@ -8712,6 +21588,61 @@ end;
 class function ConfeCancelamentoNFCompletedEventHandler.CreateRemote(const MachineName: string): _nfeCancelamentoNFCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeCancelamentoNFCompletedEventHandler) as _nfeCancelamentoNFCompletedEventHandler;
+end;
+
+procedure TnfeCancelamentoNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{068A14BA-F823-3209-A726-33878D0BDA49}';
+    IntfIID:   '{550C3653-89E8-3DB4-AFDC-EDBD1607CB8E}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeCancelamentoNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeCancelamentoNFCompletedEventHandler;
+  end;
+end;
+
+procedure TnfeCancelamentoNFCompletedEventHandler.ConnectTo(svrIntf: _nfeCancelamentoNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeCancelamentoNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeCancelamentoNFCompletedEventHandler.GetDefaultInterface: _nfeCancelamentoNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeCancelamentoNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeCancelamentoNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeCancelamentoNFCompletedEventArgs.Create: _nfeCancelamentoNFCompletedEventArgs;
@@ -8724,6 +21655,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeCancelamentoNFCompletedEventArgs) as _nfeCancelamentoNFCompletedEventArgs;
 end;
 
+procedure TnfeCancelamentoNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{063FC518-8564-3106-B0B3-01EB7BD73D50}';
+    IntfIID:   '{C3D2F062-A98E-3AF4-AD50-3B03C87D8C97}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeCancelamentoNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeCancelamentoNFCompletedEventArgs;
+  end;
+end;
+
+procedure TnfeCancelamentoNFCompletedEventArgs.ConnectTo(svrIntf: _nfeCancelamentoNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeCancelamentoNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeCancelamentoNFCompletedEventArgs.GetDefaultInterface: _nfeCancelamentoNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeCancelamentoNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeCancelamentoNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeCancelamento2.Create: _NfeCancelamento2;
 begin
   Result := CreateComObject(CLASS_NfeCancelamento2) as _NfeCancelamento2;
@@ -8732,6 +21718,61 @@ end;
 class function CoNfeCancelamento2.CreateRemote(const MachineName: string): _NfeCancelamento2;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeCancelamento2) as _NfeCancelamento2;
+end;
+
+procedure TNfeCancelamento2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{FF92D422-E944-31CE-8C4C-F28DE24CD04E}';
+    IntfIID:   '{C7B8E17E-9FA5-3388-B729-E0AB5A813F63}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeCancelamento2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeCancelamento2;
+  end;
+end;
+
+procedure TNfeCancelamento2.ConnectTo(svrIntf: _NfeCancelamento2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeCancelamento2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeCancelamento2.GetDefaultInterface: _NfeCancelamento2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeCancelamento2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeCancelamento2.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.Create: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg;
@@ -8744,6 +21785,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_NfeCancelamento2_nfeCabecMsg) as _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg;
 end;
 
+procedure TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{71DD121A-7802-3587-9801-585AAC9A1B45}';
+    IntfIID:   '{962317F8-09A4-33C6-920B-76546E2381B5}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_NfeCancelamento2_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeCancelamentoNF2CompletedEventHandler.Create: _nfeCancelamentoNF2CompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_nfeCancelamentoNF2CompletedEventHandler) as _nfeCancelamentoNF2CompletedEventHandler;
@@ -8752,6 +21848,61 @@ end;
 class function ConfeCancelamentoNF2CompletedEventHandler.CreateRemote(const MachineName: string): _nfeCancelamentoNF2CompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeCancelamentoNF2CompletedEventHandler) as _nfeCancelamentoNF2CompletedEventHandler;
+end;
+
+procedure TnfeCancelamentoNF2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{D78C2B84-6D2B-35AD-836F-A90A18CB7E1A}';
+    IntfIID:   '{138D31DD-2D83-397B-86D8-0520828E013F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeCancelamentoNF2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeCancelamentoNF2CompletedEventHandler;
+  end;
+end;
+
+procedure TnfeCancelamentoNF2CompletedEventHandler.ConnectTo(svrIntf: _nfeCancelamentoNF2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeCancelamentoNF2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeCancelamentoNF2CompletedEventHandler.GetDefaultInterface: _nfeCancelamentoNF2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeCancelamentoNF2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeCancelamentoNF2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeCancelamentoNF2CompletedEventArgs.Create: _nfeCancelamentoNF2CompletedEventArgs;
@@ -8764,6 +21915,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeCancelamentoNF2CompletedEventArgs) as _nfeCancelamentoNF2CompletedEventArgs;
 end;
 
+procedure TnfeCancelamentoNF2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{67B293D5-71E4-38F3-8474-7DC3121BA4BC}';
+    IntfIID:   '{5831B877-179D-3422-AA72-347E97E2A92B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeCancelamentoNF2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeCancelamentoNF2CompletedEventArgs;
+  end;
+end;
+
+procedure TnfeCancelamentoNF2CompletedEventArgs.ConnectTo(svrIntf: _nfeCancelamentoNF2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeCancelamentoNF2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeCancelamentoNF2CompletedEventArgs.GetDefaultInterface: _nfeCancelamentoNF2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeCancelamentoNF2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeCancelamentoNF2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeDownloadNF.Create: _NfeDownloadNF;
 begin
   Result := CreateComObject(CLASS_NfeDownloadNF) as _NfeDownloadNF;
@@ -8772,6 +21978,61 @@ end;
 class function CoNfeDownloadNF.CreateRemote(const MachineName: string): _NfeDownloadNF;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeDownloadNF) as _NfeDownloadNF;
+end;
+
+procedure TNfeDownloadNF.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{0DDF8B41-D406-349A-81DE-DD83E5102260}';
+    IntfIID:   '{BD879522-006D-30A0-AA19-53D58AA627FF}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeDownloadNF.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeDownloadNF;
+  end;
+end;
+
+procedure TNfeDownloadNF.ConnectTo(svrIntf: _NfeDownloadNF);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeDownloadNF.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeDownloadNF.GetDefaultInterface: _NfeDownloadNF;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeDownloadNF.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeDownloadNF.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfeDownload_nfeCabecMsg.Create: _NFe_Util_2G_nfeDownload_nfeCabecMsg;
@@ -8784,6 +22045,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfeDownload_nfeCabecMsg) as _NFe_Util_2G_nfeDownload_nfeCabecMsg;
 end;
 
+procedure TNFe_Util_2G_nfeDownload_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{B9D5F792-B956-3756-8B68-F1296E0A4F4C}';
+    IntfIID:   '{383D9AD7-1F2A-3A27-B9D1-6AE6782185F1}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfeDownload_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfeDownload_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfeDownload_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_nfeDownload_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfeDownload_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfeDownload_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_nfeDownload_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfeDownload_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfeDownload_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeDownloadNFCompletedEventHandler.Create: _nfeDownloadNFCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_nfeDownloadNFCompletedEventHandler) as _nfeDownloadNFCompletedEventHandler;
@@ -8792,6 +22108,61 @@ end;
 class function ConfeDownloadNFCompletedEventHandler.CreateRemote(const MachineName: string): _nfeDownloadNFCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeDownloadNFCompletedEventHandler) as _nfeDownloadNFCompletedEventHandler;
+end;
+
+procedure TnfeDownloadNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{87489B89-93B1-35C9-9D7A-A165301AC4A2}';
+    IntfIID:   '{95BEC22F-6CC7-3E42-A511-A33302CE1DA8}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeDownloadNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeDownloadNFCompletedEventHandler;
+  end;
+end;
+
+procedure TnfeDownloadNFCompletedEventHandler.ConnectTo(svrIntf: _nfeDownloadNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeDownloadNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeDownloadNFCompletedEventHandler.GetDefaultInterface: _nfeDownloadNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeDownloadNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeDownloadNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeDownloadNFCompletedEventArgs.Create: _nfeDownloadNFCompletedEventArgs;
@@ -8804,6 +22175,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeDownloadNFCompletedEventArgs) as _nfeDownloadNFCompletedEventArgs;
 end;
 
+procedure TnfeDownloadNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{B986B6E6-3ADA-31A5-BA6E-4860AA6F7A2B}';
+    IntfIID:   '{7EC61AA5-05E6-3F75-B843-DCA26F6AEA00}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeDownloadNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeDownloadNFCompletedEventArgs;
+  end;
+end;
+
+procedure TnfeDownloadNFCompletedEventArgs.ConnectTo(svrIntf: _nfeDownloadNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeDownloadNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeDownloadNFCompletedEventArgs.GetDefaultInterface: _nfeDownloadNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeDownloadNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeDownloadNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFeDistribuicaoDFe.Create: _NFeDistribuicaoDFe;
 begin
   Result := CreateComObject(CLASS_NFeDistribuicaoDFe) as _NFeDistribuicaoDFe;
@@ -8812,6 +22238,61 @@ end;
 class function CoNFeDistribuicaoDFe.CreateRemote(const MachineName: string): _NFeDistribuicaoDFe;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFeDistribuicaoDFe) as _NFeDistribuicaoDFe;
+end;
+
+procedure TNFeDistribuicaoDFe.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{6C26DC87-8A50-3940-9A33-D95A994D3AE2}';
+    IntfIID:   '{F46AB983-1AF5-35C6-AB98-2ECEAC2FA2F3}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFeDistribuicaoDFe.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFeDistribuicaoDFe;
+  end;
+end;
+
+procedure TNFeDistribuicaoDFe.ConnectTo(svrIntf: _NFeDistribuicaoDFe);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFeDistribuicaoDFe.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFeDistribuicaoDFe.GetDefaultInterface: _NFeDistribuicaoDFe;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFeDistribuicaoDFe.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFeDistribuicaoDFe.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function ConfeDistDFeInteresseCompletedEventHandler.Create: _nfeDistDFeInteresseCompletedEventHandler;
@@ -8824,6 +22305,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeDistDFeInteresseCompletedEventHandler) as _nfeDistDFeInteresseCompletedEventHandler;
 end;
 
+procedure TnfeDistDFeInteresseCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{15D7C748-EA67-33A2-A66D-7407334D8132}';
+    IntfIID:   '{4A4FC33B-6727-3B30-98FF-60047B861054}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeDistDFeInteresseCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeDistDFeInteresseCompletedEventHandler;
+  end;
+end;
+
+procedure TnfeDistDFeInteresseCompletedEventHandler.ConnectTo(svrIntf: _nfeDistDFeInteresseCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeDistDFeInteresseCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeDistDFeInteresseCompletedEventHandler.GetDefaultInterface: _nfeDistDFeInteresseCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeDistDFeInteresseCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeDistDFeInteresseCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function ConfeDistDFeInteresseCompletedEventArgs.Create: _nfeDistDFeInteresseCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_nfeDistDFeInteresseCompletedEventArgs) as _nfeDistDFeInteresseCompletedEventArgs;
@@ -8832,6 +22368,61 @@ end;
 class function ConfeDistDFeInteresseCompletedEventArgs.CreateRemote(const MachineName: string): _nfeDistDFeInteresseCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_nfeDistDFeInteresseCompletedEventArgs) as _nfeDistDFeInteresseCompletedEventArgs;
+end;
+
+procedure TnfeDistDFeInteresseCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E6F91BFB-0BA3-3A7F-A9FD-EF5BFB52784C}';
+    IntfIID:   '{C16547EA-9661-3044-B4AA-580EC81F0296}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TnfeDistDFeInteresseCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _nfeDistDFeInteresseCompletedEventArgs;
+  end;
+end;
+
+procedure TnfeDistDFeInteresseCompletedEventArgs.ConnectTo(svrIntf: _nfeDistDFeInteresseCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TnfeDistDFeInteresseCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TnfeDistDFeInteresseCompletedEventArgs.GetDefaultInterface: _nfeDistDFeInteresseCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TnfeDistDFeInteresseCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TnfeDistDFeInteresseCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNfeConsulta4.Create: _NfeConsulta4;
@@ -8844,6 +22435,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeConsulta4) as _NfeConsulta4;
 end;
 
+procedure TNfeConsulta4.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{D7722E7A-1DDE-37B7-AAB9-30CA140C1876}';
+    IntfIID:   '{49CDF06B-1EDE-3B09-B14C-3E3853626861}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeConsulta4.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeConsulta4;
+  end;
+end;
+
+procedure TNfeConsulta4.ConnectTo(svrIntf: _NfeConsulta4);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeConsulta4.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeConsulta4.GetDefaultInterface: _NfeConsulta4;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeConsulta4.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeConsulta4.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.Create: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler) as _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
@@ -8852,6 +22498,61 @@ end;
 class function CoNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler) as _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{2BC40C23-C022-3251-8B9B-21D5A7817322}';
+    IntfIID:   '{85158FAA-94A3-3E46-922F-AB00B4448983}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.Create: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs;
@@ -8864,6 +22565,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs) as _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{84C878E8-414D-3188-8548-2F9D4CFB9720}';
+    IntfIID:   '{1D15F3CA-81BF-39B4-9178-C2332065E840}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNfeStatusServico4.Create: _NfeStatusServico4;
 begin
   Result := CreateComObject(CLASS_NfeStatusServico4) as _NfeStatusServico4;
@@ -8872,6 +22628,61 @@ end;
 class function CoNfeStatusServico4.CreateRemote(const MachineName: string): _NfeStatusServico4;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NfeStatusServico4) as _NfeStatusServico4;
+end;
+
+procedure TNfeStatusServico4.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{9D5342A5-28FB-3348-9A50-7772638DB9A9}';
+    IntfIID:   '{9492D1AB-08E1-38F0-9981-31E037A0D601}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNfeStatusServico4.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NfeStatusServico4;
+  end;
+end;
+
+procedure TNfeStatusServico4.ConnectTo(svrIntf: _NfeStatusServico4);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNfeStatusServico4.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNfeStatusServico4.GetDefaultInterface: _NfeStatusServico4;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNfeStatusServico4.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNfeStatusServico4.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.Create: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler;
@@ -8884,6 +22695,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler) as _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{594830B1-3FD8-36B9-B04B-E049AFD97B07}';
+    IntfIID:   '{FFF1BA27-573A-366E-8619-513EE99F1B2F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.Create: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs) as _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
@@ -8892,6 +22758,61 @@ end;
 class function CoNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs) as _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{B5CBC661-E712-324C-887B-588A3EB0B670}';
+    IntfIID:   '{CDC91139-F9A0-37B8-8ACD-29496CEEAC3B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoRegistroSaida2.Create: _RegistroSaida2;
@@ -8904,6 +22825,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_RegistroSaida2) as _RegistroSaida2;
 end;
 
+procedure TRegistroSaida2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{85FD8C69-CA6A-373B-ADAD-90552361850B}';
+    IntfIID:   '{C8753118-6E95-3F42-9B81-D2823078FA01}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TRegistroSaida2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _RegistroSaida2;
+  end;
+end;
+
+procedure TRegistroSaida2.ConnectTo(svrIntf: _RegistroSaida2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TRegistroSaida2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TRegistroSaida2.GetDefaultInterface: _RegistroSaida2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TRegistroSaida2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TRegistroSaida2.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_MGregSai_nfeCabecMsg.Create: _NFe_Util_2G_MGregSai_nfeCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_MGregSai_nfeCabecMsg) as _NFe_Util_2G_MGregSai_nfeCabecMsg;
@@ -8912,6 +22888,61 @@ end;
 class function CoNFe_Util_2G_MGregSai_nfeCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_MGregSai_nfeCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_MGregSai_nfeCabecMsg) as _NFe_Util_2G_MGregSai_nfeCabecMsg;
+end;
+
+procedure TNFe_Util_2G_MGregSai_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{56F3D75A-4C58-3031-8443-11723E545A58}';
+    IntfIID:   '{C39C9FBF-C26C-32E9-8DFE-E3AA60A56B3D}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_MGregSai_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_MGregSai_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_MGregSai_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_MGregSai_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_MGregSai_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_MGregSai_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_MGregSai_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_MGregSai_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_MGregSai_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoregistrarSaidaCompletedEventHandler.Create: _registrarSaidaCompletedEventHandler;
@@ -8924,6 +22955,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_registrarSaidaCompletedEventHandler) as _registrarSaidaCompletedEventHandler;
 end;
 
+procedure TregistrarSaidaCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{A215C184-2EDA-34F9-8131-03E43839ED3C}';
+    IntfIID:   '{D3F380DB-359F-3D64-A56E-E724CC391070}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TregistrarSaidaCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _registrarSaidaCompletedEventHandler;
+  end;
+end;
+
+procedure TregistrarSaidaCompletedEventHandler.ConnectTo(svrIntf: _registrarSaidaCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TregistrarSaidaCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TregistrarSaidaCompletedEventHandler.GetDefaultInterface: _registrarSaidaCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TregistrarSaidaCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TregistrarSaidaCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoregistrarSaidaCompletedEventArgs.Create: _registrarSaidaCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_registrarSaidaCompletedEventArgs) as _registrarSaidaCompletedEventArgs;
@@ -8932,6 +23018,61 @@ end;
 class function CoregistrarSaidaCompletedEventArgs.CreateRemote(const MachineName: string): _registrarSaidaCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_registrarSaidaCompletedEventArgs) as _registrarSaidaCompletedEventArgs;
+end;
+
+procedure TregistrarSaidaCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{D636B213-338C-389F-8593-9D0020557880}';
+    IntfIID:   '{43E88C4C-6726-309E-A1ED-62F8602B61EB}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TregistrarSaidaCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _registrarSaidaCompletedEventArgs;
+  end;
+end;
+
+procedure TregistrarSaidaCompletedEventArgs.ConnectTo(svrIntf: _registrarSaidaCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TregistrarSaidaCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TregistrarSaidaCompletedEventArgs.GetDefaultInterface: _registrarSaidaCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TregistrarSaidaCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TregistrarSaidaCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoCteConsulta.Create: _CteConsulta;
@@ -8944,6 +23085,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_CteConsulta) as _CteConsulta;
 end;
 
+procedure TCteConsulta.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{87F812DF-56BD-3DD6-94BA-DA35F8D4D99D}';
+    IntfIID:   '{A018CC78-2195-3555-B046-0BEC718D86A8}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCteConsulta.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CteConsulta;
+  end;
+end;
+
+procedure TCteConsulta.ConnectTo(svrIntf: _CteConsulta);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCteConsulta.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCteConsulta.GetDefaultInterface: _CteConsulta;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCteConsulta.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCteConsulta.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_cteConsulta_cteCabecMsg.Create: _NFe_Util_2G_cteConsulta_cteCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_cteConsulta_cteCabecMsg) as _NFe_Util_2G_cteConsulta_cteCabecMsg;
@@ -8952,6 +23148,61 @@ end;
 class function CoNFe_Util_2G_cteConsulta_cteCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_cteConsulta_cteCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cteConsulta_cteCabecMsg) as _NFe_Util_2G_cteConsulta_cteCabecMsg;
+end;
+
+procedure TNFe_Util_2G_cteConsulta_cteCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{96C98403-4C10-35EF-9E45-080812E6652D}';
+    IntfIID:   '{C70DF4C6-CAF4-386F-B6B3-9DBDAAA83B5D}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cteConsulta_cteCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cteConsulta_cteCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_cteConsulta_cteCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_cteConsulta_cteCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cteConsulta_cteCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cteConsulta_cteCabecMsg.GetDefaultInterface: _NFe_Util_2G_cteConsulta_cteCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cteConsulta_cteCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cteConsulta_cteCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CocteConsultaCTCompletedEventHandler.Create: _cteConsultaCTCompletedEventHandler;
@@ -8964,6 +23215,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_cteConsultaCTCompletedEventHandler) as _cteConsultaCTCompletedEventHandler;
 end;
 
+procedure TcteConsultaCTCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{5E10BC7C-320D-3705-8CA4-0A0CE7BFC297}';
+    IntfIID:   '{2D24532D-4A49-3F52-9FB3-FF78DE3A7A1B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcteConsultaCTCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cteConsultaCTCompletedEventHandler;
+  end;
+end;
+
+procedure TcteConsultaCTCompletedEventHandler.ConnectTo(svrIntf: _cteConsultaCTCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcteConsultaCTCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcteConsultaCTCompletedEventHandler.GetDefaultInterface: _cteConsultaCTCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcteConsultaCTCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcteConsultaCTCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CocteConsultaCTCompletedEventArgs.Create: _cteConsultaCTCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_cteConsultaCTCompletedEventArgs) as _cteConsultaCTCompletedEventArgs;
@@ -8972,6 +23278,61 @@ end;
 class function CocteConsultaCTCompletedEventArgs.CreateRemote(const MachineName: string): _cteConsultaCTCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_cteConsultaCTCompletedEventArgs) as _cteConsultaCTCompletedEventArgs;
+end;
+
+procedure TcteConsultaCTCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{2249E043-BC0A-36F2-91AB-B5805BFFC855}';
+    IntfIID:   '{0579DA1C-07CA-3F60-A2E2-4C63FBF6EC8B}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcteConsultaCTCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cteConsultaCTCompletedEventArgs;
+  end;
+end;
+
+procedure TcteConsultaCTCompletedEventArgs.ConnectTo(svrIntf: _cteConsultaCTCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcteConsultaCTCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcteConsultaCTCompletedEventArgs.GetDefaultInterface: _cteConsultaCTCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcteConsultaCTCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcteConsultaCTCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.Create: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro;
@@ -8984,6 +23345,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro) as _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro;
 end;
 
+procedure TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{DF453691-E21D-31EE-B5BE-F9E9DF6229C5}';
+    IntfIID:   '{796A3C3E-690C-317A-98BF-FC5A9FFC1F7F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.ConnectTo(svrIntf: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.GetDefaultInterface: _NFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.Create: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler) as _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
@@ -8992,6 +23408,61 @@ end;
 class function CoNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler) as _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{222ED601-158A-3D6C-A92D-D4ED726ADB62}';
+    IntfIID:   '{FC400A4E-C6F6-3305-ADBA-C5E8C80FC080}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.Create: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs;
@@ -9004,6 +23475,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs) as _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{218826DF-7CF3-3A4B-9E09-923639DACF39}';
+    IntfIID:   '{0D4968CD-6624-3D9F-9B62-39097D54B39A}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoCleCadastro.Create: _CleCadastro;
 begin
   Result := CreateComObject(CLASS_CleCadastro) as _CleCadastro;
@@ -9012,6 +23538,61 @@ end;
 class function CoCleCadastro.CreateRemote(const MachineName: string): _CleCadastro;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_CleCadastro) as _CleCadastro;
+end;
+
+procedure TCleCadastro.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{205600C8-7794-3238-8F9B-BF5B5FABE787}';
+    IntfIID:   '{A2187D45-233D-3D8A-A70B-B657F76FE06F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCleCadastro.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CleCadastro;
+  end;
+end;
+
+procedure TCleCadastro.ConnectTo(svrIntf: _CleCadastro);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCleCadastro.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCleCadastro.GetDefaultInterface: _CleCadastro;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCleCadastro.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCleCadastro.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CocleCadastroLote.Create: _cleCadastroLote;
@@ -9024,6 +23605,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_cleCadastroLote) as _cleCadastroLote;
 end;
 
+procedure TcleCadastroLote.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{792DAACB-5907-3048-BAA8-3572119402A8}';
+    IntfIID:   '{A847D17A-C837-3E30-9702-8B3A3995522F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcleCadastroLote.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cleCadastroLote;
+  end;
+end;
+
+procedure TcleCadastroLote.ConnectTo(svrIntf: _cleCadastroLote);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcleCadastroLote.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcleCadastroLote.GetDefaultInterface: _cleCadastroLote;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcleCadastroLote.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcleCadastroLote.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CocleCadastroLoteResponse.Create: _cleCadastroLoteResponse;
 begin
   Result := CreateComObject(CLASS_cleCadastroLoteResponse) as _cleCadastroLoteResponse;
@@ -9032,6 +23668,61 @@ end;
 class function CocleCadastroLoteResponse.CreateRemote(const MachineName: string): _cleCadastroLoteResponse;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_cleCadastroLoteResponse) as _cleCadastroLoteResponse;
+end;
+
+procedure TcleCadastroLoteResponse.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E1BA01C6-C6C6-367C-9626-A877883165E8}';
+    IntfIID:   '{595CB315-6950-3B98-8855-5E5437C0AECB}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcleCadastroLoteResponse.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cleCadastroLoteResponse;
+  end;
+end;
+
+procedure TcleCadastroLoteResponse.ConnectTo(svrIntf: _cleCadastroLoteResponse);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcleCadastroLoteResponse.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcleCadastroLoteResponse.GetDefaultInterface: _cleCadastroLoteResponse;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcleCadastroLoteResponse.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcleCadastroLoteResponse.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CocleCadastroLoteCompletedEventHandler.Create: _cleCadastroLoteCompletedEventHandler;
@@ -9044,6 +23735,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_cleCadastroLoteCompletedEventHandler) as _cleCadastroLoteCompletedEventHandler;
 end;
 
+procedure TcleCadastroLoteCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{19BE8D0C-E2FF-3465-9832-D7B507C3B650}';
+    IntfIID:   '{EACE8F27-A092-3FA7-84E9-DA224374E89D}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcleCadastroLoteCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cleCadastroLoteCompletedEventHandler;
+  end;
+end;
+
+procedure TcleCadastroLoteCompletedEventHandler.ConnectTo(svrIntf: _cleCadastroLoteCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcleCadastroLoteCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcleCadastroLoteCompletedEventHandler.GetDefaultInterface: _cleCadastroLoteCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcleCadastroLoteCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcleCadastroLoteCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CocleCadastroLoteCompletedEventArgs.Create: _cleCadastroLoteCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_cleCadastroLoteCompletedEventArgs) as _cleCadastroLoteCompletedEventArgs;
@@ -9052,6 +23798,61 @@ end;
 class function CocleCadastroLoteCompletedEventArgs.CreateRemote(const MachineName: string): _cleCadastroLoteCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_cleCadastroLoteCompletedEventArgs) as _cleCadastroLoteCompletedEventArgs;
+end;
+
+procedure TcleCadastroLoteCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{CD686D76-2B6E-3647-B152-5315DFFAC40F}';
+    IntfIID:   '{BD089A63-4C72-37AC-8F39-6657340D593E}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcleCadastroLoteCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cleCadastroLoteCompletedEventArgs;
+  end;
+end;
+
+procedure TcleCadastroLoteCompletedEventArgs.ConnectTo(svrIntf: _cleCadastroLoteCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcleCadastroLoteCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcleCadastroLoteCompletedEventArgs.GetDefaultInterface: _cleCadastroLoteCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcleCadastroLoteCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcleCadastroLoteCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoCancRegSaida2.Create: _CancRegSaida2;
@@ -9064,6 +23865,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_CancRegSaida2) as _CancRegSaida2;
 end;
 
+procedure TCancRegSaida2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{C8665C19-ACE7-3538-ACB4-81BE8312EEFE}';
+    IntfIID:   '{5A28E0E9-D96A-3A46-8BFC-2112F89F83DB}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCancRegSaida2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CancRegSaida2;
+  end;
+end;
+
+procedure TCancRegSaida2.ConnectTo(svrIntf: _CancRegSaida2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCancRegSaida2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCancRegSaida2.GetDefaultInterface: _CancRegSaida2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCancRegSaida2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCancRegSaida2.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_MGcancRegSai_nfeCabecMsg.Create: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_MGcancRegSai_nfeCabecMsg) as _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
@@ -9072,6 +23928,61 @@ end;
 class function CoNFe_Util_2G_MGcancRegSai_nfeCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_MGcancRegSai_nfeCabecMsg) as _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
+end;
+
+procedure TNFe_Util_2G_MGcancRegSai_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{15B9C6F1-4B6C-3004-8BFF-570412E18F03}';
+    IntfIID:   '{13B43FE5-EA13-3125-84AD-A4F10EB8A600}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_MGcancRegSai_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_MGcancRegSai_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_MGcancRegSai_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_MGcancRegSai_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_MGcancRegSai_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_MGcancRegSai_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_MGcancRegSai_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CocancRegSaida2CompletedEventHandler.Create: _cancRegSaida2CompletedEventHandler;
@@ -9084,6 +23995,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_cancRegSaida2CompletedEventHandler) as _cancRegSaida2CompletedEventHandler;
 end;
 
+procedure TcancRegSaida2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{6CF2A0CB-EC3C-39C6-AA6F-69034ECCF86C}';
+    IntfIID:   '{68385246-9C22-3D3C-9045-0E8FC4032786}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcancRegSaida2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cancRegSaida2CompletedEventHandler;
+  end;
+end;
+
+procedure TcancRegSaida2CompletedEventHandler.ConnectTo(svrIntf: _cancRegSaida2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcancRegSaida2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcancRegSaida2CompletedEventHandler.GetDefaultInterface: _cancRegSaida2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcancRegSaida2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcancRegSaida2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CocancRegSaida2CompletedEventArgs.Create: _cancRegSaida2CompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_cancRegSaida2CompletedEventArgs) as _cancRegSaida2CompletedEventArgs;
@@ -9092,6 +24058,61 @@ end;
 class function CocancRegSaida2CompletedEventArgs.CreateRemote(const MachineName: string): _cancRegSaida2CompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_cancRegSaida2CompletedEventArgs) as _cancRegSaida2CompletedEventArgs;
+end;
+
+procedure TcancRegSaida2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{4A930CDD-5B3F-35A9-90B1-F35251308776}';
+    IntfIID:   '{EC8174C2-812E-35B1-9941-046E868B3F31}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcancRegSaida2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cancRegSaida2CompletedEventArgs;
+  end;
+end;
+
+procedure TcancRegSaida2CompletedEventArgs.ConnectTo(svrIntf: _cancRegSaida2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcancRegSaida2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcancRegSaida2CompletedEventArgs.GetDefaultInterface: _cancRegSaida2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcancRegSaida2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcancRegSaida2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoCteRecepcaoEvento.Create: _CteRecepcaoEvento;
@@ -9104,6 +24125,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_CteRecepcaoEvento) as _CteRecepcaoEvento;
 end;
 
+procedure TCteRecepcaoEvento.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{7158A330-1CE5-355F-94AB-CD7E71D9411D}';
+    IntfIID:   '{2D8941F8-5ADF-3B18-A766-36FCE65670F3}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCteRecepcaoEvento.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CteRecepcaoEvento;
+  end;
+end;
+
+procedure TCteRecepcaoEvento.ConnectTo(svrIntf: _CteRecepcaoEvento);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCteRecepcaoEvento.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCteRecepcaoEvento.GetDefaultInterface: _CteRecepcaoEvento;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCteRecepcaoEvento.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCteRecepcaoEvento.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.Create: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg) as _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
@@ -9112,6 +24188,61 @@ end;
 class function CoNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.CreateRemote(const MachineName: string): _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg) as _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
+end;
+
+procedure TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{30EB51F1-12DB-33FD-98B9-7B7B3671A3FB}';
+    IntfIID:   '{6D79BCC7-4A39-352B-960C-23F8B894A600}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.GetDefaultInterface: _NFe_Util_2G_cteRecepcaoEvento_cteCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CocteRecepcaoEventoCompletedEventHandler.Create: _cteRecepcaoEventoCompletedEventHandler;
@@ -9124,6 +24255,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_cteRecepcaoEventoCompletedEventHandler) as _cteRecepcaoEventoCompletedEventHandler;
 end;
 
+procedure TcteRecepcaoEventoCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E49E7C0E-F8CC-3B8A-B199-305E47907286}';
+    IntfIID:   '{16574010-59FF-3DBB-9725-ED8497D687BC}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcteRecepcaoEventoCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cteRecepcaoEventoCompletedEventHandler;
+  end;
+end;
+
+procedure TcteRecepcaoEventoCompletedEventHandler.ConnectTo(svrIntf: _cteRecepcaoEventoCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcteRecepcaoEventoCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcteRecepcaoEventoCompletedEventHandler.GetDefaultInterface: _cteRecepcaoEventoCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcteRecepcaoEventoCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcteRecepcaoEventoCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CocteRecepcaoEventoCompletedEventArgs.Create: _cteRecepcaoEventoCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_cteRecepcaoEventoCompletedEventArgs) as _cteRecepcaoEventoCompletedEventArgs;
@@ -9132,6 +24318,61 @@ end;
 class function CocteRecepcaoEventoCompletedEventArgs.CreateRemote(const MachineName: string): _cteRecepcaoEventoCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_cteRecepcaoEventoCompletedEventArgs) as _cteRecepcaoEventoCompletedEventArgs;
+end;
+
+procedure TcteRecepcaoEventoCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{C733826D-BE11-3A0C-A7D6-C05622AA3E1F}';
+    IntfIID:   '{4DB401E8-FF8F-3F01-81DE-B78FA6DEBCB6}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TcteRecepcaoEventoCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _cteRecepcaoEventoCompletedEventArgs;
+  end;
+end;
+
+procedure TcteRecepcaoEventoCompletedEventArgs.ConnectTo(svrIntf: _cteRecepcaoEventoCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TcteRecepcaoEventoCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TcteRecepcaoEventoCompletedEventArgs.GetDefaultInterface: _cteRecepcaoEventoCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TcteRecepcaoEventoCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TcteRecepcaoEventoCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoccgConsGTIN.Create: _ccgConsGTIN;
@@ -9144,6 +24385,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_ccgConsGTIN) as _ccgConsGTIN;
 end;
 
+procedure TccgConsGTIN.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{BC354617-D571-39CD-AC07-822C6B31412E}';
+    IntfIID:   '{AEF8462E-2BC3-3179-8BC9-0957DCE2458F}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TccgConsGTIN.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _ccgConsGTIN;
+  end;
+end;
+
+procedure TccgConsGTIN.ConnectTo(svrIntf: _ccgConsGTIN);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TccgConsGTIN.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TccgConsGTIN.GetDefaultInterface: _ccgConsGTIN;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TccgConsGTIN.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TccgConsGTIN.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoCallccgConsGTINCompletedEventHandler.Create: _CallccgConsGTINCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_CallccgConsGTINCompletedEventHandler) as _CallccgConsGTINCompletedEventHandler;
@@ -9152,6 +24448,61 @@ end;
 class function CoCallccgConsGTINCompletedEventHandler.CreateRemote(const MachineName: string): _CallccgConsGTINCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_CallccgConsGTINCompletedEventHandler) as _CallccgConsGTINCompletedEventHandler;
+end;
+
+procedure TCallccgConsGTINCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{40B8E010-5996-3A31-B2A5-81CAD920CC8D}';
+    IntfIID:   '{08E3F50D-2E19-342E-933F-D58CC4462464}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCallccgConsGTINCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CallccgConsGTINCompletedEventHandler;
+  end;
+end;
+
+procedure TCallccgConsGTINCompletedEventHandler.ConnectTo(svrIntf: _CallccgConsGTINCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCallccgConsGTINCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCallccgConsGTINCompletedEventHandler.GetDefaultInterface: _CallccgConsGTINCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCallccgConsGTINCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCallccgConsGTINCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoCallccgConsGTINCompletedEventArgs.Create: _CallccgConsGTINCompletedEventArgs;
@@ -9164,6 +24515,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_CallccgConsGTINCompletedEventArgs) as _CallccgConsGTINCompletedEventArgs;
 end;
 
+procedure TCallccgConsGTINCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{E3488390-8A58-3B2B-9EDE-A043185D6E08}';
+    IntfIID:   '{2E30B3ED-964A-34E6-A855-EC359ED8A41A}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCallccgConsGTINCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CallccgConsGTINCompletedEventArgs;
+  end;
+end;
+
+procedure TCallccgConsGTINCompletedEventArgs.ConnectTo(svrIntf: _CallccgConsGTINCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCallccgConsGTINCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCallccgConsGTINCompletedEventArgs.GetDefaultInterface: _CallccgConsGTINCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCallccgConsGTINCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCallccgConsGTINCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.Create: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro) as _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
@@ -9172,6 +24578,61 @@ end;
 class function CoNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro) as _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{A24261B7-304E-391C-A542-0880E09206BB}';
+    IntfIID:   '{7463E757-8087-31AE-B876-A570109806CB}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.Create: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler;
@@ -9184,6 +24645,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler) as _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler;
 end;
 
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{02A56735-0F73-3273-82CE-CE6EFEE7F1F3}';
+    IntfIID:   '{539166E6-FD64-3AEA-8C16-65BACE007D23}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.Create: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs) as _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
@@ -9192,6 +24708,61 @@ end;
 class function CoNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs) as _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{3201677F-D9DA-3775-900E-F96003F046FD}';
+    IntfIID:   '{224702AA-EF38-321C-BC66-FF8EE55C2D27}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoCadConsultaCadastro4.Create: _CadConsultaCadastro4;
@@ -9204,6 +24775,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_CadConsultaCadastro4) as _CadConsultaCadastro4;
 end;
 
+procedure TCadConsultaCadastro4.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{55DD46AF-FA18-32C2-93A4-E3EB7B7E0405}';
+    IntfIID:   '{B215CF95-78E3-34ED-ADD0-7BAE9CF94743}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCadConsultaCadastro4.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CadConsultaCadastro4;
+  end;
+end;
+
+procedure TCadConsultaCadastro4.ConnectTo(svrIntf: _CadConsultaCadastro4);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCadConsultaCadastro4.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCadConsultaCadastro4.GetDefaultInterface: _CadConsultaCadastro4;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCadConsultaCadastro4.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCadConsultaCadastro4.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.Create: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler) as _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
@@ -9212,6 +24838,61 @@ end;
 class function CoNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.CreateRemote(const MachineName: string): _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler) as _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{9DC7D95E-9DB3-3160-A89D-47CE9F18EED0}';
+    IntfIID:   '{37A26DC5-675E-3F3E-845C-EE5396319D93}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.Create: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs;
@@ -9224,6 +24905,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs) as _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs;
 end;
 
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{47A27B35-E13A-39FB-AAA9-4ECB2F2427A4}';
+    IntfIID:   '{BC8BB181-57AB-32E0-A515-1B4066C5B1EC}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoCadConsultaCadastro2.Create: _CadConsultaCadastro2;
 begin
   Result := CreateComObject(CLASS_CadConsultaCadastro2) as _CadConsultaCadastro2;
@@ -9232,6 +24968,61 @@ end;
 class function CoCadConsultaCadastro2.CreateRemote(const MachineName: string): _CadConsultaCadastro2;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_CadConsultaCadastro2) as _CadConsultaCadastro2;
+end;
+
+procedure TCadConsultaCadastro2.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{6DC81B7B-0C42-3D83-B2D9-0390BC7E7EA3}';
+    IntfIID:   '{06CD3473-0F40-36FE-BE18-CDF8E566E50A}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TCadConsultaCadastro2.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _CadConsultaCadastro2;
+  end;
+end;
+
+procedure TCadConsultaCadastro2.ConnectTo(svrIntf: _CadConsultaCadastro2);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TCadConsultaCadastro2.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TCadConsultaCadastro2.GetDefaultInterface: _CadConsultaCadastro2;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TCadConsultaCadastro2.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TCadConsultaCadastro2.Destroy;
+begin
+  inherited Destroy;
 end;
 
 class function CoNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.Create: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg;
@@ -9244,6 +25035,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg) as _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg;
 end;
 
+procedure TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{AA613600-E413-3DAF-A566-70CA833A4F56}';
+    IntfIID:   '{BDEC443E-0836-30FC-BD7D-3D5A3BB6AEC0}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg;
+  end;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.ConnectTo(svrIntf: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.GetDefaultInterface: _NFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoconsultaCadastro2CompletedEventHandler.Create: _consultaCadastro2CompletedEventHandler;
 begin
   Result := CreateComObject(CLASS_consultaCadastro2CompletedEventHandler) as _consultaCadastro2CompletedEventHandler;
@@ -9254,6 +25100,61 @@ begin
   Result := CreateRemoteComObject(MachineName, CLASS_consultaCadastro2CompletedEventHandler) as _consultaCadastro2CompletedEventHandler;
 end;
 
+procedure TconsultaCadastro2CompletedEventHandler.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{58C8510E-040F-38AD-8807-2B251EC7A62F}';
+    IntfIID:   '{D7E897D3-EA8F-3591-BB1D-344033C8F50E}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TconsultaCadastro2CompletedEventHandler.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _consultaCadastro2CompletedEventHandler;
+  end;
+end;
+
+procedure TconsultaCadastro2CompletedEventHandler.ConnectTo(svrIntf: _consultaCadastro2CompletedEventHandler);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TconsultaCadastro2CompletedEventHandler.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TconsultaCadastro2CompletedEventHandler.GetDefaultInterface: _consultaCadastro2CompletedEventHandler;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TconsultaCadastro2CompletedEventHandler.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TconsultaCadastro2CompletedEventHandler.Destroy;
+begin
+  inherited Destroy;
+end;
+
 class function CoconsultaCadastro2CompletedEventArgs.Create: _consultaCadastro2CompletedEventArgs;
 begin
   Result := CreateComObject(CLASS_consultaCadastro2CompletedEventArgs) as _consultaCadastro2CompletedEventArgs;
@@ -9262,6 +25163,92 @@ end;
 class function CoconsultaCadastro2CompletedEventArgs.CreateRemote(const MachineName: string): _consultaCadastro2CompletedEventArgs;
 begin
   Result := CreateRemoteComObject(MachineName, CLASS_consultaCadastro2CompletedEventArgs) as _consultaCadastro2CompletedEventArgs;
+end;
+
+procedure TconsultaCadastro2CompletedEventArgs.InitServerData;
+const
+  CServerData: TServerData = (
+    ClassID:   '{ED706959-16D5-32E4-9247-59818412778C}';
+    IntfIID:   '{1F4E2714-4671-38CC-9925-1CAA9275346C}';
+    EventIID:  '';
+    LicenseKey: nil;
+    Version: 500);
+begin
+  ServerData := @CServerData;
+end;
+
+procedure TconsultaCadastro2CompletedEventArgs.Connect;
+var
+  punk: IUnknown;
+begin
+  if FIntf = nil then
+  begin
+    punk := GetServer;
+    Fintf:= punk as _consultaCadastro2CompletedEventArgs;
+  end;
+end;
+
+procedure TconsultaCadastro2CompletedEventArgs.ConnectTo(svrIntf: _consultaCadastro2CompletedEventArgs);
+begin
+  Disconnect;
+  FIntf := svrIntf;
+end;
+
+procedure TconsultaCadastro2CompletedEventArgs.DisConnect;
+begin
+  if Fintf <> nil then
+  begin
+    FIntf := nil;
+  end;
+end;
+
+function TconsultaCadastro2CompletedEventArgs.GetDefaultInterface: _consultaCadastro2CompletedEventArgs;
+begin
+  if FIntf = nil then
+    Connect;
+  Assert(FIntf <> nil, 'DefaultInterface is NULL. Component is not connected to Server. You must call "Connect" or "ConnectTo" before this operation');
+  Result := FIntf;
+end;
+
+constructor TconsultaCadastro2CompletedEventArgs.Create(AOwner: TComponent);
+begin
+  inherited Create(AOwner);
+end;
+
+destructor TconsultaCadastro2CompletedEventArgs.Destroy;
+begin
+  inherited Destroy;
+end;
+
+procedure Register;
+begin
+  RegisterComponents(dtlServerPage, [TUtil, TSCERecepcaoRFB, TNFe_Util_2G_sceRecepcaoDPEC_sceCabecMsg, TsceRecepcaoDPECCompletedEventHandler, 
+    TsceRecepcaoDPECCompletedEventArgs, TSCEConsultaRFB, TNFe_Util_2G_sceConsultaDPEC_sceCabecMsg, TsceConsultaDPECCompletedEventHandler, TsceConsultaDPECCompletedEventArgs, 
+    TRecepcaoEvento, TNFe_Util_2G_RecepcaoEvento_nfeCabecMsg, TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler, TNFe_Util_2G_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs, TNfeAutorizacao, 
+    TNFe_Util_2G_nfeAutorizacao_nfeCabecMsg, TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventHandler, TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteCompletedEventArgs, TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventHandler, TNFe_Util_2G_nfeAutorizacao_nfeAutorizacaoLoteZipCompletedEventArgs, 
+    TNfeStatusServico, TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventHandler, TNFe_Util_2G_nfeStatusServico_nfeStatusServicoNFCompletedEventArgs, TNfeStatusServico2, TNFe_Util_2G_NfeStatusServico2_nfeCabecMsg, 
+    TnfeStatusServicoNF2CompletedEventHandler, TnfeStatusServicoNF2CompletedEventArgs, TNfeRetRecepcao, TnfeRetRecepcaoCompletedEventHandler, TnfeRetRecepcaoCompletedEventArgs, 
+    TNfeRetAutorizacao4, TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventHandler, TNFe_Util_2G_nfe4_RetRecepcao_nfeRetAutorizacaoLoteCompletedEventArgs, TNfeRetRecepcao2, TNFe_Util_2G_NfeRetRecepcao2_nfeCabecMsg, 
+    TnfeRetRecepcao2CompletedEventHandler, TnfeRetRecepcao2CompletedEventArgs, TNfeRetAutorizacao, TNFe_Util_2G_nfeRetAutorizacao_nfeCabecMsg, TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventHandler, 
+    TNFe_Util_2G_nfeRetAutorizacao_nfeRetAutorizacaoLoteCompletedEventArgs, TNfeRecepcao, TnfeRecepcaoLoteCompletedEventHandler, TnfeRecepcaoLoteCompletedEventArgs, TRecepcaoEvento4, 
+    TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventHandler, TNFe_Util_2G_nfe4_RecepcaoEvento_nfeRecepcaoEventoCompletedEventArgs, TNfeAutorizacao4, TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventHandler, TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteCompletedEventArgs, 
+    TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventHandler, TNFe_Util_2G_nfe4_Recepcao_nfeAutorizacaoLoteZipCompletedEventArgs, TNfeRecepcao2, TNFe_Util_2G_NFeRecepcao2_nfeCabecMsg, TnfeRecepcaoLote2CompletedEventHandler, 
+    TnfeRecepcaoLote2CompletedEventArgs, TNfeInutilizacao, TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventHandler, TNFe_Util_2G_nfeInutilizacao_nfeInutilizacaoNFCompletedEventArgs, TNfeInutilizacao4, 
+    TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventHandler, TNFe_Util_2G_nfe4_Inutilizacao_nfeInutilizacaoNFCompletedEventArgs, TNfeInutilizacao2, TNFe_Util_2G_nfeinutilizacao2_nfeCabecMsg, TnfeInutilizacaoNF2CompletedEventHandler, 
+    TnfeInutilizacaoNF2CompletedEventArgs, TNfeConsulta, TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventHandler, TNFe_Util_2G_nfeConsultaNF_nfeConsultaNFCompletedEventArgs, TNfeConsultaDest, 
+    TNFe_Util_2G_nfeConsultaDest_nfeCabecMsg, TnfeConsultaNFDestCompletedEventHandler, TnfeConsultaNFDestCompletedEventArgs, TNfeConsulta2, TNFe_Util_2G_NfeConsulta2_nfeCabecMsg, 
+    TnfeConsultaNF2CompletedEventHandler, TnfeConsultaNF2CompletedEventArgs, TNfeCancelamento, TnfeCancelamentoNFCompletedEventHandler, TnfeCancelamentoNFCompletedEventArgs, 
+    TNfeCancelamento2, TNFe_Util_2G_NfeCancelamento2_nfeCabecMsg, TnfeCancelamentoNF2CompletedEventHandler, TnfeCancelamentoNF2CompletedEventArgs, TNfeDownloadNF, 
+    TNFe_Util_2G_nfeDownload_nfeCabecMsg, TnfeDownloadNFCompletedEventHandler, TnfeDownloadNFCompletedEventArgs, TNFeDistribuicaoDFe, TnfeDistDFeInteresseCompletedEventHandler, 
+    TnfeDistDFeInteresseCompletedEventArgs, TNfeConsulta4, TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventHandler, TNFe_Util_2G_nfe4_ConsultaNF_nfeConsultaNFCompletedEventArgs, TNfeStatusServico4, 
+    TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventHandler, TNFe_Util_2G_nfe4_StatusServico_nfeStatusServicoNFCompletedEventArgs, TRegistroSaida2, TNFe_Util_2G_MGregSai_nfeCabecMsg, TregistrarSaidaCompletedEventHandler, 
+    TregistrarSaidaCompletedEventArgs, TCteConsulta, TNFe_Util_2G_cteConsulta_cteCabecMsg, TcteConsultaCTCompletedEventHandler, TcteConsultaCTCompletedEventArgs, 
+    TNFe_Util_2G_cadConsCadastroDF_CadConsultaCadastro, TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventHandler, TNFe_Util_2G_cadConsCadastroDF_consultaCadastroCompletedEventArgs, TCleCadastro, TcleCadastroLote, 
+    TcleCadastroLoteResponse, TcleCadastroLoteCompletedEventHandler, TcleCadastroLoteCompletedEventArgs, TCancRegSaida2, TNFe_Util_2G_MGcancRegSai_nfeCabecMsg, 
+    TcancRegSaida2CompletedEventHandler, TcancRegSaida2CompletedEventArgs, TCteRecepcaoEvento, TNFe_Util_2G_cteRecepcaoEvento_cteCabecMsg, TcteRecepcaoEventoCompletedEventHandler, 
+    TcteRecepcaoEventoCompletedEventArgs, TccgConsGTIN, TCallccgConsGTINCompletedEventHandler, TCallccgConsGTINCompletedEventArgs, TNFe_Util_2G_cadConsultaCadastro_CadConsultaCadastro, 
+    TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventHandler, TNFe_Util_2G_cadConsultaCadastro_consultaCadastroCompletedEventArgs, TCadConsultaCadastro4, TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventHandler, TNFe_Util_2G_cadConsultaCadastro4_consultaCadastroCompletedEventArgs, 
+    TCadConsultaCadastro2, TNFe_Util_2G_cadConsultaCadastro2_nfeCabecMsg, TconsultaCadastro2CompletedEventHandler, TconsultaCadastro2CompletedEventArgs]);
 end;
 
 end.

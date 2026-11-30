@@ -3179,3 +3179,7 @@ alter table Pedidos add Data_Entrega datetime
 go
 alter table NotasFiscais add Data_Entrega datetime
 go
+
+--[30/11/2026 11:46:00]
+alter table NotasFiscais add Atualiza_Entrega smallint
+go

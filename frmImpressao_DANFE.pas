@@ -3,10 +3,10 @@ unit frmImpressao_DANFE;
 interface
 
 uses
-  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics, Vcl.Controls, Vcl.Forms, Vcl.Dialogs, DB, ppDBPipe, ppParameter, ppBands, ppClass, ppMemo, ppReport, ppSubRpt, ppBarCod, ppCtrls,
-  ppPrnabl, DBAccess, MSAccess, Vcl.StdCtrls, Mask, DBCtrls, Vcl.ExtCtrls, Grids, DBGrids, RXDBCtrl, RXCtrls, MaskUtils, Funcoes,
-  ImgList, ppVar, RxLookup, ComObj, Buttons, CheckLst, raCodMod,
-  jpeg, ppDesignLayer, RxToolEdit, ppDB, MemDS, ppModule, ppStrtch, ppCache, ppComm, ppRelatv, ppProd;
+  Winapi.Windows, Winapi.Messages, ShellApi, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics, Vcl.Controls, Vcl.Forms, Vcl.Dialogs, DB, ppDBPipe, ppParameter, 
+  ppBands, ppClass, ppMemo, ppReport, ppSubRpt, ppBarCod, ppCtrls, ppPrnabl, DBAccess, MSAccess, Vcl.StdCtrls, Mask, DBCtrls, Vcl.ExtCtrls, Grids, DBGrids, RXDBCtrl, 
+  RXCtrls, MaskUtils, Funcoes, NFe_util_2G_tlb, ImgList, ppVar, RxLookup, ComObj, Buttons, CheckLst, raCodMod, jpeg, ppDesignLayer, RxToolEdit, ppDB, MemDS, ppModule,
+  ppStrtch, ppCache, ppComm, ppRelatv, ppProd, DateUtils;
 
 type
   TImpressao_DANFE = class(TForm)
@@ -771,7 +771,7 @@ procedure TImpressao_DANFE.bSairClick(Sender: TObject);
 begin
       Close;
 end;
-
+{
 procedure TImpressao_DANFE.bDANFEClick(Sender: TObject);
 Var
     mNotas: WideString;
@@ -816,6 +816,84 @@ begin
         ExportaExcel;
      end;
      tbNotas.Close;
+end;
+}
+procedure TImpressao_DANFE.bDANFEClick(Sender: TObject);
+Var
+   mNotas: WideString;
+   mSel: Integer;
+   Util: NFe_Util_2G_Interface;
+   res: integer;
+   xml, mdir, mParam:widestring;
+begin
+     lData_EntradaSaida.Visible := cDataHora.Checked;
+     lHora_Saida.Visible        := cDataHora.Checked;
+     with dmFiscal do begin
+          Notas.DisableControls;
+          mNotas := '';
+          screen.Cursor := crSQLWait;
+          for mSel := 0 to Grade.SelectedRows.Count-1 do begin
+              Grade.DataSource.DataSet.GotoBookMark((Grade.SelectedRows.Items[mSel]));
+              If Trim(mNotas) <> '' then begin
+                 mNotas := mNotas + ','+QuotedStr(Trim(NotasNFe_cNF.AsString));
+              end else begin
+                 mNotas := QuotedStr(Trim(NotasNFe_cNF.AsString));
+              End;
+          end;
+          if mNotas = '' then begin
+             ShowMessage('Nenhuma nota fiscal selecionada para impressão!');
+             Abort;
+          end;
+          screen.Cursor := crDefault;
+          Notas.EnableControls;
+     end;
+     
+     if cExcel.Checked = false then begin
+        Util := CoUtil.create;
+        with Dados, dmFiscal do begin
+             mdir := Trim(ConfiguracaoPasta_NFE.Value) + '\'+Trim(stringreplace(EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]));
+             If EmpresasMatriz_Filial.AsBoolean = true then
+                mDir := mDir + '_Matriz'
+             else
+                mDir := mDir + '_Filial'+PoeZero(2, EmpresasNumero_Filial.AsInteger);
+
+             if ConfiguracaoSeparar_NFE.AsBoolean then begin
+                if NotasSaida_Entrada.AsInteger = 0 then
+                   mDir := mDir + '\ENTRADAS'
+                else
+                   mDir := mDir + '\SAIDAS'
+             end;
+             if ConfiguracaoSeparar_NFEMes.AsBoolean then begin
+                mDir := mDir + '\Ano_'+InttoStr(YearOf(NotasData_Emissao.AsDateTime))+'\'+Trim(NomeMes(MonthOf(NotasData_Emissao.AsDateTime)));
+             end;
+
+             mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+NotasNFe_cNF.asstring+'.pdf][PASTA='+mDir+'\]';
+             
+             if not fileexists(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf') then begin
+                XML := Util.LeArquivoANSI(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.xml', res, msgResultado);
+
+                if Res = 7330 then begin
+                   res := util.geraPdfDANFE(xml                     // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
+                                           ,''                      // informar a forma de identificação do emitente, possibilidades.
+                                           ,'S'                     // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
+                                           ,'S'                     // informar S ou N para indicar a impressão do quadro Fatura/Duplicatas, se existir informação o quadro Fatura/Duplicatas será impresso independente do valor informado.
+                                           ,'S'                     // informar S ou N para indicar a impressão do quadro ISSQN, se existir informação de ISSQN o quadro ISSQN será impresso independente do valor informado.
+                                           ,''                      // informar o número e a data e hora de registro do DPEC quando a NF-e tiver sido emitido em contingência DPEC.
+                                           ,'Z'                     // informar L ou T ou B ou Z para indicar a forma de separação dos itens de detalhes.
+                                           ,mParam                  // Gerar arquivo PDF.
+                                           ,msgResultado);
+                                           
+                   ShellExecute(0, 'open', PChar(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf'), nil, nil, SW_NORMAL);
+                end else begin
+                   showMessage(msgResultado);
+                end;
+             end else begin
+                ShellExecute(0, 'open', PChar(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf'), nil, nil, SW_NORMAL);
+             end;
+        end;
+     end else begin
+        ExportaExcel;
+     end;
 end;
 
 procedure TImpressao_DANFE.FormCreate(Sender: TObject);

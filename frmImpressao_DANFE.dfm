@@ -1099,7 +1099,7 @@ object Impressao_DANFE: TImpressao_DANFE
     PrinterSetup.BinName = 'Default'
     PrinterSetup.DocumentName = 'Cybersoft - DANFE Retrato'
     PrinterSetup.Duplex = dpNone
-    PrinterSetup.PaperName = 'A4 (210 x 297 mm)'
+    PrinterSetup.PaperName = 'A4'
     PrinterSetup.PrinterName = 'Default'
     PrinterSetup.SaveDeviceSettings = False
     PrinterSetup.mmMarginBottom = 6350
@@ -1154,7 +1154,7 @@ object Impressao_DANFE: TImpressao_DANFE
     RTFSettings.DefaultFont.Name = 'Arial'
     RTFSettings.DefaultFont.Style = []
     TextFileName = '($MyDocuments)\Report.pdf'
-    TextSearchSettings.DefaultString = '<Texto a localizar>'
+    TextSearchSettings.DefaultString = '<FindText>'
     TextSearchSettings.Enabled = True
     XLSSettings.AppName = 'ReportBuilder'
     XLSSettings.Author = 'ReportBuilder'
@@ -2293,7 +2293,7 @@ object Impressao_DANFE: TImpressao_DANFE
           PrinterSetup.BinName = 'Default'
           PrinterSetup.DocumentName = 'Cybersoft - DANFE Retrato'
           PrinterSetup.Duplex = dpNone
-          PrinterSetup.PaperName = 'A4 (210 x 297 mm)'
+          PrinterSetup.PaperName = 'A4'
           PrinterSetup.PrinterName = 'Default'
           PrinterSetup.SaveDeviceSettings = False
           PrinterSetup.mmMarginBottom = 6350

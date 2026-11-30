@@ -12,7 +12,7 @@ unit System_TLB;
 // ************************************************************************ //
 
 // $Rev: 52393 $
-// File generated on 21/07/2026 14:53:51 from Type Library described below.
+// File generated on 30/11/2026 11:17:24 from Type Library described below.
 
 // ************************************************************************  //
 // Type Lib: C:\Windows\Microsoft.NET\Framework\v4.0.30319\System.tlb (1)
@@ -24,11 +24,13 @@ unit System_TLB;
 //   (1) v2.0 stdole, (C:\Windows\SysWOW64\stdole2.tlb)
 //   (2) v2.4 mscorlib, (C:\Windows\Microsoft.NET\Framework\v4.0.30319\mscorlib.tlb)
 // Parent TypeLibrary:
-//   (0) v4.0 CTe_Util, (C:\Projects\ERP-Importa\CTe_Util.tlb)
+//   (0) v5.0 NFe_Util_2G, (C:\Projetos\ERP-Importa\NFe_Util_2G.tlb)
 // SYS_KIND: SYS_WIN32
 // Errors:
 //   Hint: Symbol 'System' renamed to 'System_'
 //   Hint: Parameter 'property' of IEventBindingService.GetEvent changed to 'property_'
+// Cmdline:
+//   "C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\tlibimp.exe" -p C:\Projetos\ERP-Importa\NFe_Util_2G.tlb
 // ************************************************************************ //
 {$TYPEDADDRESS OFF} // Unit must be compiled without type-checked pointers. 
 {$WARN SYMBOL_PLATFORM OFF}

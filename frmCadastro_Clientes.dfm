@@ -183,7 +183,7 @@ object Cadastro_Clientes: TCadastro_Clientes
     Width = 732
     Height = 570
     Cursor = crHandPoint
-    ActivePage = TabSheet3
+    ActivePage = TabSheet13
     MultiLine = True
     TabHeight = 24
     TabOrder = 1

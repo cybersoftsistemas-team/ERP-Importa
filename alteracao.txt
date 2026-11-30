@@ -1,8 +1,23 @@
 FlexDocs Documentos Eletrônicos
 
-DLL de utilidades da NF-e - NFe_Util_2G_v5.05a (C) 2008-2026 - Todos os direitos reservados
+DLL de utilidades da NF-e - NFe_Util_2G_v5.06 (C) 2008-2026 - Todos os direitos reservados
 
 Vide guia on-line, disponível em www.flexdocs.net/guiaNFe
+
+
+2026-11-27
+
+ * [RTC-5.0.6a-001] - geraDanfeRTC - correção para eliminar a visualização automática do PDF
+
+
+2026-11-26
+
+ * [RTC-5.0.6-001] - geraDanfeRTC - gerador de DANFE em PDF com novo leiaute da RTC
+
+    int gerarDanfeRTC(string XML, string logo, string parametros, out string msgResultado)
+
+ *  [RTC-5.0.6-002] - geraPdfDANFE - alterado usar o geraDanfeRTC quando o XML possuir o grupo <IBSCBS>, para forçar a geração de uma nota que não tem o grupo IBSCBS, informe [IBSCBS] parâmetro parametros
+
 
 2026-11-14
 

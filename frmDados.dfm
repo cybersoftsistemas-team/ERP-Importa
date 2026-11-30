@@ -15574,7 +15574,7 @@ object Dados: TDados
     Username = 'sa'
     Server = 'SERVER-DADOS'
     LoginPrompt = False
-    Left = 87
+    Left = 90
     Top = 14
     EncryptedPassword = '9CFF86FF9DFF9AFF8DFF8CFF90FF99FF8BFFBFFFCEFFCDFFCCFF'
   end
