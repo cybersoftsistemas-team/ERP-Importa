@@ -1169,8 +1169,8 @@ begin
                              cMensagens.Lines.Add('    3. Enviando o arquivo XML das notas para SEFAZ (Normal).')
                          else
                              cMensagens.Lines.Add('    3. Enviando o arquivo XML das notas para SEFAZ (Contigência SVC)');
+                             
                          Application.ProcessMessages;
-                         //EnviarNFE;
                          if mSinc = 0 then begin
                             EnviarNFE;
                          end else begin
@@ -1233,9 +1233,7 @@ begin
                            if Trim(mProtocolo) <> '' then begin
                               RegistraPasso('5.0');
                               cMensagens.Lines.Add('    5. Registrando o protocolo de autorização da NF-e...');
-//                              PedidosNFe_Protocolo.Value     := mProtocolo;
-//                              PedidosNFe_DataProtocolo.Value := StrtoDateTime(Copy(mProtocoloData,9,2)+'/'+Copy(mProtocoloData,6,2)+'/'+Copy(mProtocoloData,1,4)+' '+Copy(mProtocoloData,12,11));
-                              PedidosAguardando.Value        := false;
+                              PedidosAguardando.Value := false;
                               RegistraPasso('5.1');
                            end else begin
                               Inc(mQtdErros);
@@ -1308,7 +1306,7 @@ begin
                    // Gerando o PDF do DANFE.
                    RegistraPasso('7.0');
                    cMensagens.Lines.Add('    7. Criando o arquivo PDF do DANFE...');
-                   {
+                   
                    with tbNotas do begin
                         SQL.Clear;
                         SQL.Add('select *');
@@ -1366,7 +1364,7 @@ begin
                    tbItens.ParamByName('pData').AsDate    := tbNotas.FieldByName('Data_Emissao').AsDateTime;
                    //tbItens.SQL.SaveToFile('c:\temp\NFe_tbItens.sql');
                    tbItens.Open;
-                   }
+                   
                    mAnexo := Trim(Dados.ConfiguracaoPasta_NFE.Value) + '\'+Trim(stringreplace(Dados.EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]));
                    If Dados.EmpresasMatriz_Filial.AsBoolean = true then
                       mAnexo := mAnexo + '_Matriz'
@@ -1384,7 +1382,7 @@ begin
                    end;
 
                    mDir   := mAnexo;
-                   mAnexo := mAnexo + '\NFe_'+PedidosNFe_CNF.Value+'.PDF';
+                   mAnexo := mAnexo + '\NFe_'+PedidosNFe_CNF.Value+'.pdf';
 
                    lDenegada.Visible := False;
                    If tbNotas.FieldByName('Nfe_Denegada').AsBoolean then begin
@@ -1406,24 +1404,21 @@ begin
                    }
 
                    Util := CoUtil.create;
-//                   XML  := Util.LeArquivoANSI(mDir+'\NFe_'+PedidosNFe_CNF.asstring+'.xml', res, msgResultado);
-//                   if Res = 7330 then begin
-                      mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+PedidosNFe_CNF.Value+'.PDF][PASTA='+mDir+']';
-                      
-                      res := util.geraPdfDANFE(xmlAssinado              // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
-                                              ,''                       // informar a forma de identificação do emitente, possibilidades.
-                                              ,'S'                      // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
-                                              ,'S'                      // informar S ou N para indicar a impressão do quadro Fatura/Duplicatas, se existir informação o quadro Fatura/Duplicatas será impresso independente do valor informado.   
-                                              ,'S'                      // informar S ou N para indicar a impressão do quadro ISSQN, se existir informação de ISSQN o quadro ISSQN será impresso independente do valor informado.
-                                              ,''                       // informar o número e a data e hora de registro do DPEC quando a NF-e tiver sido emitido em contingência DPEC
-                                              ,'Z'                      // informar L ou T ou B ou Z para indicar a forma de separação dos itens de detalhes.
-                                              ,mParam                   // Gerar arquivo PDF - informar o nome do arquivo PDF que será gravado, se o conteúdo for omitido, a PDF será gerado para visualização. 
-                                              ,msgResultado);
-                                              
-                      ShellExecute(0, 'open', PChar(mAnexo), nil, nil, SW_NORMAL);
-//                   end else begin
-//                      cMensagens.lines.add(msgResultado);
-//                   end;
+                   xml  := Util.LeArquivoANSI(mDir+'\NFe_'+PedidosNFe_cNF.asstring+'.xml', res, msgResultado);
+                   if Res = 7330 then begin
+                      mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+PedidosNFe_cNF.asstring+'.pdf][PASTA='+mDir+']';
+                      res    := util.geraPdfDANFE(xml                      // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
+                                                 ,''                       // informar a forma de identificação do emitente, possibilidades.
+                                                 ,'S'                      // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
+                                                 ,'S'                      // informar S ou N para indicar a impressão do quadro Fatura/Duplicatas, se existir informação o quadro Fatura/Duplicatas será impresso independente do valor informado.   
+                                                 ,'S'                      // informar S ou N para indicar a impressão do quadro ISSQN, se existir informação de ISSQN o quadro ISSQN será impresso independente do valor informado.
+                                                 ,''                       // informar o número e a data e hora de registro do DPEC quando a NF-e tiver sido emitido em contingência DPEC
+                                                 ,'Z'                      // informar L ou T ou B ou Z para indicar a forma de separação dos itens de detalhes.
+                                                 ,mParam                   // Gerar arquivo PDF - informar o nome do arquivo PDF que será gravado, se o conteúdo for omitido, a PDF será gerado para visualização. 
+                                                 ,msgResultado);
+                   end else begin
+                      cMensagens.lines.add(msgResultado);
+                   end;
                                      
                    RegistraPasso('7.1');
 
@@ -1521,7 +1516,7 @@ begin
                    End;
                 End;
 
-                cMensagens.Lines.Add(Replicate('_', 97));
+                cMensagens.Lines.Add(Replicate('_', 118));
             End;
 
             // Deleta todos os pedidos que foram enviados - "Deve existir o campo protocolo".
@@ -5671,7 +5666,7 @@ begin
                       PedidosAguardando.Value        := false;
               Pedidos.Post;
               mProtocolo := PedidosNFe_Recibo.Value;
-              cMensagens.Lines.Add('Status: '+InttoStr(cStat)+': '+'NF-e autorizada (Protocolo): '+PedidosNFE_Recibo.Value+ ' de '+PedidosNFE_DataRecibo.AsString );
+              cMensagens.Lines.Add('       Status: '+InttoStr(cStat)+': '+'NF-e autorizada (Protocolo): '+PedidosNFE_Recibo.Value+ ' de '+PedidosNFE_DataRecibo.AsString );
               LogDados(dmFiscal.Notas, '('+PedidosNota.AsString+') ENVIO DE NF-e P/SEFAZ (PROTOCOLO: '+NroRecibo+')', dsInsert);
            end else begin
               cMensagens.Lines.Add('');

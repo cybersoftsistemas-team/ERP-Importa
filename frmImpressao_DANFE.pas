@@ -824,7 +824,7 @@ Var
    mSel: Integer;
    Util: NFe_Util_2G_Interface;
    res: integer;
-   xml, mdir, mParam:widestring;
+   xml, mdir, mParam, mLogo:widestring;
 begin
      lData_EntradaSaida.Visible := cDataHora.Checked;
      lHora_Saida.Visible        := cDataHora.Checked;
@@ -868,13 +868,16 @@ begin
              end;
 
              mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+NotasNFe_cNF.asstring+'.pdf][PASTA='+mDir+'\]';
+             mLogo  := '';
+             if fileexists(trim(EmpresasLogo.AsString)) then begin
+                mLogo := trim(EmpresasLogo.AsString);
+             end;
              
              if not fileexists(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf') then begin
                 XML := Util.LeArquivoANSI(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.xml', res, msgResultado);
-
                 if Res = 7330 then begin
                    res := util.geraPdfDANFE(xml                     // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
-                                           ,''                      // informar a forma de identificação do emitente, possibilidades.
+                                           ,mLogo                   // informar a forma de identificação do emitente, possibilidades.
                                            ,'S'                     // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
                                            ,'S'                     // informar S ou N para indicar a impressão do quadro Fatura/Duplicatas, se existir informação o quadro Fatura/Duplicatas será impresso independente do valor informado.
                                            ,'S'                     // informar S ou N para indicar a impressão do quadro ISSQN, se existir informação de ISSQN o quadro ISSQN será impresso independente do valor informado.
@@ -882,8 +885,6 @@ begin
                                            ,'Z'                     // informar L ou T ou B ou Z para indicar a forma de separação dos itens de detalhes.
                                            ,mParam                  // Gerar arquivo PDF.
                                            ,msgResultado);
-                                           
-                   ShellExecute(0, 'open', PChar(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf'), nil, nil, SW_NORMAL);
                 end else begin
                    showMessage(msgResultado);
                 end;
