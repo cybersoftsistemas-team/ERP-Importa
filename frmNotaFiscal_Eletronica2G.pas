@@ -580,8 +580,7 @@ type
    ,mSinc
    ,ide_tpEmis: Integer;
     mTipoEnvio
-   ,mOrig: string;
-   mPasta: String;
+   ,mOrig, mPasta, marq: String;
   end;
 
 var
@@ -1025,6 +1024,7 @@ Var
     msgResultado, mParam, xml: widestring;
     Util: NFe_Util_2G_Interface;
     res: integer;
+    mlogo: string;
 begin
        if not bEnviar.Enabled then Abort;
        bEnviar.Enabled := false;
@@ -1402,13 +1402,17 @@ begin
                    DANFE_Retrato.FreeOnRelease;
                    DANFE_Retrato.Reset;
                    }
+                   mLogo  := '';
+                   if fileexists(trim(EmpresasLogo_DANFE.AsString)) then begin
+                      mLogo := trim(EmpresasLogo_DANFE.AsString);
+                   end;
 
                    Util := CoUtil.create;
                    xml  := Util.LeArquivoANSI(mDir+'\NFe_'+PedidosNFe_cNF.asstring+'.xml', res, msgResultado);
                    if Res = 7330 then begin
-                      mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+PedidosNFe_cNF.asstring+'.pdf][PASTA='+mDir+']';
+                      mParam := '[IBSCBS][LEIAUTE=3][EXIBECPRODINICIO][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+PedidosNFe_cNF.asstring+'.pdf][PASTA='+mDir+']';
                       res    := util.geraPdfDANFE(xml                      // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
-                                                 ,''                       // informar a forma de identificação do emitente, possibilidades.
+                                                 ,mlogo                    // informar a forma de identificação do emitente, possibilidades.
                                                  ,'S'                      // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
                                                  ,'S'                      // informar S ou N para indicar a impressão do quadro Fatura/Duplicatas, se existir informação o quadro Fatura/Duplicatas será impresso independente do valor informado.   
                                                  ,'S'                      // informar S ou N para indicar a impressão do quadro ISSQN, se existir informação de ISSQN o quadro ISSQN será impresso independente do valor informado.
@@ -4631,6 +4635,7 @@ begin
             Compra := '';
 
             // Monta a NF-e
+            {
             NFE := Util.NFe202006(Trim(EmpresasNFEletronica_Layout.Value)
                                  ,ChaveNFe
                                  ,Ide
@@ -4651,6 +4656,29 @@ begin
                                  ,xmlAut
                                  ,RespTec
                                  ,Intermediador);
+            }                     
+            NFE := Util.NFeRTC(Trim(EmpresasNFEletronica_Layout.Value)
+                              ,ChaveNFe
+                              ,Ide
+                              ,emi
+                              ,''
+                              ,dest
+                              ,retirada
+                              ,entrega
+                              ,mDetalhes
+                              ,total
+                              ,transp
+                              ,cobr
+                              ,pagamento
+                              ,infAdic
+                              ,exporta
+                              ,compra
+                              ,''
+                              ,xmlAut
+                              ,RespTec
+                              ,Intermediador
+                              ,''
+                              ,'');
             Util := nil;
        End;
 
@@ -4676,8 +4704,10 @@ begin
        end;
 
        mDir := mPasta;
+       marq := '\NFe_'+Dados.PedidosNFe_CNF.Value+'.xml';
 
        If not DirectoryExists(mPasta) then ForceDirectories(mPasta);
+       //mPasta := mPasta + '\NFe_'+Dados.PedidosNFe_CNF.Value+'.xml';
        mPasta := mPasta + '\NFe_'+Dados.PedidosNFe_CNF.Value+'.xml';
 
        // Salva o arquivo xml do pedido na pasta temp.
@@ -5682,9 +5712,11 @@ procedure TNotaFiscal_Eletronica2G.bDANFEClick(Sender: TObject);
 var
    Util: NFe_Util_2G_Interface;
    res: integer;
-   xml, mParam:widestring;
+   xml
+  ,mParam:widestring;
+   marq: string;
 begin
-
+{
       DANFE_Retrato.AllowPrintToFile := True;
       DANFE_Retrato.DeviceType       := dtScreen;
       DANFE_Retrato.TextFileName     := '';
@@ -5692,9 +5724,8 @@ begin
       DANFE_Retrato.Print;
       DANFE_Retrato.FreeOnRelease;
       DANFE_Retrato.Reset;
-{
+}
       Util := CoUtil.create;
-
       with Dados, dmFiscal do begin
            mdir := Trim(ConfiguracaoPasta_NFE.Value) + '\'+Trim(stringreplace(EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]));
            If EmpresasMatriz_Filial.AsBoolean = true then
@@ -5711,11 +5742,12 @@ begin
            if ConfiguracaoSeparar_NFEMes.AsBoolean then begin
               mDir := mDir + '\Ano_'+InttoStr(YearOf(NotasData_Emissao.AsDateTime))+'\'+Trim(NomeMes(MonthOf(NotasData_Emissao.AsDateTime)));
            end;
-           XML := Util.LeArquivoANSI(mDir+'\NFe_'+PedidosNFe_CNF.Value+'.xml', res, msgResultado);
-//           XML    := Util.LeArquivoANSI(mDir+'\NFe_42261108947074000303550010000261971064956942.xml', res, msgResultado);
+           
+           mArq := mDir+'\NFe_'+PedidosNFe_cNF.asstring+'_Pedido'+poezero(PedidosNumero.asinteger, 6)+'.xml';
+           xml := Util.LeArquivoANSI(marq, res, msgResultado);
       end;
       if Res = 7330 then begin
-         mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_42261108947074000303550010000261971064956942.PDF][PASTA='+mDir+'\]';
+         mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][EXIBECPRODINICIO][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_42261108947074000303550010000261971064956942.PDF][PASTA='+mDir+'\]';
          res := util.geraPdfDANFE(xml                    // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
                                  ,''                     // informar a forma de identificação do emitente, possibilidades.
                                  ,'S'                    // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
@@ -5726,12 +5758,10 @@ begin
                                  ,mParam                 // Gerar arquivo PDF - informar o nome do arquivo PDF que será gravado, se o conteúdo for omitido, a PDF será gerado para visualização. 
                                  ,msgResultado);
                                  
-         ShellExecute(0, 'open', PChar('c:\temp\teste.pdf'), nil, nil, SW_NORMAL);
-                                  
+         ShellExecute(0, 'open', PChar(xml), nil, nil, SW_NORMAL);
       end else begin
          cMensagens.lines.add(msgResultado);
       end;
-}      
 end;
  
 procedure TNotaFiscal_Eletronica2G.FormCreate(Sender: TObject);
@@ -6441,8 +6471,8 @@ begin
      lHora_Saida.Visible        := cDataHora.Checked;
      lII.Visible                := Dados.PedidosSaida_Entrada.asinteger = 0;
 
-     If FileExists(Dados.EmpresasLogo.Value) then begin
-        iLogo.Picture.LoadFromFile(Dados.EmpresasLogo.Value);
+     If FileExists(Dados.EmpresasLogo_DANFE.Value) then begin
+        iLogo.Picture.LoadFromFile(Dados.EmpresasLogo_DANFE.Value);
         iLogo.Width := Dados.EmpresasLogomarca_Largura.Value;
         iLogo.Left  := (lQuadroEmpresa.Width - Dados.EmpresasLogomarca_Largura.Value)/2;
      End;
@@ -6915,7 +6945,7 @@ begin
      Grade.Enabled := false;
      Grade.UnselectAll;
      Grade.SelectedRows.CurrentRowSelected := True;
-     cDataEntrega.date := iif(DataLimpa(Dados.PedidosData_Entrega.asstring), cDataEmissao.date, Dados.PedidosData_Emissao.value);
+     //cDataEntrega.date := iif(DataLimpa(Dados.PedidosData_Entrega.asstring), cDataEmissao.date, Dados.PedidosData_Emissao.value);
      If Dados.PedidosNumero.AsInteger > 0 then PegaErros;
      Grade.Enabled := true;
 end;
@@ -7067,7 +7097,9 @@ end;
 
 procedure TNotaFiscal_Eletronica2G.bXMLClick(Sender: TObject);
 Var
-    mSel: Integer;
+    mSel, res: Integer;
+    xml, mParam: widestring;
+    Util: NFe_Util_2G_Interface;
 begin
       // Gerar apenas XML do Pedido.
       bEnviar.Enabled := false;
@@ -7083,8 +7115,24 @@ begin
           { Quando precisar testar o salvamento da nota fiscal, habilitar esta linha. e clicar no botão "Apenas Gerar o XML" }
           //SalvarNfe;
 
-          ShowMessage('XML salvo em ' + Trim(Dados.ConfiguracaoPasta_NFe.Value)+'\'+Trim(stringreplace(Dados.EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]))+'_PEDIDO_'+PoeZero(6, Dados.PedidosNumero.Value)+'.xml');
-          ShellExecute(Handle, 'Open', PChar(Trim(Dados.ConfiguracaoPasta_NFe.Value)+'\'+Trim(stringreplace(Dados.EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]))+'_PEDIDO_'+PoeZero(6, Dados.PedidosNumero.Value)+'.xml'), '', '', SW_ShowNormal);
+          Util := CoUtil.create;
+          xml  := Util.LeArquivoANSI(mPasta, res, msgResultado);
+          if Res = 7330 then begin
+             mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][EXIBECPRODINICIO][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO='+mArq+'.PDF][PASTA='+mDir+'\]';
+             res    := util.geraPdfDANFE(xml                    // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
+                                        ,''                     // informar a forma de identificação do emitente, possibilidades.
+                                        ,'S'                    // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
+                                        ,'S'                    // informar S ou N para indicar a impressão do quadro Fatura/Duplicatas, se existir informação o quadro Fatura/Duplicatas será impresso independente do valor informado.   
+                                        ,'S'                    // informar S ou N para indicar a impressão do quadro ISSQN, se existir informação de ISSQN o quadro ISSQN será impresso independente do valor informado.
+                                        ,''                     // informar o número e a data e hora de registro do DPEC quando a NF-e tiver sido emitido em contingência DPEC
+                                        ,'Z'                    // informar L ou T ou B ou Z para indicar a forma de separação dos itens de detalhes.
+                                        ,mParam                 // Gerar arquivo PDF - informar o nome do arquivo PDF que será gravado, se o conteúdo for omitido, a PDF será gerado para visualização. 
+                                        ,msgResultado);
+                                  
+             ShellExecute(0, 'open', PChar(mDir+marq+'.pdf'), nil, nil, SW_NORMAL);
+          end else begin
+             cMensagens.lines.add(msgResultado);
+          end;
       End;
 
       bEnviar.Tag     := 0;

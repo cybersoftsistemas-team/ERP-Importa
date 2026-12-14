@@ -3699,3 +3699,9 @@ update usuarios set PedidoRep_FaturarPed = 0
                    ,PedidoRep_BaixarPed = 0
 where PedidoRep_FaturarPed is null
 go
+
+--[11/12/2026 15:04:00]
+alter table Empresas add Logo_DANFE varchar(120)
+go
+update Empresas set Logo_DANFE = Logo
+go

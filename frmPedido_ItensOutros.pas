@@ -2076,7 +2076,7 @@ begin
                      If TipoNotaMedia_BCR.AsBoolean = true then CalculoBCR;
                   end;
                End;
-
+               {
                ProcessosDOC.Close;
                ProcessosDOC.SQL.Clear;
                ProcessosDOC.SQL.Add('SELECT *');
@@ -2085,6 +2085,7 @@ begin
                ProcessosDOC.SQL.Add('ORDER BY Tipo, Processo');
                ProcessosDOC.ParamByname('pProduto').AsInteger := PedidositensCodigo_Mercadoria.AsInteger;
                ProcessosDOC.Open;
+               }
           End;
        end;
        cProdutoExit(Self);

@@ -867,10 +867,10 @@ begin
                 mDir := mDir + '\Ano_'+InttoStr(YearOf(NotasData_Emissao.AsDateTime))+'\'+Trim(NomeMes(MonthOf(NotasData_Emissao.AsDateTime)));
              end;
 
-             mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+NotasNFe_cNF.asstring+'.pdf][PASTA='+mDir+'\]';
+             mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][EXIBECPRODINICIO][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][VISUALIZAR][ARQUIVO=NFe_'+NotasNFe_cNF.asstring+'.pdf][PASTA='+mDir+'\]';
              mLogo  := '';
-             if fileexists(trim(EmpresasLogo.AsString)) then begin
-                mLogo := trim(EmpresasLogo.AsString);
+             if fileexists(trim(EmpresasLogo_DANFE.AsString)) then begin
+                mLogo := trim(EmpresasLogo_DANFE.AsString);
              end;
              
              if not fileexists(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf') then begin
@@ -888,9 +888,8 @@ begin
                 end else begin
                    showMessage(msgResultado);
                 end;
-             end else begin
-                ShellExecute(0, 'open', PChar(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf'), nil, nil, SW_NORMAL);
              end;
+             ShellExecute(0, 'open', PChar(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf'), nil, nil, SW_NORMAL);
         end;
      end else begin
         ExportaExcel;
@@ -1386,8 +1385,8 @@ end;
 
 procedure TImpressao_DANFE.DANFE_ReimpressaoBeforePrint(Sender: TObject);
 begin
-      If FileExists(Dados.EmpresasLogo.Value) then begin
-         iLogo.Picture.LoadFromFile(Dados.EmpresasLogo.Value);
+      If FileExists(Dados.EmpresasLogo_DANFE.Value) then begin
+         iLogo.Picture.LoadFromFile(Dados.EmpresasLogo_DANFE.Value);
          iLogo.Width := Dados.EmpresasLogomarca_Largura.Value;
          iLogo.Left  := (lQuadroEmpresa.Width - Dados.EmpresasLogomarca_Largura.Value)/2;
       End;

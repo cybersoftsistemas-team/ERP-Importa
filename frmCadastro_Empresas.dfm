@@ -4,7 +4,7 @@ object Cadastro_Empresas: TCadastro_Empresas
   HelpContext = 102
   BorderStyle = bsDialog
   Caption = 'Cadastro_Empresas'
-  ClientHeight = 704
+  ClientHeight = 733
   ClientWidth = 639
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
@@ -64,12 +64,13 @@ object Cadastro_Empresas: TCadastro_Empresas
   end
   object Panel1: TPanel
     Left = 0
-    Top = 674
+    Top = 703
     Width = 639
     Height = 30
     Align = alBottom
     BevelOuter = bvLowered
     TabOrder = 0
+    ExplicitTop = 674
     DesignSize = (
       639
       30)
@@ -118,13 +119,14 @@ object Cadastro_Empresas: TCadastro_Empresas
     Left = 5
     Top = 50
     Width = 629
-    Height = 618
-    ActivePage = pSPEDFiscal
+    Height = 647
+    ActivePage = pCadastrais
     TabHeight = 24
     TabOrder = 1
     object pCadastrais: TTabSheet
       Caption = 'Dados da &Empresa'
       Enabled = False
+      ExplicitHeight = 584
       object cCodigo: TDBEdit
         Left = 97
         Top = 3
@@ -1391,14 +1393,14 @@ object Cadastro_Empresas: TCadastro_Empresas
         Left = 3
         Top = 445
         Width = 610
-        Height = 87
+        Height = 164
         Caption = 'Logomarca'
         TabOrder = 38
         object StaticText91: TStaticText
           Left = 6
           Top = 25
-          Width = 52
-          Height = 21
+          Width = 70
+          Height = 22
           AutoSize = False
           BevelInner = bvNone
           BevelKind = bkSoft
@@ -1418,9 +1420,9 @@ object Cadastro_Empresas: TCadastro_Empresas
           StyleElements = []
         end
         object cLogo: TFilenameEdit
-          Left = 60
+          Left = 76
           Top = 25
-          Width = 431
+          Width = 411
           Height = 21
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clWindowText
@@ -1436,8 +1438,8 @@ object Cadastro_Empresas: TCadastro_Empresas
         object StaticText25: TStaticText
           Left = 6
           Top = 48
-          Width = 52
-          Height = 21
+          Width = 70
+          Height = 22
           AutoSize = False
           BevelInner = bvNone
           BevelKind = bkSoft
@@ -1457,7 +1459,7 @@ object Cadastro_Empresas: TCadastro_Empresas
           StyleElements = []
         end
         object DBEdit50: TDBEdit
-          Left = 60
+          Left = 76
           Top = 48
           Width = 40
           Height = 21
@@ -1475,18 +1477,78 @@ object Cadastro_Empresas: TCadastro_Empresas
         end
         object Panel2: TPanel
           Left = 495
-          Top = 11
+          Top = 12
           Width = 111
           Height = 71
           BorderStyle = bsSingle
           ParentColor = True
           TabOrder = 4
           object iLogo: TImage
-            Left = 0
-            Top = 0
+            Left = 1
+            Top = 1
             Width = 105
             Height = 65
+            Align = alClient
             Stretch = True
+            ExplicitLeft = -7
+          end
+        end
+        object StaticText61: TStaticText
+          Left = 6
+          Top = 85
+          Width = 70
+          Height = 22
+          AutoSize = False
+          BevelInner = bvNone
+          BevelKind = bkSoft
+          BevelOuter = bvSpace
+          BorderStyle = sbsSunken
+          Caption = 'Logo DANFE'
+          Color = 7293440
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWhite
+          Font.Height = -11
+          Font.Name = 'Calibri'
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+          TabOrder = 5
+          Transparent = False
+          StyleElements = []
+        end
+        object cLogoDANFE: TFilenameEdit
+          Left = 76
+          Top = 85
+          Width = 411
+          Height = 21
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clWindowText
+          Font.Height = -11
+          Font.Name = 'Tahoma'
+          Font.Style = [fsBold]
+          NumGlyphs = 1
+          ParentFont = False
+          TabOrder = 6
+          Text = 'cLogo'
+          OnExit = cLogoExit
+        end
+        object Panel4: TPanel
+          Left = 495
+          Top = 86
+          Width = 111
+          Height = 71
+          BorderStyle = bsSingle
+          ParentColor = True
+          TabOrder = 7
+          object iLogoDANFE: TImage
+            Left = 1
+            Top = 1
+            Width = 105
+            Height = 65
+            Align = alClient
+            Stretch = True
+            ExplicitLeft = 0
+            ExplicitTop = 0
           end
         end
       end
@@ -1687,6 +1749,7 @@ object Cadastro_Empresas: TCadastro_Empresas
       Caption = '&Contador'
       Enabled = False
       ImageIndex = 2
+      ExplicitHeight = 584
       object StaticText26: TStaticText
         Left = 2
         Top = 3
@@ -2540,6 +2603,7 @@ object Cadastro_Empresas: TCadastro_Empresas
       Caption = '&Representante Legal'
       Enabled = False
       ImageIndex = 5
+      ExplicitHeight = 584
       object StaticText100: TStaticText
         Left = 2
         Top = 3
@@ -3393,6 +3457,7 @@ object Cadastro_Empresas: TCadastro_Empresas
       Caption = '&Par'#226'metros'
       Enabled = False
       ImageIndex = 1
+      ExplicitHeight = 584
       object DBRadioGroup1: TDBRadioGroup
         Left = 1
         Top = 515
@@ -5252,6 +5317,7 @@ object Cadastro_Empresas: TCadastro_Empresas
       Caption = '&SPED'
       Enabled = False
       ImageIndex = 3
+      ExplicitHeight = 584
       object DBCheckBox9: TDBCheckBox
         Left = 4
         Top = 527
@@ -6275,6 +6341,7 @@ object Cadastro_Empresas: TCadastro_Empresas
       Caption = 'Rede / &Internet'
       Enabled = False
       ImageIndex = 4
+      ExplicitHeight = 584
       object StaticText41: TStaticText
         Left = 4
         Top = 3
@@ -6868,6 +6935,7 @@ object Cadastro_Empresas: TCadastro_Empresas
       Caption = 'E-Mail'
       Enabled = False
       ImageIndex = 7
+      ExplicitHeight = 584
       object StaticText142: TStaticText
         Left = 4
         Top = 3
@@ -7560,6 +7628,7 @@ object Cadastro_Empresas: TCadastro_Empresas
     object TabSheet1: TTabSheet
       Caption = 'Autoriza'#231#245'es NF-e'
       ImageIndex = 6
+      ExplicitHeight = 584
       object Label1: TLabel
         Left = 8
         Top = 16

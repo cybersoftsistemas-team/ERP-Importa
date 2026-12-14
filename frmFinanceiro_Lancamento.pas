@@ -1549,6 +1549,7 @@ begin
                 //SQL.SaveToFile('c:\temp\Adiantamentos.SQL');
                 tAdiantamentos.Open;
            end;
+           {
            with tBeneAdiant do begin
                 SQL.Clear;
                 SQL.Add('select distinct');
@@ -1557,12 +1558,36 @@ begin
                 SQL.Add('      ,Beneficiario = iif(pr.Tipo = ''P'',(select Nome from Fornecedores fr where fr.Codigo = pr.Fornecedor), (select Nome from Clientes cl where cl.Codigo = pr.Cliente))');
                 SQL.Add('from PagarReceber pr');
                 sql.Add('where Processo = :pProcesso');
+                sql.Add('and Tipo = PagarReceberTipo.AsString');
                 if ConfiguracaoCompartilhar_Classificacao.AsBoolean = true then
                    sql.Add('and (select Adiantamento FROM Cybersoft_Cadastros.dbo.ClassificacaoFinanceira where Codigo = Classificacao) = 1')
                 else
                    sql.Add('and (select Adiantamento from ClassificacaoFinanceira where Codigo = Classificacao) = 1');
                 sql.Add('order by Beneficiario, CNPJ, Adiantamento_Numero');
                 ParamByName('pProcesso').AsString := PagarReceberProcesso.AsString;
+                //sql.SaveToFile('c:\temp\Beneficiario_Adiantamentos.SQL');
+                Open;
+           end;
+           }
+           with tBeneAdiant do begin
+                SQL.Clear;
+                sql.add('select distinct');
+                sql.add('       CNPJ                = case pr.Tipo when ''P'' then fr.CNPJ else cl.CNPJ end');
+                sql.add('      ,Adiantamento_Numero = case pr.Tipo when ''P'' then pr.Fornecedor else pr.Cliente end');
+                sql.add('      ,Beneficiario        = case pr.Tipo when ''P'' then fr.Nome else cl.Nome end');
+                sql.add('from PagarReceber pr');
+                sql.add('left join Fornecedores fr on fr.Codigo = pr.Fornecedor and pr.Tipo = ''P'' ');
+                sql.add('left join Clientes cl on cl.Codigo = pr.Cliente and pr.Tipo = ''R'' ');
+                if ConfiguracaoCompartilhar_Classificacao.AsBoolean = true then
+                   sql.add('inner join Cybersoft_Cadastros.dbo.ClassificacaoFinanceira cf on cf.Codigo = pr.Classificacao')
+                else
+                   sql.add('inner join ClassificacaoFinanceira cf on cf.Codigo = pr.Classificacao');
+                sql.Add('where pr.Processo = :Proc');
+                sql.Add('and pr.Tipo = :Tipo');
+                sql.add('and cf.Adiantamento = 1');
+                sql.Add('order by Beneficiario, CNPJ, Adiantamento_Numero');
+                ParamByName('Proc').AsString := PagarReceberProcesso.AsString;
+                ParamByName('Tipo').AsString := PagarReceberTipo.AsString;
                 //sql.SaveToFile('c:\temp\Beneficiario_Adiantamentos.SQL');
                 Open;
            end;
@@ -1644,6 +1669,7 @@ begin
                //SQL.SaveToFile('c:\temp\Adiantamentos.SQL');
                tAdiantamentos.Open;
           end;
+          {
           with tBeneAdiant do begin
                SQL.Clear;
                SQL.Add('select distinct');
@@ -1658,6 +1684,29 @@ begin
                   sql.Add('and (select Adiantamento from ClassificacaoFinanceira where Codigo = Classificacao) = 1');
                sql.Add('order by Beneficiario, CNPJ, Adiantamento_Numero');
                ParamByName('pProcesso').AsString := PagarReceberProcesso.AsString;
+               //sql.SaveToFile('c:\temp\Beneficiario_Adiantamentos.SQL');
+               Open;
+          end;
+          }
+          with tBeneAdiant do begin
+               SQL.Clear;
+               sql.add('select distinct');
+               sql.add('       CNPJ                = case pr.Tipo when ''P'' then fr.CNPJ else cl.CNPJ end');
+               sql.add('      ,Adiantamento_Numero = case pr.Tipo when ''P'' then pr.Fornecedor else pr.Cliente end');
+               sql.add('      ,Beneficiario        = case pr.Tipo when ''P'' then fr.Nome else cl.Nome end');
+               sql.add('from PagarReceber pr');
+               sql.add('left join Fornecedores fr on fr.Codigo = pr.Fornecedor and pr.Tipo = ''P'' ');
+               sql.add('left join Clientes cl on cl.Codigo = pr.Cliente and pr.Tipo = ''R'' ');
+               if ConfiguracaoCompartilhar_Classificacao.AsBoolean = true then
+                  sql.add('inner join Cybersoft_Cadastros.dbo.ClassificacaoFinanceira cf on cf.Codigo = pr.Classificacao')
+               else
+                  sql.add('inner join ClassificacaoFinanceira cf on cf.Codigo = pr.Classificacao');
+               sql.Add('where pr.Processo = :Proc');
+               sql.Add('and pr.Tipo = :Tipo');
+               sql.add('and cf.Adiantamento = 1');
+               sql.Add('order by Beneficiario, CNPJ, Adiantamento_Numero');
+               ParamByName('Proc').AsString := PagarReceberProcesso.AsString;
+               ParamByName('Tipo').AsString := PagarReceberTipo.AsString;
                //sql.SaveToFile('c:\temp\Beneficiario_Adiantamentos.SQL');
                Open;
           end;

@@ -114,8 +114,8 @@ object Impressao_DANFE: TImpressao_DANFE
       TabOrder = 1
     end
     object bDANFE: TButton
-      Left = 899
-      Top = 1
+      Left = 894
+      Top = 3
       Width = 66
       Height = 28
       Cursor = crHandPoint

@@ -1,8 +1,75 @@
 FlexDocs Documentos Eletrônicos
 
-DLL de utilidades da NF-e - NFe_Util_2G_v5.06 (C) 2008-2026 - Todos os direitos reservados
+DLL de utilidades da NF-e - NFe_Util_2G_v5.06d (C) 2008-2026 - Todos os direitos reservados
 
 Vide guia on-line, disponível em www.flexdocs.net/guiaNFe
+
+2026-12-08
+
+ * [RTC-5.0.6d-001] - Correção na apresentação das informações complementares em nova página quando o DANFE ocupar uma única página.
+
+ * [RTC-5.0.6d-002] - [EVITAR LINHA ORFAO] - Para tentar evitar que um item seja impresso em duas páginas, o controle pode falhar se um item necessitar de  mais de 4 linhas em razão da descrição e as informações adicionais do produto forem muito extensa e ocuparem mais de 4 linhas, também vai falhar no primeiro item do DANFE em orientação paisagem e não existir espaço suficiente para gerar o item;
+
+ * [RTC-5.0.6d-003] - [SEM FATURA] - corrigir comportamento.
+
+ * [RTC-5.0.6d-004] - vUnComLiq - não gerar a tag quando o vProdLiq = 0
+
+ * [RTC-5.0.6d-005] - [DANFE] - força a geração do DANFE "antigo" no geraPdfDANFE ignorando a existência da tag <IBSCBS>.
+
+ * [RTC-5.0.6d-006] - Alteração para que o valor da tag vTotNF seja informado como VALOR TOTAL DA NOTA em substituição ao valor da tag vNF, torna sem efeito a Opção [VNFTOT] 
+
+ * [RTC-5.0.6d-007] - Alteração para mostrar a coluna VLR TOTAL com o somatório vProd + vIBS + vCBS + vIS e a coluna VLR UNIT com o resultado do (vProd + vIBS + vCBS + vIS) / vCom
+
+ * [RTC-5.0.6d-008] - [VPROD] - gera o PDF utilizando os valores do vProd e vUnCom informados no XML sem acrescentar o vIBS. vCBS e vIS.
+
+ * [RTC-5.0.6d-009] - Tratamento para evitar erro na aplicação quando não existir a tag CST do ICMS no XML (NF-e de débito/crédito não tem o grupo ICMS).
+
+
+2026-12-03
+
+ * [RTC-5.0.6c-001] - Correção do valor da base de cálculo do IS no DANFE
+
+ * [RTC-5.0.6c-002] - Redução no tamanho da fonte da UND no DANFE e deslocamento para uma linha abaixo
+
+ * [RTC-5.0.6c-003] - Opção [CSOSN] para substituir a literal "CST" por "CSOSN" no DANFE
+
+ * [RTC-5.0.6c-004] - Correção da verificação da necessidade de iniciar uma nova página para evitar que a última linha da página invada o quadro DADOS ADICIONAIS.
+
+ * [RTC-5.0.6c-005] - Opção [VNFTOT] para que o valor da tag vTotNF seja informado como VALOR TOTAL DA NOTA em substituição ao valor da tag vNF
+
+2026-12-01
+
+ * [RTC-5.0.6b-001] - Correção para mostrar [MENSAGEM=textoMensagem]
+
+ * [RTC-5.0.6b-002] - Correção para destacar o item da nota fiscal com uso de fundo colorido [ZEBRADO=cor] 
+
+ * [RTC-5.0.6b-003] - Correção na informação do Valor do IBS/CBS da monofasia no total
+
+ * [RTC-5.0.6b-004] - [SEM ISSQN] - não gerar o quadro "CÁLCULO DO ISSQN" quando inexistirem informações.
+
+ * [RTC-5.0.6b-005] - [SEM FATURA] - não gerar o quadro "FATURA/DUPLICATAS" quando inexistirem informações.
+
+ * [RTC-5.0.6b-006] - [SEM IBS/CBS] - não gerar as linhas com campos de exibição condicionada do "TOTAL DO IBS/CBS/IS" quando inexistirem informações da linha.
+
+ * [RTC-5.0.6b-007] - [SEM ICMS/IPI] - não gerar as linhas com campos de exibição condicionada do "TOTAL DO ICMS/IPI" quando inexistirem informações da linha.
+
+ * [RTC-5.0.6b-008] - [SEM TRANSPORTE] - não gerar o quadro "TRANSPORTADOR/VOLUMES TRANSPORTADOS" quando o campo modFrete = "9-sem frete".
+
+ * [RTC-5.0.6b-009] - [BORDA] -> desenha borda externa do documento
+
+ * [RTC-5.0.6b-010] - [EXIBECPRODINICIO] - acrescenta o cProd - campo código do produto no início da descrição do produto                     
+
+ * [RTC-5.0.6b-011] - [EXIBECPRODFINAL] - acrescenta o cProd - campo código do produto no fim da descrição do produto
+
+ * [RTC-5.0.6b-012] - correção na sublinhamento da coluna Base de Cálculo 
+
+ * [RTC-5.0.6b-013] - adequação da exibição do endereço do emitente
+
+ * [RTC-5.0.6b-014] - [MarcaDagua=xml] - marca da agua, sem comprovação de funcionamento
+
+ * [RTC-5.0.6b-015] - [MENSAGEMRECIBO=] - Correção para substituir a mensagem do recibo
+
+ * [RTC-5.0.6b-016] - Alteração para não gerar o vProdLiq, vUnComLiq e  vProdLiqTot quando informado zero ou vazio.
 
 
 2026-11-27

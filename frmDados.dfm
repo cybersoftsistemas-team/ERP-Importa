@@ -10,6 +10,7 @@ object Dados: TDados
     Options.KeepDesignConnected = False
     Username = 'sa'
     Server = 'SERVER-DADOS'
+    Connected = True
     LoginPrompt = False
     Left = 16
     Top = 14
@@ -76,7 +77,7 @@ object Dados: TDados
         'l, Layout_Estoque, Ultimo_NSU, UF_WEBServiceEPEC, Licensa_CTE_Ut' +
         'il, UF_WebServiceCTe, Email_Criptografia, Email_MsgFollowUp, FCP' +
         '_Interno, ImportarPlanPed_Bloqueado, Email_MsgPedidos, PISCOFINS' +
-        '_F100Financ)'
+        '_F100Financ, Logo_DANFE)'
       'VALUES'
       
         '  (:Codigo, :Matriz_Filial, :Numero_Filial, :Razao_Social, :Nome' +
@@ -139,7 +140,7 @@ object Dados: TDados
         'Lancamento_Contabil, :Layout_Estoque, :Ultimo_NSU, :UF_WEBServic' +
         'eEPEC, :Licensa_CTE_Util, :UF_WebServiceCTe, :Email_Criptografia' +
         ', :Email_MsgFollowUp, :FCP_Interno, :ImportarPlanPed_Bloqueado, ' +
-        ':Email_MsgPedidos, :PISCOFINS_F100Financ)')
+        ':Email_MsgPedidos, :PISCOFINS_F100Financ, :Logo_DANFE)')
     SQLDelete.Strings = (
       'DELETE FROM EMPRESAS'
       'WHERE'
@@ -269,7 +270,7 @@ object Dados: TDados
         'Email_MsgFollowUp = :Email_MsgFollowUp, FCP_Interno = :FCP_Inter' +
         'no, ImportarPlanPed_Bloqueado = :ImportarPlanPed_Bloqueado, Emai' +
         'l_MsgPedidos = :Email_MsgPedidos, PISCOFINS_F100Financ = :PISCOF' +
-        'INS_F100Financ'
+        'INS_F100Financ, Logo_DANFE = :Logo_DANFE'
       'WHERE'
       '  Codigo = :Old_Codigo')
     SQLRefresh.Strings = (
@@ -331,7 +332,7 @@ object Dados: TDados
         'tabil, Layout_Estoque, Ultimo_NSU, UF_WEBServiceEPEC, Licensa_CT' +
         'E_Util, UF_WebServiceCTe, Email_Criptografia, Email_MsgFollowUp,' +
         ' FCP_Interno, ImportarPlanPed_Bloqueado, Email_MsgPedidos, PISCO' +
-        'FINS_F100Financ FROM EMPRESAS'
+        'FINS_F100Financ, Logo_DANFE FROM EMPRESAS'
       'WHERE'
       '  Codigo = :Codigo')
     SQLLock.Strings = (
@@ -1398,6 +1399,10 @@ object Dados: TDados
     object EmpresasPISCOFINS_F100Financ: TBooleanField
       FieldName = 'PISCOFINS_F100Financ'
     end
+    object EmpresasLogo_DANFE: TStringField
+      FieldName = 'Logo_DANFE'
+      Size = 120
+    end
   end
   object dsEmpresas: TDataSource
     DataSet = Empresas
@@ -1680,6 +1685,7 @@ object Dados: TDados
     RefreshOptions = [roAfterInsert, roAfterUpdate, roBeforeEdit]
     BeforePost = ClientesBeforePost
     BeforeDelete = ClientesBeforeDelete
+    Active = True
     Left = 45
     Top = 105
     object ClientesCodigo: TIntegerField
@@ -2651,6 +2657,7 @@ object Dados: TDados
     RefreshOptions = [roAfterInsert, roAfterUpdate, roBeforeEdit]
     BeforePost = FornecedoresBeforePost
     BeforeDelete = FornecedoresBeforeDelete
+    Active = True
     Left = 169
     Top = 105
     object FornecedoresCodigo: TIntegerField
@@ -15573,6 +15580,7 @@ object Dados: TDados
     Options.KeepDesignConnected = False
     Username = 'sa'
     Server = 'SERVER-DADOS'
+    Connected = True
     LoginPrompt = False
     Left = 90
     Top = 14

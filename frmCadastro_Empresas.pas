@@ -383,6 +383,10 @@ type
     StaticText20: TStaticText;
     DBMemo2: TDBMemo;
     DBCheckBox5: TDBCheckBox;
+    StaticText61: TStaticText;
+    cLogoDANFE: TFilenameEdit;
+    Panel4: TPanel;
+    iLogoDANFE: TImage;
     procedure bSairClick(Sender: TObject);
     procedure NavegaClick(Sender: TObject; Button: TNavigateBtn);
     procedure FormShow(Sender: TObject);
@@ -546,6 +550,7 @@ begin
             Dados.EmpresasRegime_Apuracao.Clear;
 
          Dados.EmpresasLogo.Value       := AnsiString(cLogo.FileName);
+         Dados.EmpresasLogo_DANFE.Value := AnsiString(cLogoDANFE.FileName);
          Dados.EmpresasAssinatura.Value := AnsiString(cAssinatura.FileName);
 
          //LogDados(Dados.Empresas, '('+Dados.EmpresasCodigo.AsString + ') '+Dados.EmpresasRazao_Social.AsString+ ', CNPJ'+Dados.EmpresasCNPJ.AsString, Dados.Empresas.State);
@@ -661,12 +666,16 @@ procedure TCadastro_Empresas.cCodigoChange(Sender: TObject);
 begin
       cRegime.ItemIndex    := Dados.EmpresasRegime_Apuracao.Value -1;
       cLogo.FileName       := Dados.EmpresasLogo.AsString;
+      cLogoDANFE.FileName  := Dados.EmpresasLogo_DANFE.AsString;
       cAssinatura.FileName := Dados.EmpresasAssinatura.AsString;
       iLogo.Picture        := nil;
+      iLogoDANFE.Picture   := nil;
       iAssinatura.Picture  := nil;
       if cLogo.FileName <> '' then begin
-         if FileExists(cLogo.FileName) then
-            iLogo.Picture.LoadFromFile(cLogo.FileName);
+         if FileExists(cLogo.FileName) then iLogo.Picture.LoadFromFile(cLogo.FileName);
+      end;
+      if cLogoDANFE.FileName <> '' then begin
+         if FileExists(cLogoDANFE.FileName) then iLogoDANFE.Picture.LoadFromFile(cLogoDANFE.FileName);
       end;
       if cAssinatura.FileName <> '' then begin
          if FileExists(cAssinatura.FileName) then
@@ -928,6 +937,7 @@ end;
 procedure TCadastro_Empresas.cLogoExit(Sender: TObject);
 begin
       If FileExists(cLogo.Text) then iLogo.Picture.LoadFromFile(cLogo.Text);
+      If FileExists(cLogoDANFE.Text) then iLogoDANFE.Picture.LoadFromFile(cLogoDANFE.Text);
 end;
 
 procedure TCadastro_Empresas.Button1Click(Sender: TObject);
