@@ -682,6 +682,7 @@ type
     procedure ZerarDupl;
     procedure gDadosNFBeforePrint(Sender: TObject);
   private
+    function UnificarPDF(pArquivos: TStrings; pDestino: String): Boolean;
     { Private declarations }
   public
     { Public declarations }
@@ -818,6 +819,8 @@ begin
      tbNotas.Close;
 end;
 }
+
+(*
 procedure TImpressao_DANFE.bDANFEClick(Sender: TObject);
 Var
    mNotas: WideString;
@@ -895,7 +898,154 @@ begin
         ExportaExcel;
      end;
 end;
+*)
+procedure TImpressao_DANFE.bDANFEClick(Sender: TObject);
+Var
+   mNotas: WideString;
+   mSel: Integer;
+   Util: NFe_Util_2G_Interface;
+   res: integer;
+   xml, mdir, mParam, mLogo:widestring;
+   mArquivos: TStringList;
+   mDest: string;
+begin
+     lData_EntradaSaida.Visible := cDataHora.Checked;
+     lHora_Saida.Visible        := cDataHora.Checked;
+     with dmFiscal do begin
+          Notas.DisableControls;
+          mNotas := '';
+          screen.Cursor := crSQLWait;
+          for mSel := 0 to Grade.SelectedRows.Count-1 do begin
+              Grade.DataSource.DataSet.GotoBookMark((Grade.SelectedRows.Items[mSel]));
+              If Trim(mNotas) <> '' then begin
+                 mNotas := mNotas + ','+QuotedStr(Trim(NotasNFe_cNF.AsString));
+              end else begin
+                 mNotas := QuotedStr(Trim(NotasNFe_cNF.AsString));
+              End;
+          end;
+          if mNotas = '' then begin
+             ShowMessage('Nenhuma nota fiscal selecionada para impressão!');
+             Abort;
+          end;
+          screen.Cursor := crDefault;
+          Notas.EnableControls;
+     end;
+     
+     if cExcel.Checked = false then begin
+        mArquivos := TStringList.Create;
+        Util      := CoUtil.create;
+        with Dados, dmFiscal do begin
+             mdir := Trim(ConfiguracaoPasta_NFE.Value) + '\'+Trim(stringreplace(EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]));
+             If EmpresasMatriz_Filial.AsBoolean = true then
+                mDir := mDir + '_Matriz'
+             else
+                mDir := mDir + '_Filial'+PoeZero(2, EmpresasNumero_Filial.AsInteger);
 
+             if ConfiguracaoSeparar_NFE.AsBoolean then begin
+                if NotasSaida_Entrada.AsInteger = 0 then
+                   mDir := mDir + '\ENTRADAS'
+                else
+                   mDir := mDir + '\SAIDAS'
+             end;
+             if ConfiguracaoSeparar_NFEMes.AsBoolean then begin
+                mDir := mDir + '\Ano_'+InttoStr(YearOf(NotasData_Emissao.AsDateTime))+'\'+Trim(NomeMes(MonthOf(NotasData_Emissao.AsDateTime)));
+             end;
+
+             mLogo  := '';
+             if fileexists(trim(EmpresasLogo_DANFE.AsString)) then begin
+                mLogo := trim(EmpresasLogo_DANFE.AsString);
+             end;
+
+             for mSel := 0 to Grade.SelectedRows.Count-1 do begin
+                 Grade.DataSource.DataSet.GotoBookMark((Grade.SelectedRows.Items[mSel]));
+                 mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][EXIBECPRODINICIO][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][ARQUIVO=NFe_'+NotasNFe_cNF.asstring+'.pdf][PASTA='+mDir+'\]';
+                 // Se não existe o arquivo pdf na pasta, gera um novo.
+                 xml := '';
+                 if fileexists(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.xml') then begin
+                    xml := Util.LeArquivoANSI(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.xml', res, msgResultado);
+                    if res = 7330 then begin
+                       res := util.geraPdfDANFE(xml                     // informar uma string com o XML da NF-e ou procNFe que deseja gerar o PDF.
+                                               ,mLogo                   // informar a forma de identificação do emitente, possibilidades.
+                                               ,'S'                     // informar S ou I para indicar a posição onde será gerado o quadro do Recibo de Entrega: posição [S]uperior ou posição [I]nferior].
+                                               ,'S'                     // informar S ou N para indicar a impressão do quadro Fatura/Duplicatas, se existir informação o quadro Fatura/Duplicatas será impresso independente do valor informado.
+                                               ,'S'                     // informar S ou N para indicar a impressão do quadro ISSQN, se existir informação de ISSQN o quadro ISSQN será impresso independente do valor informado.
+                                               ,''                      // informar o número e a data e hora de registro do DPEC quando a NF-e tiver sido emitido em contingência DPEC.
+                                               ,'Z'                     // informar L ou T ou B ou Z para indicar a forma de separação dos itens de detalhes.
+                                               ,mParam                  // Gerar arquivo PDF.
+                                               ,msgResultado);
+                    end;
+                    // Adicionando pdfs a lista.
+                    mArquivos.Add(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf');
+                 end;
+             end;
+             mDest := mDir+'\DANFES_'+FormatDateTime('ddmmyyyy', now)+'.pdf';
+             if UnificarPDF(mArquivos, mDest) then begin   
+                ShellExecute(0, 'open', PChar(mDest), nil, nil, SW_SHOWNORMAL);
+             end;
+        end;      
+     end else begin
+        ExportaExcel;
+     end;
+end;
+
+function TImpressao_DANFE.UnificarPDF(pArquivos: TStrings; pDestino: String): Boolean;
+var
+   mQPDF    : String;
+   mComando : String;
+   mStartup : TStartupInfo;
+   mProcesso: TProcessInformation;
+   mRetorno : DWORD;
+   i        : Integer;
+begin
+     Result := False;
+     if pArquivos.Count = 0 then Exit;
+     mQPDF := ExtractFilePath(Application.ExeName)+'QPDF\qpdf.exe';
+     if not FileExists(mQPDF) then raise Exception.Create('Executável QPDF não encontrado!');
+     mComando := '"'+mQPDF+'" --empty --pages';
+     for i := 0 to pArquivos.Count-1 do begin
+         if not FileExists(pArquivos[i]) then
+            raise Exception.Create('Arquivo não encontrado: '+pArquivos[i]);
+
+         if SameText(ExpandFileName(pArquivos[i]), ExpandFileName(pDestino)) then
+            raise Exception.Create('O destino não pode ser um dos arquivos de origem!');
+
+         mComando := mComando+' "'+pArquivos[i]+'"';
+     end;
+
+     mComando := mComando+' -- "'+pDestino+'"';
+
+     FillChar(mStartup, SizeOf(mStartup), 0);
+     FillChar(mProcesso, SizeOf(mProcesso), 0);
+
+     mStartup.cb          := SizeOf(mStartup);
+     mStartup.dwFlags     := STARTF_USESHOWWINDOW;
+     mStartup.wShowWindow := SW_HIDE;
+
+     UniqueString(mComando);
+
+     if not CreateProcess(PChar(mQPDF),
+                          PChar(mComando),
+                          nil,
+                          nil,
+                          False,
+                          CREATE_NO_WINDOW,
+                          nil,
+                          nil,
+                          mStartup,
+                          mProcesso) then
+        RaiseLastOSError;
+
+     try
+        WaitForSingleObject(mProcesso.hProcess, INFINITE);
+        if not GetExitCodeProcess(mProcesso.hProcess, mRetorno) then RaiseLastOSError;
+        Result := (mRetorno = 0) and FileExists(pDestino);
+        if not Result then raise Exception.Create('Erro ao unificar PDFs. Código: '+IntToStr(mRetorno));
+     finally
+        CloseHandle(mProcesso.hThread);
+        CloseHandle(mProcesso.hProcess);
+     end;
+end;
+    
 procedure TImpressao_DANFE.FormCreate(Sender: TObject);
 begin
      If FileExists('fundo_barra.bmp') then Image2.Picture.LoadFromFile('fundo_barra.bmp');
@@ -1925,6 +2075,72 @@ begin
           Obj := FindComponent('lValorDupl'+InttoStr(i));
           if Obj <> nil then (Obj as TppLabel).Caption := '';
       end;
+end;
+
+function UnificarPDF(pArquivos: TStrings; pDestino: String): Boolean;
+var
+   mQPDF: String;
+   mComando: String;
+   mStartup: TStartupInfo;
+   mProcesso: TProcessInformation;
+   mRetorno: DWORD;
+   i: Integer;
+begin
+     Result := False;
+     if pArquivos.Count = 0 then Exit;
+     mQPDF := ExtractFilePath(Application.ExeName)+'QPDF\qpdf.exe';
+     if not FileExists(mQPDF) then
+        raise Exception.Create('Executável QPDF não encontrado!');
+
+     mComando := '"'+mQPDF+'" --empty --pages';
+
+     for i := 0 to pArquivos.Count-1 do begin
+         if not FileExists(pArquivos[i]) then
+            raise Exception.Create('Arquivo não encontrado: '+pArquivos[i]);
+
+         if SameText(ExpandFileName(pArquivos[i]), ExpandFileName(pDestino)) then
+            raise Exception.Create('O destino não pode ser um dos arquivos de origem!');
+
+         mComando := mComando+' "'+pArquivos[i]+'"';
+     end;
+
+     mComando := mComando+' -- "'+pDestino+'"';
+
+     FillChar(mStartup, SizeOf(mStartup), 0);
+     FillChar(mProcesso, SizeOf(mProcesso), 0);
+
+     mStartup.cb          := SizeOf(mStartup);
+     mStartup.dwFlags     := STARTF_USESHOWWINDOW;
+     mStartup.wShowWindow := SW_HIDE;
+
+     UniqueString(mComando);
+
+     if not CreateProcess(PChar(mQPDF),
+                          PChar(mComando),
+                          nil,
+                          nil,
+                          False,
+                          CREATE_NO_WINDOW,
+                          nil,
+                          nil,
+                          mStartup,
+                          mProcesso) then
+        RaiseLastOSError;
+
+     try
+        WaitForSingleObject(mProcesso.hProcess, INFINITE);
+
+        if not GetExitCodeProcess(mProcesso.hProcess, mRetorno) then
+           RaiseLastOSError;
+
+        Result := (mRetorno = 0) and FileExists(pDestino);
+
+        if not Result then
+           raise Exception.Create('Erro ao unificar PDFs. Código: '+IntToStr(mRetorno));
+     finally
+        CloseHandle(mProcesso.hThread);
+        CloseHandle(mProcesso.hProcess);
+     end;
 end;
 
 

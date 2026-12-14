@@ -3,7 +3,7 @@ object Impressao_DANFE: TImpressao_DANFE
   Top = 237
   BorderStyle = bsDialog
   Caption = 'Impressao_DANFE'
-  ClientHeight = 642
+  ClientHeight = 625
   ClientWidth = 1033
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
@@ -65,15 +65,12 @@ object Impressao_DANFE: TImpressao_DANFE
   end
   object Panel1: TPanel
     Left = 0
-    Top = 612
+    Top = 595
     Width = 1033
     Height = 30
     Align = alBottom
     BevelOuter = bvLowered
     TabOrder = 0
-    DesignSize = (
-      1033
-      30)
     object bSair: TButton
       Left = 966
       Top = 1
@@ -81,7 +78,7 @@ object Impressao_DANFE: TImpressao_DANFE
       Height = 28
       Cursor = crHandPoint
       Hint = 'Fecha a janela atual e cancela os processos pendentes.'
-      Anchors = [akTop, akRight]
+      Align = alRight
       Caption = '&Sair'
       ParentShowHint = False
       ShowHint = True
@@ -96,6 +93,7 @@ object Impressao_DANFE: TImpressao_DANFE
       Cursor = crHandPoint
       DataSource = dmFiscal.dsNotas
       VisibleButtons = [nbFirst, nbPrior, nbNext, nbLast]
+      Align = alLeft
       Ctl3D = True
       Hints.Strings = (
         'Vai para o primeiro registro.'
@@ -114,13 +112,13 @@ object Impressao_DANFE: TImpressao_DANFE
       TabOrder = 1
     end
     object bDANFE: TButton
-      Left = 894
-      Top = 3
-      Width = 66
+      Left = 540
+      Top = 1
+      Width = 72
       Height = 28
       Cursor = crHandPoint
       Hint = 'Gerar as Notas Fiscais Eletr'#244'nicas e enviar.'
-      Anchors = [akTop, akRight]
+      Align = alLeft
       Caption = '&Imprimir'
       ParentShowHint = False
       ShowHint = True
@@ -132,6 +130,7 @@ object Impressao_DANFE: TImpressao_DANFE
       Top = 1
       Width = 68
       Height = 28
+      Align = alLeft
       Caption = '&Pesquisar'
       TabOrder = 3
       OnClick = bPesquisarClick
@@ -141,6 +140,7 @@ object Impressao_DANFE: TImpressao_DANFE
       Top = 1
       Width = 103
       Height = 28
+      Align = alLeft
       Caption = 'S&elecionar Todas'
       TabOrder = 4
       OnClick = Button2Click
@@ -150,6 +150,7 @@ object Impressao_DANFE: TImpressao_DANFE
       Top = 1
       Width = 102
       Height = 28
+      Align = alLeft
       Caption = '&Desmarcar Todas'
       TabOrder = 5
       OnClick = Button3Click
@@ -161,6 +162,7 @@ object Impressao_DANFE: TImpressao_DANFE
       Height = 28
       Cursor = crHandPoint
       Hint = 'Gerar as Notas Fiscais Eletr'#244'nicas e enviar.'
+      Align = alLeft
       Caption = 'En&viar Armazem'
       ParentShowHint = False
       ShowHint = True
@@ -172,7 +174,7 @@ object Impressao_DANFE: TImpressao_DANFE
     Left = 3
     Top = 314
     Width = 1027
-    Height = 288
+    Height = 271
     Hint = 
       '   Pressione (Ctrl + Click) para selecionar as notas desejadas  ' +
       ' '
