@@ -946,6 +946,10 @@ object NotaFiscal_Eletronica2G: TNotaFiscal_Eletronica2G
     object TabSheet3: TTabSheet
       Caption = 'Enviando'
       ImageIndex = 2
+      ExplicitLeft = 0
+      ExplicitTop = 0
+      ExplicitWidth = 0
+      ExplicitHeight = 0
       object cMensagens: TMemo
         AlignWithMargins = True
         Left = 3

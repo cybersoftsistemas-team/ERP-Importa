@@ -1276,6 +1276,10 @@ begin
                  ShowMessage('Quantidade do item inválida!');
                  Abort;
               end;
+              if Length(trim(PedidosItensDescricao_Mercadoria.asstring)) > 620 then begin
+                 ShowMessage('Quantidade de caracteres da descrição da mercadoria ultrapassou os 620 caracteres!');
+                 Abort;
+              end;
               If (TipoNotaMovimenta_Estoque.Value = true) and (PedidosSaida_Entrada.AsInteger = 1) then begin
                  if not ProdutosEstoque_Navio.asboolean then begin
                     // Executo o script de estoque aqui pois não pode considerar o próprio pedido na conta.
@@ -1537,15 +1541,15 @@ begin
               If PedidosItens.State = dsInsert then begin
                  Produtos.Locate('Codigo', PedidosItensCodigo_Mercadoria.AsInteger, [loCaseInsensitive]);
                  PedidosItensCodigo_Fabricante.Value := ProdutosCodigo_Fabricante.Value;
-
+                 
                  tPesquisa.SQL.Clear;
                  tPesquisa.SQL.Add('SELECT * FROM PedidosItens WHERE (Pedido = :pPedido) AND (Codigo_Mercadoria = :pCodigo)');
                  tPesquisa.ParamByName('pPedido').AsInteger := PedidosNumero.AsInteger;
                  tPesquisa.ParamByName('pCodigo').AsInteger := PedidosItensCodigo_Mercadoria.AsInteger;
                  tPesquisa.Open;
                  If tPesquisa.RecordCount > 0 then begin
-                    ShowMessage('Item ja informado neste pedido de nota fiscal.');
-                    Abort;
+                    if messagedlg('Item ja informado neste pedido!'+#13+#13+'Adicionar mesmo assim?', mtwarning, [mbyes, mbno], 0) = mrno then 
+                       abort;
                  End;
               End;
 

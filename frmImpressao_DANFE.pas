@@ -908,6 +908,7 @@ Var
    xml, mdir, mParam, mLogo:widestring;
    mArquivos: TStringList;
    mDest: string;
+   ES:integer;
 begin
      lData_EntradaSaida.Visible := cDataHora.Checked;
      lHora_Saida.Visible        := cDataHora.Checked;
@@ -932,32 +933,45 @@ begin
      end;
      
      if cExcel.Checked = false then begin
-        mArquivos := TStringList.Create;
-        Util      := CoUtil.create;
         with Dados, dmFiscal do begin
-             mdir := Trim(ConfiguracaoPasta_NFE.Value) + '\'+Trim(stringreplace(EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]));
-             If EmpresasMatriz_Filial.AsBoolean = true then
-                mDir := mDir + '_Matriz'
-             else
-                mDir := mDir + '_Filial'+PoeZero(2, EmpresasNumero_Filial.AsInteger);
-
-             if ConfiguracaoSeparar_NFE.AsBoolean then begin
-                if NotasSaida_Entrada.AsInteger = 0 then
-                   mDir := mDir + '\ENTRADAS'
-                else
-                   mDir := mDir + '\SAIDAS'
+             // Verificando se foi selecionado ENTRADA/SAIDA OU AMBOS;
+             ES := NotasSaida_Entrada.asinteger;
+             for mSel := 0 to Grade.SelectedRows.Count-1 do begin
+                 Grade.DataSource.DataSet.GotoBookMark((Grade.SelectedRows.Items[mSel]));
+                 if NotasSaida_Entrada.asinteger <> ES then ES := 2;
              end;
-             if ConfiguracaoSeparar_NFEMes.AsBoolean then begin
-                mDir := mDir + '\Ano_'+InttoStr(YearOf(NotasData_Emissao.AsDateTime))+'\'+Trim(NomeMes(MonthOf(NotasData_Emissao.AsDateTime)));
-             end;
-
-             mLogo  := '';
+     
+             mArquivos := TStringList.Create;
+             Util      := CoUtil.create;
+             mLogo     := '';
+        
              if fileexists(trim(EmpresasLogo_DANFE.AsString)) then begin
                 mLogo := trim(EmpresasLogo_DANFE.AsString);
              end;
-
+        
              for mSel := 0 to Grade.SelectedRows.Count-1 do begin
                  Grade.DataSource.DataSet.GotoBookMark((Grade.SelectedRows.Items[mSel]));
+                 
+                 mdir := Trim(ConfiguracaoPasta_NFE.Value) + '\'+Trim(stringreplace(EmpresasRazao_Social.AsString, '/', '', [rfReplaceAll]));
+                 if EmpresasMatriz_Filial.AsBoolean = true then
+                    mDir := mDir + '_Matriz'
+                 else
+                    mDir := mDir + '_Filial'+PoeZero(2, EmpresasNumero_Filial.AsInteger);
+
+                 mDest := mDir+'\';
+                 if ConfiguracaoSeparar_NFE.AsBoolean then begin
+                    if NotasSaida_Entrada.AsInteger = 0 then
+                       mDir := mDir + '\ENTRADAS'
+                    else
+                       mDir := mDir + '\SAIDAS'
+                 end;
+                 if ConfiguracaoSeparar_NFEMes.AsBoolean then begin
+                    mDir := mDir + '\Ano_'+InttoStr(YearOf(NotasData_Emissao.AsDateTime))+'\'+Trim(NomeMes(MonthOf(NotasData_Emissao.AsDateTime)));
+                 end;
+
+                 // Se foi selecionado apenas um tipo de nota SAIDA ou ENTRADA, deixa a pasta no diretorio respectivo.
+                 if ES < 2 then mDest := mDir;
+                 
                  mParam := '[IBSCBS][LEIAUTE=3][SEMISSQN][EXIBECPRODINICIO][RODAPE=ERP Importa - Cybersoft Sistemas Ltda (C)][ARQUIVO=NFe_'+NotasNFe_cNF.asstring+'.pdf][PASTA='+mDir+'\]';
                  // Se não existe o arquivo pdf na pasta, gera um novo.
                  xml := '';
@@ -978,7 +992,7 @@ begin
                     mArquivos.Add(mDir+'\NFe_'+NotasNFe_cNF.asstring+'.pdf');
                  end;
              end;
-             mDest := mDir+'\DANFES_'+FormatDateTime('ddmmyyyy', now)+'.pdf';
+             mDest := mDest +'\DANFES_'+FormatDateTime('ddmmyyyy', now)+'.pdf';
              if UnificarPDF(mArquivos, mDest) then begin   
                 ShellExecute(0, 'open', PChar(mDest), nil, nil, SW_SHOWNORMAL);
              end;
@@ -1002,13 +1016,10 @@ begin
      mQPDF := ExtractFilePath(Application.ExeName)+'QPDF\qpdf.exe';
      if not FileExists(mQPDF) then raise Exception.Create('Executável QPDF não encontrado!');
      mComando := '"'+mQPDF+'" --empty --pages';
+     
      for i := 0 to pArquivos.Count-1 do begin
-         if not FileExists(pArquivos[i]) then
-            raise Exception.Create('Arquivo não encontrado: '+pArquivos[i]);
-
-         if SameText(ExpandFileName(pArquivos[i]), ExpandFileName(pDestino)) then
-            raise Exception.Create('O destino não pode ser um dos arquivos de origem!');
-
+         if not FileExists(pArquivos[i]) then raise Exception.Create('Arquivo não encontrado: '+pArquivos[i]);
+         if SameText(ExpandFileName(pArquivos[i]), ExpandFileName(pDestino)) then raise Exception.Create('O destino não pode ser um dos arquivos de origem!');
          mComando := mComando+' "'+pArquivos[i]+'"';
      end;
 
@@ -1023,17 +1034,7 @@ begin
 
      UniqueString(mComando);
 
-     if not CreateProcess(PChar(mQPDF),
-                          PChar(mComando),
-                          nil,
-                          nil,
-                          False,
-                          CREATE_NO_WINDOW,
-                          nil,
-                          nil,
-                          mStartup,
-                          mProcesso) then
-        RaiseLastOSError;
+     if not CreateProcess(PChar(mQPDF),PChar(mComando),nil,nil,False,CREATE_NO_WINDOW,nil,nil,mStartup,mProcesso) then RaiseLastOSError;
 
      try
         WaitForSingleObject(mProcesso.hProcess, INFINITE);
