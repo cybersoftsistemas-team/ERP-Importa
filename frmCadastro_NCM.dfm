@@ -216,17 +216,13 @@ object Cadastro_NCM: TCadastro_NCM
     Top = 42
     Width = 1035
     Height = 594
-    ActivePage = TabSheet1
+    ActivePage = TabSheet2
     TabHeight = 25
     TabOrder = 1
     TabWidth = 120
     object TabSheet5: TTabSheet
       Caption = 'Lista'
       ImageIndex = -1
-      ExplicitLeft = 0
-      ExplicitTop = 0
-      ExplicitWidth = 0
-      ExplicitHeight = 0
       object Grade: TDBGrid
         Left = 0
         Top = 0
@@ -2295,16 +2291,16 @@ object Cadastro_NCM: TCadastro_NCM
         TabOrder = 5
       end
       object GroupBox5: TGroupBox
-        Left = 1
+        Left = 17
         Top = 84
-        Width = 502
-        Height = 44
+        Width = 182
+        Height = 100
         Caption = 'Par'#226'metros Fiscais / CST ICMS'
         TabOrder = 6
         object cICMS_Isento: TDBCheckBox
-          Left = 5
+          Left = 13
           Top = 21
-          Width = 95
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Isenta'
@@ -2314,9 +2310,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_IsentoClick
         end
         object cICMS_Suspensao: TDBCheckBox
-          Left = 112
-          Top = 21
-          Width = 117
+          Left = 13
+          Top = 39
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Suspens'#227'o'
@@ -2326,9 +2322,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_SuspensaoClick
         end
         object DBCheckBox5: TDBCheckBox
-          Left = 244
-          Top = 21
-          Width = 94
+          Left = 13
+          Top = 57
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Imune '
@@ -2338,9 +2334,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_IsentoClick
         end
         object DBCheckBox6: TDBCheckBox
-          Left = 353
-          Top = 21
-          Width = 127
+          Left = 13
+          Top = 76
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'N'#227'o redu'#231#227'o de  MVA'
@@ -2351,16 +2347,16 @@ object Cadastro_NCM: TCadastro_NCM
         end
       end
       object GroupBox6: TGroupBox
-        Left = 1
-        Top = 146
-        Width = 502
-        Height = 44
+        Left = 223
+        Top = 84
+        Width = 182
+        Height = 100
         Caption = 'Par'#226'metros Fiscais / CST IPI'
         TabOrder = 7
         object cIPI_Isento: TDBCheckBox
-          Left = 5
+          Left = 13
           Top = 21
-          Width = 84
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Isenta'
@@ -2370,9 +2366,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cIPI_IsentoClick
         end
         object cIPI_Suspensao: TDBCheckBox
-          Left = 107
-          Top = 21
-          Width = 107
+          Left = 13
+          Top = 39
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Suspens'#227'o'
@@ -2382,9 +2378,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cIPI_SuspensaoClick
         end
         object DBCheckBox10: TDBCheckBox
-          Left = 227
-          Top = 21
-          Width = 149
+          Left = 13
+          Top = 57
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Tributado c/Al'#237'quota Zero'
@@ -5841,16 +5837,16 @@ object Cadastro_NCM: TCadastro_NCM
           '6')
       end
       object GroupBox3: TGroupBox
-        Left = 1
-        Top = 209
-        Width = 502
-        Height = 44
+        Left = 223
+        Top = 212
+        Width = 182
+        Height = 100
         Caption = 'Par'#226'metros Fiscais / CST CBS'
         TabOrder = 11
         object DBCheckBox3: TDBCheckBox
-          Left = 5
+          Left = 13
           Top = 21
-          Width = 95
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Isen'#231#227'o'
@@ -5860,9 +5856,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_IsentoClick
         end
         object DBCheckBox4: TDBCheckBox
-          Left = 112
-          Top = 21
-          Width = 117
+          Left = 13
+          Top = 39
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Suspens'#227'o'
@@ -5872,9 +5868,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_SuspensaoClick
         end
         object DBCheckBox7: TDBCheckBox
-          Left = 244
-          Top = 21
-          Width = 94
+          Left = 13
+          Top = 57
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Imunidade'
@@ -5884,9 +5880,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_IsentoClick
         end
         object DBCheckBox8: TDBCheckBox
-          Left = 353
-          Top = 21
-          Width = 127
+          Left = 13
+          Top = 75
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Diferimento'
@@ -5897,16 +5893,16 @@ object Cadastro_NCM: TCadastro_NCM
         end
       end
       object GroupBox7: TGroupBox
-        Left = 1
-        Top = 273
-        Width = 502
-        Height = 44
+        Left = 17
+        Top = 212
+        Width = 182
+        Height = 100
         Caption = 'Par'#226'metros Fiscais / CST IBS'
         TabOrder = 12
         object DBCheckBox9: TDBCheckBox
-          Left = 5
+          Left = 13
           Top = 21
-          Width = 95
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Isen'#231#227'o'
@@ -5916,9 +5912,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_IsentoClick
         end
         object DBCheckBox11: TDBCheckBox
-          Left = 112
-          Top = 21
-          Width = 117
+          Left = 13
+          Top = 39
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Suspens'#227'o'
@@ -5928,9 +5924,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_SuspensaoClick
         end
         object DBCheckBox12: TDBCheckBox
-          Left = 244
-          Top = 21
-          Width = 94
+          Left = 13
+          Top = 57
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Imunidade'
@@ -5940,9 +5936,9 @@ object Cadastro_NCM: TCadastro_NCM
           OnClick = cICMS_IsentoClick
         end
         object DBCheckBox13: TDBCheckBox
-          Left = 353
-          Top = 21
-          Width = 127
+          Left = 13
+          Top = 75
+          Width = 150
           Height = 17
           Alignment = taLeftJustify
           Caption = 'Diferimento'
@@ -5956,10 +5952,6 @@ object Cadastro_NCM: TCadastro_NCM
     object TabSheet6: TTabSheet
       Caption = 'Atributos'
       ImageIndex = -1
-      ExplicitLeft = 0
-      ExplicitTop = 0
-      ExplicitWidth = 0
-      ExplicitHeight = 0
       object DBGrid1: TDBGrid
         AlignWithMargins = True
         Left = 305
@@ -6080,10 +6072,6 @@ object Cadastro_NCM: TCadastro_NCM
     object TabSheet3: TTabSheet
       Caption = '&Atualiza'#231#227'o'
       ImageIndex = 2
-      ExplicitLeft = 0
-      ExplicitTop = 0
-      ExplicitWidth = 0
-      ExplicitHeight = 0
       object GradeConsulta: TStringGrid
         Left = 0
         Top = 0
@@ -6116,10 +6104,6 @@ object Cadastro_NCM: TCadastro_NCM
     object TabSheet4: TTabSheet
       Caption = 'Browser'
       ImageIndex = 3
-      ExplicitLeft = 0
-      ExplicitTop = 0
-      ExplicitWidth = 0
-      ExplicitHeight = 0
       object cBrowser: TWebBrowser
         Left = 0
         Top = 0

@@ -1008,17 +1008,27 @@ begin
                         if (Pedidositens.State = dsInsert) or (Pedidositens.State = dsEdit) then begin
                            // CST DO CBS.
                            mCST := 'T+I';
-                           if PedidosItensValor_CBS.Value > 0 then mCST := 'T+I';
-                           if NCMCBS_Isencao.AsBoolean        then mCST := 'IS';
-                           if TipoNotaCBS_Isencao.AsBoolean   then mCST := 'IS';
-                           if NCMCBS_Imunidade.AsBoolean      then mCST := 'I+N+I';
-                           if TipoNotaCBS_Imunidade.asboolean then mCST := 'I+N+I';
-                           if NCMCBS_Suspensao.asboolean      then mCST := 'S';
-                           if TipoNotaCBS_Suspensao.asboolean then mCST := 'S';
-                           if NCMCBS_Diferido.AsBoolean       then mCST := 'D';
-                           if TipoNotaCBS_Diferido.AsBoolean  then mCST := 'D';
+                           if PedidosItensValor_CBS.Value > 0 then 
+                              mCST := 'T+I';
+                           if NCMCBS_Isencao.AsBoolean        then 
+                              mCST := 'IS';
+                           if TipoNotaCBS_Isencao.AsBoolean   then 
+                              mCST := 'IS';
+                           if NCMCBS_Imunidade.AsBoolean      then 
+                              mCST := 'I+N+I';
+                           if TipoNotaCBS_Imunidade.asboolean then 
+                              mCST := 'I+N+I';
+                           if NCMCBS_Suspensao.asboolean      then 
+                              mCST := 'S';
+                           if TipoNotaCBS_Suspensao.asboolean then 
+                              mCST := 'S';
+                           if NCMCBS_Diferido.AsBoolean       then 
+                              mCST := 'D';
+                           if TipoNotaCBS_Diferido.AsBoolean  then 
+                              mCST := 'D';
                            CSTCBS.Locate('Classificacao', mCST, [loCaseInsensitive]) ;
                            PedidosItensCSTCBS.Value := CSTCBSCodigo.Value;
+                           
                            // CST DO IBS
                            mCST := 'T+I';
                            if PedidosItensValor_IBS.Value > 0 then mCST := 'T+I';
